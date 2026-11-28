@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.3] - 2026-11-29
+
+### Changed
+
+- **tusd 2.10.4.** The upload library behind CastleParcel brings its security fix for upload ids that would point outside the upload folder.
+
+### Fixed
+
+- **CastleParcel starts again after a first start died while writing its app key.** That left `app.key` empty, and every start after it failed. CastleParcel now writes a fresh key into it as long as nothing in the database or in the notification channels was sealed with the lost one. Otherwise it says which part needs the old key and asks you to put it back or set `CASTLEPARCEL_APP_KEY`.
+- **Two starts at once end up with the same key.** One of them could read the key file before the other had finished writing it. The key now lands in one step, so a power cut cannot leave half of it behind either.
+
 ## [2.2.2] - 2026-11-26
 
 ### Changed
