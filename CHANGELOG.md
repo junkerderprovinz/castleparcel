@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **ParleyPort 1.3.9.** A notice with several lines reaches Unraid's notifications in full instead of stopping after its first line.
 - **tusd 2.10.4.** The upload library behind CastleParcel brings its security fix for upload ids that would point outside the upload folder.
 
 ### Fixed
