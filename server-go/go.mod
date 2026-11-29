@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/gofrs/flock v0.13.1
-	github.com/junkerderprovinz/parleyport v1.3.8
+	github.com/junkerderprovinz/parleyport v1.3.9
 	github.com/tus/tusd/v2 v2.10.4
 	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
 	modernc.org/sqlite v1.63.0
