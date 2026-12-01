@@ -779,7 +779,7 @@ async function infoTabStaysInSettings() {
   await page.locator("[data-cp=settings]").click();
   await page.waitForURL(`${BASE}/settings/general`, WAIT);
   const before = ctx.pages().length;
-  await page.locator("[data-sel-id=info]").click();
+  await page.locator("nav a[href='/settings/info']").click();
   await page.waitForURL(`${BASE}/settings/info`, WAIT);
   await page.getByText("CastleParcel", { exact: true }).first().waitFor(WAIT);
   await page.waitForTimeout(500);
