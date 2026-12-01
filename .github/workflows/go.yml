@@ -21,6 +21,7 @@ on:
       - "scripts/client-integrity.mjs"
       - "scripts/client-manifest.mjs"
       - "scripts/verify-client.mjs"
+      - "test/e2e/**"
       - "Dockerfile"
       - ".dockerignore"
       - ".github/workflows/go.yml"
