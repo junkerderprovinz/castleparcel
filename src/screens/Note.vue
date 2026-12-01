@@ -77,7 +77,7 @@ function again() {
         <Select v-model="note.expiry" :options="expiries" list-id="cp-note-expiry" />
       </FieldRow>
       <FieldRow :label="t('options.downloads')" :hint="t('options.downloadsHint')">
-        <Selector v-model="note.limit" :items="limits" size="sm" activation="manual" inline button-height pairs-on-phone data-cp="limit" />
+        <Selector v-model="note.limit" :items="limits" size="sm" activation="manual" inline button-height data-cp="limit" />
       </FieldRow>
       <FieldRow v-if="note.limit === 'count'" :label="t('options.maxDownloads')">
         <NumberField v-model="count" />

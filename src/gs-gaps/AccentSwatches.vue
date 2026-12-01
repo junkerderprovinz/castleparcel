@@ -17,9 +17,9 @@ const chosen = (hex: string) => hex.toLowerCase() === props.modelValue.toLowerCa
 
 <style scoped>
 .gs-swatches { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
-.gs-swatch { width: 1.75rem; height: 1.75rem; flex: none; border-radius: var(--radius-pill); background: var(--c); box-shadow: 0 0 0 2px var(--carbon-surface), 0 0 0 3px transparent; transition: transform var(--motion-control-dur, .12s), box-shadow var(--motion-control-dur, .12s); }
+.gs-swatch { width: 1.75rem; height: 1.75rem; flex: none; border-radius: var(--radius-pill); background: var(--c); box-shadow: 0 0 0 2px var(--stone-surface), 0 0 0 3px transparent; transition: transform var(--motion-shape-dur) var(--motion-spring), box-shadow var(--motion-control-dur) var(--motion-ease); }
 .gs-swatch:hover:not(:disabled) { transform: scale(1.1); }
-.gs-swatch[aria-checked="true"] { box-shadow: 0 0 0 2px var(--carbon-surface), 0 0 0 4px var(--carbon-text); }
+.gs-swatch[aria-checked="true"] { box-shadow: 0 0 0 2px var(--stone-surface), 0 0 0 4px var(--stone-text); }
 .gs-swatch:disabled { cursor: default; opacity: .45; }
 .gs-swatch:focus-visible { outline: var(--focus-ring-width) solid var(--focus-ring); outline-offset: 4px; }
 </style>

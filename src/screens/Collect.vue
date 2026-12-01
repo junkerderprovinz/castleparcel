@@ -127,7 +127,7 @@ const files = (up: Extract<CollectedUpload, { readable: true }>) => up.header.fi
         <div v-else-if="up.header.kind !== 'text'" class="cp-rows" role="list">
           <ListRow v-for="(f, i) in files(up)" :key="i" :name="f.name" role="listitem">
             <template #tile><G :n="fileGlyph(f.name)" /></template>
-            <template #badges><span class="cp-size glim-num">{{ size(f.size) }}</span></template>
+            <template #value>{{ size(f.size) }}</template>
           </ListRow>
         </div>
         <div v-if="notes[up.id] === undefined" class="cp-actions cp-gap-top">

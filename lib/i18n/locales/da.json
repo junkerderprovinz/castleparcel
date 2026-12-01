@@ -280,7 +280,15 @@
       "info": "Info",
       "signin": "Login",
       "fortress": "Fæstning"
-    }
+    },
+    "groups": {
+      "app": "App",
+      "services": "Konti og tjenester",
+      "connection": "Forbindelse",
+      "system": "System"
+    },
+    "tileOrder": "Feltrækkefølge",
+    "tileOrderHint": "Hold et felt nede i indstillingskolonnen og træk det, eller tryk Alt og en piletast på det."
   },
   "general": {
     "sending": "Afsendelse",
@@ -315,6 +323,15 @@
     "square": "Firkantede",
     "motion": "Bevægelse",
     "motionHint": "Fra holder alt stille. Vild lader borgen vise sig frem.",
+    "lighting": "Lys",
+    "lightingHint": "Hvordan lyset falder på kort og knapper. Kant giver dem en lys overkant, og Glød lyser også accenten og tændte kontakter op.",
+    "lightOff": "Fra",
+    "lightEdge": "Kant",
+    "lightGlow": "Glød",
+    "glyphStyle": "Ikoner",
+    "glyphStyleHint": "Tegner ikonerne som udfyldte former eller som streger. Varemærkelogoer forbliver, som de er.",
+    "glyphsFilled": "Udfyldte",
+    "glyphsLine": "Streger",
     "off": "Fra",
     "subtle": "Diskret",
     "wild": "Vild",
@@ -395,12 +412,10 @@
     "tile": {
       "confirm": "Bekræft",
       "needsPassword": {
-        "title": "Klar, når der er en adgangskode",
-        "reason": "CastleParcel er åben for alle lige nu, så her er intet at beskytte endnu. Sæt en adgangskode ovenfor, når du har lyst, så er dette klar."
+        "title": "Klar, når der er en adgangskode"
       },
       "notLocal": {
-        "title": "Det hører til din logintjeneste",
-        "reason": "Du logger ind via {name}. Opsæt tofaktorgodkendelse og adgangsnøgler der."
+        "title": "Det hører til din logintjeneste"
       },
       "password": {
         "hint": "En adgangskode på {min} tegn eller mere er svær at gætte, men en kortere virker også. Ændrer du den, slutter alle andre sessioner.",
@@ -408,7 +423,6 @@
         "viaService": "Du logger ind via {name}, så denne konto har ingen adgangskode her.",
         "set": "Angivet",
         "none": "Ingen adgangskode endnu",
-        "noneHint": "Vælg en, så kommer kun dem, der kender den, ind.",
         "change": "Skift",
         "add": "Vælg en adgangskode",
         "current": "Nuværende adgangskode",
@@ -447,7 +461,6 @@
         "state": "Status",
         "on": "Til",
         "none": "Ikke konfigureret endnu",
-        "noneHint": "Konfigurer den, så kommer ingen ind med en stjålet adgangskode alene.",
         "off": "Fra",
         "setUp": "Konfigurer",
         "codes": "Gendannelseskoder",
@@ -478,7 +491,6 @@
         "hint": "En adgangsnøgle logger dig ind med dit fingeraftryk, dit ansigt eller din enheds pinkode. Din adgangskode virker stadig.",
         "add": "Tilføj adgangsnøgle",
         "none": "Ingen adgangsnøgle endnu",
-        "noneHint": "Tilføj en, så logger du ind her uden at skrive.",
         "created": "Tilføjet {when}",
         "used": "Sidst brugt {when}",
         "never": "Aldrig brugt",
@@ -514,7 +526,6 @@
         "hint": "Scripts og andre programmer logger ind med et API-token uden din adgangskode. Et token må aldrig mere end dig.",
         "create": "Opret token",
         "none": "Intet token endnu",
-        "noneHint": "Scripts og andre programmer logger ind med et.",
         "read": "Læse",
         "all": "Læse og skrive",
         "created": "oprettet {when}",
@@ -547,6 +558,7 @@
         "unnamed": "Logintjeneste",
         "hint": "En logintjeneste logger folk ind over OpenID Connect, og loginsiden viser dens knap, så længe den er slået til.",
         "add": "Tilføj en logintjeneste",
+        "none": "Ingen logintjeneste endnu",
         "untested": "Ikke testet endnu",
         "paused": "Sat på pause",
         "show": "På loginsiden",

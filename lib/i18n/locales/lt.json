@@ -288,7 +288,15 @@
       "info": "Informacija",
       "signin": "Prisijungimas",
       "fortress": "Tvirtovė"
-    }
+    },
+    "groups": {
+      "app": "Programėlė",
+      "services": "Paskyros ir paslaugos",
+      "connection": "Ryšys",
+      "system": "Sistema"
+    },
+    "tileOrder": "Plytelių tvarka",
+    "tileOrderHint": "Nustatymų stulpelyje palaikykite plytelę ir vilkite ją arba ant jos paspauskite Alt ir rodyklės klavišą."
   },
   "general": {
     "sending": "Siuntimas",
@@ -323,6 +331,15 @@
     "square": "Statūs",
     "motion": "Animacija",
     "motionHint": "„Išjungta“ viską palieka ramybėje. „Pašėlusi“ leidžia piliai pasipuikuoti.",
+    "lighting": "Šviesa",
+    "lightingHint": "Kaip šviesa krenta ant kortelių ir mygtukų. Kraštas suteikia jiems šviesų viršutinį kraštą, o Švytėjimas dar apšviečia akcento spalvą ir įjungtus jungiklius.",
+    "lightOff": "Išjungta",
+    "lightEdge": "Kraštas",
+    "lightGlow": "Švytėjimas",
+    "glyphStyle": "Piktogramos",
+    "glyphStyleHint": "Piktogramos piešiamos kaip užpildytos formos arba linijos. Prekių ženklų logotipai lieka tokie, kokie yra.",
+    "glyphsFilled": "Užpildytos",
+    "glyphsLine": "Linijos",
     "off": "Išjungta",
     "subtle": "Subtili",
     "wild": "Pašėlusi",
@@ -403,12 +420,10 @@
     "tile": {
       "confirm": "Patvirtinti",
       "needsPassword": {
-        "title": "Paruošta, kai bus slaptažodis",
-        "reason": "CastleParcel dabar atviras visiems, todėl čia dar nėra ko saugoti. Nustatyk slaptažodį viršuje, kada tik nori, ir tai bus paruošta."
+        "title": "Paruošta, kai bus slaptažodis"
       },
       "notLocal": {
-        "title": "Tai tvarkoma tavo prisijungimo paslaugoje",
-        "reason": "Prisijungi per {name}. Dviejų veiksnių autentifikavimą ir prieigos raktus nustatyk ten."
+        "title": "Tai tvarkoma tavo prisijungimo paslaugoje"
       },
       "password": {
         "hint": "{min} ar daugiau simbolių slaptažodį sunku atspėti, bet tinka ir trumpesnis. Jį pakeitus baigiasi visi kiti seansai.",
@@ -416,7 +431,6 @@
         "viaService": "Prisijungi per {name}, todėl ši paskyra čia neturi slaptažodžio.",
         "set": "Nustatytas",
         "none": "Dar nėra slaptažodžio",
-        "noneHint": "Nustatyk jį ir įeis tik tie, kas jį žino.",
         "change": "Keisti",
         "add": "Nustatyti slaptažodį",
         "current": "Dabartinis slaptažodis",
@@ -459,7 +473,6 @@
         "state": "Būsena",
         "on": "Įjungta",
         "none": "Dar nenustatyta",
-        "noneHint": "Nustatyk jį ir vien pavogtas slaptažodis nieko neįleis.",
         "off": "Išjungta",
         "setUp": "Nustatyti",
         "codes": "Atkūrimo kodai",
@@ -492,7 +505,6 @@
         "hint": "Prieigos raktas prijungia tave piršto atspaudu, veidu arba įrenginio PIN kodu. Tavo slaptažodis ir toliau veikia.",
         "add": "Pridėti prieigos raktą",
         "none": "Dar nėra prieigos rakto",
-        "noneHint": "Pridėk vieną ir čia prisijungsi nieko nerašydamas.",
         "created": "Pridėtas {when}",
         "used": "Paskutinį kartą naudotas {when}",
         "never": "Niekada nenaudotas",
@@ -528,7 +540,6 @@
         "hint": "Scenarijai ir kitos programos prisijungia API žetonu, be tavo slaptažodžio. Žetonas niekada negali daugiau nei tu.",
         "create": "Sukurti žetoną",
         "none": "Žetonų dar nėra",
-        "noneHint": "Scenarijai ir kitos programos prisijungia su juo.",
         "read": "Skaityti",
         "all": "Skaityti ir rašyti",
         "created": "sukurtas {when}",
@@ -563,6 +574,7 @@
         "unnamed": "Prisijungimo paslauga",
         "hint": "Prisijungimo paslauga prijungia žmones per OpenID Connect, o prisijungimo puslapis rodo jos mygtuką, kol ji įjungta.",
         "add": "Pridėti prisijungimo paslaugą",
+        "none": "Dar nėra prisijungimo paslaugos",
         "untested": "Dar neišbandyta",
         "paused": "Pristabdyta",
         "show": "Prisijungimo puslapyje",

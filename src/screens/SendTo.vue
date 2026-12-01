@@ -106,7 +106,7 @@ function more() {
       <div v-else class="cp-rows" role="list">
         <ListRow v-for="(f, i) in files" :key="i" :name="f.name" role="listitem">
           <template #tile><G :n="fileGlyph(f.name)" /></template>
-          <template #badges><span class="cp-size glim-num">{{ size(f.size) }}</span></template>
+          <template #value>{{ size(f.size) }}</template>
         </ListRow>
       </div>
       <ProgressBar v-if="phase === 'sending'" class="cp-gap-top" :value="progress" :label="t('upload.uploading')" />

@@ -90,7 +90,7 @@ watch(() => props.panel, (panel) => {
         <div class="cp-rows" role="list">
           <ListRow v-for="f in p.files" :key="f.name" :name="f.name" role="listitem">
             <template #tile><G :n="fileGlyph(f.name)" /></template>
-            <template #badges><span class="cp-size glim-num">{{ size(f.size) }}</span></template>
+            <template #value>{{ size(f.size) }}</template>
           </ListRow>
         </div>
         <div class="cp-card-foot">

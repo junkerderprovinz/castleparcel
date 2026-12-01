@@ -288,7 +288,15 @@
       "info": "Informácie",
       "signin": "Prihlásenie",
       "fortress": "Pevnosť"
-    }
+    },
+    "groups": {
+      "app": "Aplikácia",
+      "services": "Účty a služby",
+      "connection": "Pripojenie",
+      "system": "Systém"
+    },
+    "tileOrder": "Poradie dlaždíc",
+    "tileOrderHint": "Podrž dlaždicu v stĺpci nastavení a potiahni ju alebo na nej stlač Alt a šípku."
   },
   "general": {
     "sending": "Odosielanie",
@@ -323,6 +331,15 @@
     "square": "Hranaté",
     "motion": "Pohyb",
     "motionHint": "Vypnutý nechá všetko v pokoji. Divoký nechá hrad vystrájať.",
+    "lighting": "Svetlo",
+    "lightingHint": "Ako dopadá svetlo na karty a tlačidlá. Hrana im dá svetlý horný okraj a Žiara navyše rozsvieti zvýraznenie a zapnuté prepínače.",
+    "lightOff": "Vypnuté",
+    "lightEdge": "Hrana",
+    "lightGlow": "Žiara",
+    "glyphStyle": "Ikony",
+    "glyphStyleHint": "Ikony sa kreslia ako vyplnené tvary alebo ako čiary. Logá značiek zostávajú, aké sú.",
+    "glyphsFilled": "Vyplnené",
+    "glyphsLine": "Čiary",
     "off": "Vypnutý",
     "subtle": "Jemný",
     "wild": "Divoký",
@@ -403,12 +420,10 @@
     "tile": {
       "confirm": "Potvrdiť",
       "needsPassword": {
-        "title": "Pripravené, keď bude heslo",
-        "reason": "CastleParcel je teraz otvorený pre všetkých, takže tu zatiaľ nie je čo chrániť. Nastavte heslo hore, kedykoľvek chcete, a bude to pripravené."
+        "title": "Pripravené, keď bude heslo"
       },
       "notLocal": {
-        "title": "Toto patrí k vašej prihlasovacej službe",
-        "reason": "Prihlasujete sa cez {name}. Dvojfaktorové overenie a prístupové kľúče si nastavte tam."
+        "title": "Toto patrí k vašej prihlasovacej službe"
       },
       "password": {
         "hint": "Heslo s {min} a viac znakmi sa ťažko uhádne, ale funguje aj kratšie. Jeho zmena ukončí všetky ostatné relácie.",
@@ -416,7 +431,6 @@
         "viaService": "Prihlasujete sa cez {name}, takže tento účet tu nemá heslo.",
         "set": "Nastavené",
         "none": "Zatiaľ žiadne heslo",
-        "noneHint": "Nastavte si ho a dnu sa dostane len ten, kto ho pozná.",
         "change": "Zmeniť",
         "add": "Nastaviť heslo",
         "current": "Súčasné heslo",
@@ -459,7 +473,6 @@
         "state": "Stav",
         "on": "Zapnuté",
         "none": "Zatiaľ nenastavené",
-        "noneHint": "Nastavte ho a samotné ukradnuté heslo nikoho dnu nepustí.",
         "off": "Vypnuté",
         "setUp": "Nastaviť",
         "codes": "Záchranné kódy",
@@ -492,7 +505,6 @@
         "hint": "Prístupový kľúč vás prihlási odtlačkom prsta, tvárou alebo PIN-om zariadenia. Vaše heslo naďalej funguje.",
         "add": "Pridať prístupový kľúč",
         "none": "Zatiaľ žiadny prístupový kľúč",
-        "noneHint": "Pridajte si jeden a budete sa tu prihlasovať bez písania.",
         "created": "Pridaný {when}",
         "used": "Naposledy použitý {when}",
         "never": "Nikdy nepoužitý",
@@ -528,7 +540,6 @@
         "hint": "Skripty a iné programy sa prihlasujú tokenom API, bez vášho hesla. Token nikdy nesmie viac ako vy.",
         "create": "Vytvoriť token",
         "none": "Zatiaľ žiadny token",
-        "noneHint": "Skripty a iné programy sa s ním prihlasujú.",
         "read": "Čítanie",
         "all": "Čítanie a zápis",
         "created": "vytvorený {when}",
@@ -563,6 +574,7 @@
         "unnamed": "Prihlasovacia služba",
         "hint": "Prihlasovacia služba prihlasuje ľudí cez OpenID Connect a prihlasovacia stránka ukazuje jej tlačidlo, kým je zapnutá.",
         "add": "Pridať prihlasovaciu službu",
+        "none": "Zatiaľ žiadna prihlasovacia služba",
         "untested": "Zatiaľ netestované",
         "paused": "Pozastavené",
         "show": "Na prihlasovacej stránke",

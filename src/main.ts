@@ -1,4 +1,5 @@
 import "@glimstone/core/tokens.css";
+import "@fontsource-variable/ibm-plex-sans";
 import "@fontsource-variable/noto-sans";
 import "@fontsource-variable/noto-sans-arabic";
 import "./app.css";

@@ -284,7 +284,15 @@
       "info": "Info",
       "signin": "Accesso",
       "fortress": "Fortezza"
-    }
+    },
+    "groups": {
+      "app": "App",
+      "services": "Account e servizi",
+      "connection": "Connessione",
+      "system": "Sistema"
+    },
+    "tileOrder": "Ordine dei riquadri",
+    "tileOrderHint": "Tieni premuto un riquadro nella colonna delle impostazioni e trascinalo, oppure premi Alt e una freccia su di esso."
   },
   "general": {
     "sending": "Invio",
@@ -319,6 +327,15 @@
     "square": "Squadrati",
     "motion": "Animazioni",
     "motionHint": "Spente tiene tutto fermo. Scatenate lascia che il castello si metta in mostra.",
+    "lighting": "Luce",
+    "lightingHint": "Come cade la luce su schede e pulsanti. Bordo dà loro un bordo superiore chiaro, e Bagliore illumina anche il colore d'accento e gli interruttori attivi.",
+    "lightOff": "Spenta",
+    "lightEdge": "Bordo",
+    "lightGlow": "Bagliore",
+    "glyphStyle": "Icone",
+    "glyphStyleHint": "Disegna le icone come forme piene o come linee. I loghi dei marchi restano come sono.",
+    "glyphsFilled": "Piene",
+    "glyphsLine": "Linee",
     "off": "Spente",
     "subtle": "Discrete",
     "wild": "Scatenate",
@@ -399,12 +416,10 @@
     "tile": {
       "confirm": "Conferma",
       "needsPassword": {
-        "title": "Pronto non appena c'è una password",
-        "reason": "In questo momento CastleParcel è aperto a tutti, quindi qui non c'è ancora niente da proteggere. Imposta una password qui sopra quando vuoi, e questo sarà pronto."
+        "title": "Pronto non appena c'è una password"
       },
       "notLocal": {
-        "title": "Questo dipende dal tuo servizio di accesso",
-        "reason": "Accedi tramite {name}. Configura lì l'autenticazione a due fattori e le passkey."
+        "title": "Questo dipende dal tuo servizio di accesso"
       },
       "password": {
         "hint": "Una password di {min} caratteri o più è difficile da indovinare, ma ne funziona anche una più corta. Cambiarla chiude tutte le altre sessioni.",
@@ -412,7 +427,6 @@
         "viaService": "Accedi tramite {name}, quindi questo account qui non ha una password.",
         "set": "Impostata",
         "none": "Ancora nessuna password",
-        "noneHint": "Impostane una e entra solo chi la conosce.",
         "change": "Modifica",
         "add": "Imposta una password",
         "current": "Password attuale",
@@ -453,7 +467,6 @@
         "state": "Stato",
         "on": "Attiva",
         "none": "Non ancora configurata",
-        "noneHint": "Configurala e una password rubata da sola non farà entrare nessuno.",
         "off": "Disattiva",
         "setUp": "Configura",
         "codes": "Codici di recupero",
@@ -485,7 +498,6 @@
         "hint": "Una passkey ti fa entrare con l'impronta, il volto o il PIN del dispositivo. La tua password continua a valere.",
         "add": "Aggiungi passkey",
         "none": "Ancora nessuna passkey",
-        "noneHint": "Aggiungine una ed entri qui senza digitare nulla.",
         "created": "Aggiunta {when}",
         "used": "Ultimo uso {when}",
         "never": "Mai usata",
@@ -521,7 +533,6 @@
         "hint": "Script e altri programmi entrano con un token API, senza la tua password. Un token non può mai fare più di te.",
         "create": "Crea token",
         "none": "Ancora nessun token",
-        "noneHint": "Script e altri programmi entrano con un token.",
         "read": "Lettura",
         "all": "Lettura e scrittura",
         "created": "creato {when}",
@@ -555,6 +566,7 @@
         "unnamed": "Servizio di accesso",
         "hint": "Un servizio di accesso fa entrare le persone tramite OpenID Connect, e la pagina di accesso mostra il suo pulsante finché è attivo.",
         "add": "Aggiungi un servizio di accesso",
+        "none": "Ancora nessun servizio di accesso",
         "untested": "Non ancora provato",
         "paused": "In pausa",
         "show": "Nella pagina di accesso",

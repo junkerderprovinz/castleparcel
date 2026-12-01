@@ -43,8 +43,9 @@ const licensesPath = join(webroot, "third-party-licenses.md");
 const kept = (file) => readFileSync(join(repoRoot, "scripts", "licenses", file), "utf8");
 const shipped = (name) => readFileSync(join(repoRoot, "node_modules", name, "LICENSE"), "utf8");
 // The worker's libsodium, and the packages that ship no LICENSE file, with the text from their repository.
+// GlimStone's core ships only the license of its Lucide line glyphs, so its own goes above it.
 const licenses = completeLicenses(readFileSync(licensesPath, "utf8"), [
-  licensed("@glimstone/core", kept("glimstone.txt")),
+  { ...licensed("@glimstone/core", kept("glimstone.txt")), above: true },
   licensed("@glimstone/vue", kept("glimstone.txt")),
   licensed("@rive-app/canvas-lite", kept("rive-app-canvas-lite.txt")),
   licensed("qrcode-generator", kept("qrcode-generator.txt")),

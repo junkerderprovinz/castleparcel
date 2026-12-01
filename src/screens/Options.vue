@@ -28,7 +28,7 @@ const count = computed({ get: () => send.count, set: (v: number | null) => { sen
       <div v-else class="cp-rows" role="list">
         <ListRow v-for="x in send.items" :key="x.id" :name="x.file.name" role="listitem">
           <template #tile><G :n="fileGlyph(x.file.name)" /></template>
-          <template #badges><span class="cp-size glim-num">{{ size(x.file.size) }}</span></template>
+          <template #value>{{ size(x.file.size) }}</template>
           <template #actions><Button variant="icon" :compact-below="640" :label="t('common.remove')" label-key="IconClose" @click="removeFile(x.id)" /></template>
         </ListRow>
       </div>
@@ -43,7 +43,7 @@ const count = computed({ get: () => send.count, set: (v: number | null) => { sen
         <Select v-model="send.expiry" :options="expiries" list-id="cp-expiry" data-cp="expiry" />
       </FieldRow>
       <FieldRow :label="t('options.downloads')" :hint="t('options.downloadsHint')">
-        <Selector v-model="send.limit" :items="limits" size="sm" activation="manual" inline button-height pairs-on-phone data-cp="limit" />
+        <Selector v-model="send.limit" :items="limits" size="sm" activation="manual" inline button-height data-cp="limit" />
       </FieldRow>
       <FieldRow v-if="send.limit === 'count'" :label="t('options.maxDownloads')">
         <NumberField v-model="count" data-cp="max-downloads" />

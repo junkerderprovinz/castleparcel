@@ -26,6 +26,12 @@ test("a package the bundle does not list is added with its text", () => {
   assert.match(md, /\n## libsodium-sumo - 0\.8\.4 \(ISC\)\n\nCopyright \(c\) 2015-2026\n$/);
 });
 
+test("a package whose license file covers only a part of it gets its own text above that file", () => {
+  const md = completeLicenses(vite, [{ name: "@vue/shared", version: "3.5.45", license: "MIT", text: "Copyright (c) Vue\n", above: true }]);
+  assert.match(md, /## @vue\/shared - 3\.5\.45 \(MIT\)\n\nCopyright \(c\) Vue\n\nThe MIT License \(MIT\)\n\nCopyright \(c\) 2018-present, Yuxi \(Evan\) You\n$/);
+  assert.equal(completeLicenses(md, [{ name: "@vue/shared", version: "3.5.45", license: "MIT", text: "Copyright (c) Vue\n", above: true }]), md);
+});
+
 test("a section without a license text is reported", () => {
   assert.deepEqual(sectionsWithoutText(vite), ["@rive-app/canvas-lite - 2.49.4 (MIT)"]);
   assert.deepEqual(sectionsWithoutText(completeLicenses(vite, [{ name: "@rive-app/canvas-lite", version: "2.49.4", license: "MIT", text: "MIT" }])), []);

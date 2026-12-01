@@ -3,15 +3,24 @@
 // ./i18n.ts) and the last upload choices in lib/prefs.ts.
 import {
   applyAccent,
+  applyGlyphs,
+  applyLayout,
+  applyLight,
   applyMotion,
   applyOled,
   applyRainbow,
   applyShape,
   DEFAULT_ACCENT,
+  DEFAULT_GLYPHS,
+  DEFAULT_LAYOUT,
+  DEFAULT_LIGHT,
   labelModeChanged,
   setLabelMode,
   storedOled,
+  type GlyphStyle,
   type LabelMode,
+  type Layout,
+  type Light,
 } from "@glimstone/core";
 import { reactive, watch } from "vue";
 
@@ -27,6 +36,11 @@ const DEFAULTS = {
   accent: DEFAULT_ACCENT,
   shape: "round",
   motion: "subtle",
+  light: DEFAULT_LIGHT as Light,
+  glyphs: DEFAULT_GLYPHS as GlyphStyle,
+  layout: DEFAULT_LAYOUT as Layout,
+  /** The settings pages in the order the visitor dragged the tiles into, empty for the app's own. */
+  settingsOrder: [] as string[],
   labelsButtons: "textGlyph" as LabelMode,
   rainbow: false,
   reactive: false,
@@ -66,6 +80,9 @@ export function applyPrefs(serverAccent: string | null) {
   applyAccent(accentOf(serverAccent));
   applyShape(prefs.shape);
   applyMotion(prefs.motion);
+  applyLight(prefs.light);
+  applyGlyphs(prefs.glyphs);
+  applyLayout(prefs.layout);
   setLabelMode("buttons", prefs.labelsButtons);
   setLabelMode("tabs", prefs.labelsButtons);
   labelModeChanged();

@@ -6,9 +6,10 @@
 const heading = (p) => `## ${p.name} - ${p.version} (${p.license})`;
 
 /**
- * Puts each package's text under its heading, adding the heading at the end when Vite did not list it.
+ * Puts each package's text under its heading, adding the heading at the end when Vite did not list it. With `above`
+ * the text goes over whatever Vite found, for a package whose only license file covers a part it bundles.
  * @param {string} md Vite's license file
- * @param {{ name: string, version: string, license: string, text: string }[]} packages
+ * @param {{ name: string, version: string, license: string, text: string, above?: boolean }[]} packages
  */
 export function completeLicenses(md, packages) {
   let out = md;
@@ -22,6 +23,10 @@ export function completeLicenses(md, packages) {
     const after = at + heading(p).length + 1;
     const next = out.indexOf("\n## ", after);
     const body = out.slice(after, next === -1 ? out.length : next);
+    if (p.above && body.trim() && !body.trimStart().startsWith(text.trim())) {
+      out = out.slice(0, after) + "\n" + text + out.slice(after);
+      continue;
+    }
     if (body.trim()) continue;
     out = out.slice(0, after) + "\n" + text + (next === -1 ? "" : "\n") + out.slice(next === -1 ? out.length : next + 1);
   }

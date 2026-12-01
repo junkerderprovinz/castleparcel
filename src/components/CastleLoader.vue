@@ -90,6 +90,6 @@ watch(canvas, (el, _, onCleanup) => {
 .castle.live .castle-logo { opacity: 0; }
 .castle.live .castle-stage { opacity: 1; }
 @media (prefers-reduced-motion: no-preference) {
-  .castle-logo, .castle-stage { transition: opacity var(--motion-content-dur, .22s) ease; }
+  .castle-logo, .castle-stage { transition: opacity var(--motion-content-dur) var(--motion-ease); }
 }
 </style>

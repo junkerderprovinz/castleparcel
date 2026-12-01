@@ -18,5 +18,5 @@ const actions = computed<WindowAction[]>(() => [{ label: props.go, labelKey: pro
 
 <style scoped>
 .gs-give-appeal, .gs-give-text { margin: 0; line-height: 1.55; }
-.gs-give-text { margin-top: .9rem; color: var(--carbon-text-sub); }
+.gs-give-text { margin-top: .9rem; color: var(--stone-text-sub); }
 </style>

@@ -3,7 +3,7 @@
 // render inertly so nothing runs against the page: text as text in a <pre>,
 // an SVG only inside an <img>, a PDF in an <embed>. The arrows step through
 // the files that have a preview, and the download is the window's forward step.
-import { EmptyState, Window, type WindowAction } from '@glimstone/vue';
+import { BusyRing, EmptyState, Window, type WindowAction } from '@glimstone/vue';
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { size } from '@/src/format';
 import { fileGlyph, glyph } from '@/src/glyphs';
@@ -55,7 +55,7 @@ const actions = computed<WindowAction[]>(() => [
 <template>
   <Window :title="item.name" size="wide" :actions="actions" :start="item.size === null ? undefined : size(item.size)" :text="windowWords()" class="cp-preview" @close="emit('close')">
     <div class="cp-preview-body" :class="shown?.kind" data-cp="preview-body">
-      <span v-if="loading" class="cp-spin" aria-hidden="true"></span>
+      <BusyRing v-if="loading" size="large" />
       <pre v-else-if="shown?.kind === 'text'" class="cp-text-preview">{{ shown.text }}</pre>
       <img v-else-if="shown?.kind === 'image'" :src="shown.url" :alt="item.name">
       <video v-else-if="shown?.kind === 'video'" :src="shown.url" controls></video>

@@ -280,7 +280,15 @@
       "info": "Infó",
       "signin": "Bejelentkezés",
       "fortress": "Erőd"
-    }
+    },
+    "groups": {
+      "app": "Alkalmazás",
+      "services": "Fiókok és szolgáltatások",
+      "connection": "Kapcsolat",
+      "system": "Rendszer"
+    },
+    "tileOrder": "Csempék sorrendje",
+    "tileOrderHint": "Tarts lenyomva egy csempét a beállítások oszlopában, és húzd el, vagy nyomd meg rajta az Altot és egy nyílbillentyűt."
   },
   "general": {
     "sending": "Küldés",
@@ -315,6 +323,15 @@
     "square": "Szögletes",
     "motion": "Mozgás",
     "motionHint": "Kikapcsolva minden mozdulatlan. Vadul a vár kicsit felvághat.",
+    "lighting": "Fény",
+    "lightingHint": "Hogyan esik a fény a kártyákra és a gombokra. Az Él világos felső szélt ad nekik, a Ragyogás pedig a kiemelőszínt és a bekapcsolt kapcsolókat is megvilágítja.",
+    "lightOff": "Ki",
+    "lightEdge": "Él",
+    "lightGlow": "Ragyogás",
+    "glyphStyle": "Ikonok",
+    "glyphStyleHint": "Az ikonokat kitöltött formákként vagy vonalakként rajzolja. A márkalogók változatlanok maradnak.",
+    "glyphsFilled": "Kitöltött",
+    "glyphsLine": "Vonalas",
     "off": "Ki",
     "subtle": "Finom",
     "wild": "Vad",
@@ -395,12 +412,10 @@
     "tile": {
       "confirm": "Megerősítés",
       "needsPassword": {
-        "title": "Kész, amint van jelszó",
-        "reason": "A CastleParcel most mindenki előtt nyitva áll, így itt még nincs mit védeni. Állítson be fent jelszót, amikor csak szeretne, és ez készen áll."
+        "title": "Kész, amint van jelszó"
       },
       "notLocal": {
-        "title": "Ez a bejelentkezési szolgáltatásához tartozik",
-        "reason": "Ezzel jelentkezik be: {name}. A kéttényezős hitelesítést és az azonosítókulcsokat ott állítsa be."
+        "title": "Ez a bejelentkezési szolgáltatásához tartozik"
       },
       "password": {
         "hint": "Egy {min} vagy több karakteres jelszót nehéz kitalálni, de rövidebb is működik. A módosítása minden más munkamenetet lezár.",
@@ -408,7 +423,6 @@
         "viaService": "Ezzel jelentkezik be: {name}, ezért ennek a fióknak itt nincs jelszava.",
         "set": "Beállítva",
         "none": "Még nincs jelszó",
-        "noneHint": "Állítson be egyet, és csak az léphet be, aki ismeri.",
         "change": "Módosítás",
         "add": "Jelszó beállítása",
         "current": "Jelenlegi jelszó",
@@ -447,7 +461,6 @@
         "state": "Állapot",
         "on": "Be",
         "none": "Még nincs beállítva",
-        "noneHint": "Állítsa be, és egy ellopott jelszó egymagában senkit sem enged be.",
         "off": "Ki",
         "setUp": "Beállítás",
         "codes": "Helyreállítási kódok",
@@ -478,7 +491,6 @@
         "hint": "Az azonosítókulcs az ujjlenyomatával, az arcával vagy az eszköze PIN-kódjával jelentkezteti be. A jelszava továbbra is működik.",
         "add": "Azonosítókulcs hozzáadása",
         "none": "Még nincs azonosítókulcs",
-        "noneHint": "Adjon hozzá egyet, és itt gépelés nélkül jelentkezik be.",
         "created": "Hozzáadva {when}",
         "used": "Utoljára használva {when}",
         "never": "Még nem használt",
@@ -514,7 +526,6 @@
         "hint": "A szkriptek és más programok API-tokennel jelentkeznek be, a jelszava nélkül. Egy token soha nem tehet többet, mint ön.",
         "create": "Token létrehozása",
         "none": "Még nincs token",
-        "noneHint": "A szkriptek és más programok ezzel jelentkeznek be.",
         "read": "Olvasás",
         "all": "Olvasás és írás",
         "created": "létrehozva {when}",
@@ -547,6 +558,7 @@
         "unnamed": "Bejelentkezési szolgáltatás",
         "hint": "A bejelentkezési szolgáltatás OpenID Connecten keresztül jelentkezteti be az embereket, és a bejelentkezési oldal mutatja a gombját, amíg be van kapcsolva.",
         "add": "Bejelentkezési szolgáltatás hozzáadása",
+        "none": "Még nincs bejelentkezési szolgáltatás",
         "untested": "Még nincs tesztelve",
         "paused": "Szüneteltetve",
         "show": "A bejelentkezési oldalon",

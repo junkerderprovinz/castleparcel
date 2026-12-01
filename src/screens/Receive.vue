@@ -167,7 +167,7 @@ async function submit() {
           <div class="cp-rows" role="list" data-cp="files">
             <ListRow v-for="x in share.items" :key="x.index" :name="x.name" role="listitem">
               <template #tile><img v-if="share.thumbs[x.index]" class="cp-thumb" :src="share.thumbs[x.index]" alt=""><G v-else :n="fileGlyph(x.name)" /></template>
-              <template #badges><span v-if="x.size !== null" class="cp-size glim-num">{{ size(x.size) }}</span></template>
+              <template v-if="x.size !== null" #value>{{ size(x.size) }}</template>
               <template #actions>
                 <Button variant="icon" :compact-below="640" :label="t('common.preview')" label-key="IconEye" :disabled="!kindOfEntry(x) || !canPick()" :title="previewTitle(x)" data-cp="preview" @click="shown = x" />
                 <Button v-if="canPick() && several()" variant="icon" :compact-below="640" :label="t('common.download')" label-key="IconDownload" data-cp="download-one" @click="one(x)" />

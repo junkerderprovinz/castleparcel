@@ -59,14 +59,14 @@ const actions = computed<WindowAction[]>(() => [
 
 <style scoped>
 .cp-notes { display: flex; flex-direction: column; gap: .6rem; line-height: 1.55; }
-.cp-notes-heading { margin: .6rem 0 0; font-size: var(--text-title, 1rem); font-weight: 600; color: var(--carbon-text); }
+.cp-notes-heading { margin: .6rem 0 0; font-size: var(--text-title); font-weight: var(--font-weight-strong); color: var(--stone-text); }
 .cp-notes-heading:first-child { margin-top: 0; }
-.cp-notes-text, .cp-notes-list { margin: 0; color: var(--carbon-text-sub); }
+.cp-notes-text, .cp-notes-list { margin: 0; color: var(--stone-text-sub); }
 .cp-notes-list { padding-inline-start: 1.25rem; display: flex; flex-direction: column; gap: .3rem; }
-.cp-notes strong { color: var(--carbon-text); font-weight: 600; }
+.cp-notes strong { color: var(--stone-text); font-weight: var(--font-weight-strong); }
 .cp-notes a { color: var(--accent-ink); text-decoration: underline; }
 .cp-notes code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .9em; overflow-wrap: anywhere; }
-.cp-notes-wait { display: flex; align-items: center; gap: .5rem; margin: 0; color: var(--carbon-text-sub); }
+.cp-notes-wait { display: flex; align-items: center; gap: .5rem; margin: 0; color: var(--stone-text-sub); }
 .cp-notes-failed { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
-.cp-notes-failed p { margin: 0; color: var(--carbon-text-sub); }
+.cp-notes-failed p { margin: 0; color: var(--stone-text-sub); }
 </style>

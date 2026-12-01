@@ -1,13 +1,17 @@
-// Glyphs by name from GlimStone's assortment and the few drawn here, and which one a file gets by its kind.
+// Glyphs by name from GlimStone's assortment and the few drawn here, and which one a file gets by its kind. Each
+// carries its filled and its line drawing, so the glyph style setting switches them without a render.
+import { glyphArt } from '@glimstone/core';
 import coreGlyphs from '@glimstone/core/glyphs.json';
+import coreLines from '@glimstone/core/glyphs-line.json';
 import { setGlyphResolver } from '@glimstone/vue';
 import { type FunctionalComponent, h } from 'vue';
 import { GAP_GLYPHS } from '@/src/gs-gaps/glyphs';
 
 type Glyph = { viewBox: string; svg: string };
+const LINES = new Map((coreLines as { name: string; svg: string }[]).map((l) => [l.name, l]));
 const GLYPHS: Record<string, Glyph> = {
-  ...Object.fromEntries((coreGlyphs as (Glyph & { name: string })[]).map((g) => [g.name, { viewBox: g.viewBox, svg: g.svg.replace(/\s+/g, ' ') }])),
-  ...GAP_GLYPHS,
+  ...Object.fromEntries((coreGlyphs as (Glyph & { name: string })[]).map((g) => [g.name, glyphArt({ viewBox: g.viewBox, svg: g.svg.replace(/\s+/g, ' ') }, LINES.get(g.name))])),
+  ...Object.fromEntries(Object.entries(GAP_GLYPHS).map(([name, g]) => [name, glyphArt(g, { svg: g.line })])),
 };
 
 // Glyphs that point along the line of text, which a right to left page mirrors.

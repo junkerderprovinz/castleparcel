@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.4] - 2026-12-01
+
+### Added
+
+- **Lighting, icons and layout under Settings, Appearance.** Lighting gives cards and buttons a light top edge or a soft glow, Icons draws every symbol filled or as lines, and Layout shows your settings with cards or without them.
+- **Settings tiles stay where you put them.** Drag a tile in the settings column, or press Alt and an arrow key on it. Reset tile order on the Appearance page puts them back.
+
+### Changed
+
+- **GlimStone 5.0.3.** The page, the cards and the text are stone, with a faint touch of your accent colour, and no card or field has a frame any more. IBM Plex Sans is the new font, and Noto steps in for the scripts Plex does not cover.
+- **Without cards, the settings pages stand in a light list** under small group titles. On a phone, Settings opens on that list, and every page has a link back to it.
+- **File sizes line up** in a column of their own in every file list.
+- **Empty cards on the Sign-in tab are quiet:** just a symbol and a short title, such as "No sign-in service yet".
+- **New words in all 42 languages** for lighting, icons, the settings groups, the tile order and an empty list of sign-in services.
+
 ## [2.2.3] - 2026-11-29
 
 ### Changed
