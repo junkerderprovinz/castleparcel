@@ -7,13 +7,15 @@ toolchain go1.27.4
 require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/gofrs/flock v0.13.2
-	github.com/junkerderprovinz/parleyport v1.3.9
+	github.com/junkerderprovinz/parleyport v1.4.0
 	github.com/tus/tusd/v2 v2.10.4
 	golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0
 	modernc.org/sqlite v1.63.0
 )
 
 require (
+	filippo.io/age v1.4.0 // indirect
+	filippo.io/hpke v0.4.0 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
 	github.com/coreos/go-oidc/v3 v3.21.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
@@ -37,6 +39,7 @@ require (
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/time v0.16.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.5] - 2026-12-04
+
+### Changed
+
+- **ParleyPort 1.4.0.** Every call between CastleParcel and another app in your fortress is sealed to that one app with an age key built on post-quantum hybrid keys (ML-KEM-768 with X25519). Each app works out its key from the one it already has, so nobody has to pair again, and apps that have not updated yet keep answering as before.
+
 ## [2.2.4] - 2026-12-01
 
 ### Added
