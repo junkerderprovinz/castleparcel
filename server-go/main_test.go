@@ -513,3 +513,31 @@ func TestRouter_CreatingRequestsIsRateLimited(t *testing.T) {
 		t.Fatalf("request 11 status = %d, want 429", last)
 	}
 }
+
+func TestRouter_ListsTheYggdrasilAndAgeTheBuildCarries(t *testing.T) {
+	h := newFullRouter(t, nil)
+
+	rec := get(h, "/api/components")
+	var got []struct {
+		Name       string `json:"name"`
+		Version    string `json:"version"`
+		RepoURL    string `json:"repoUrl"`
+		LicenseURL string `json:"licenseUrl"`
+	}
+	if err := json.Unmarshal(rec.Body.Bytes(), &got); err != nil {
+		t.Fatalf("/api/components status %d, body %q: %v", rec.Code, rec.Body.String(), err)
+	}
+	versions := map[string]string{}
+	for _, c := range got {
+		if c.RepoURL == "" || c.LicenseURL == "" {
+			t.Errorf("%s comes without its repository or licence", c.Name)
+		}
+		versions[c.Name] = c.Version
+	}
+	if !strings.HasPrefix(versions["age"], "v1.") {
+		t.Errorf("age = %q, want the version from go.mod", versions["age"])
+	}
+	if !strings.HasPrefix(versions["Yggdrasil"], "v0.") {
+		t.Errorf("Yggdrasil = %q, want the release the fork builds on", versions["Yggdrasil"])
+	}
+}

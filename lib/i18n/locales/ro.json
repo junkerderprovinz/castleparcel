@@ -386,7 +386,9 @@
     "notesLoading": "Se încarcă notele de lansare…",
     "notesFailed": "Notele de lansare nu au putut fi încărcate aici. Deschide-le pe GitHub.",
     "notesRetry": "Încearcă din nou",
-    "notesOnGitHub": "Vezi lansarea completă pe GitHub"
+    "notesOnGitHub": "Vezi lansarea completă pe GitHub",
+    "yggdrasilHint": "Folosit când dispozitivele se conectează direct prin propriul tău relay.",
+    "ageHint": "Sigilează apelurile pentru dispozitivul căruia îi sunt destinate, cu chei post-cuantice."
   },
   "signin": {
     "name": "Nume",

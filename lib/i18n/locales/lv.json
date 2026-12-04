@@ -386,7 +386,9 @@
     "notesLoading": "Ielādē izlaidumu piezīmes…",
     "notesFailed": "Neizdevās šeit ielādēt izlaidumu piezīmes. Atveriet tās GitHub.",
     "notesRetry": "Mēģināt vēlreiz",
-    "notesOnGitHub": "Skatīt pilnu izlaidumu GitHub"
+    "notesOnGitHub": "Skatīt pilnu izlaidumu GitHub",
+    "yggdrasilHint": "Tiek izmantots, kad ierīces savienojas tieši caur tavu paša releju.",
+    "ageHint": "Aizzīmogo pieprasījumus ierīcei, kurai tie paredzēti, ar postkvantu atslēgām."
   },
   "signin": {
     "name": "Vārds",

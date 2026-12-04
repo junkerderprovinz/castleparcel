@@ -382,7 +382,9 @@
     "notesLoading": "Väljalaskemärkmete laadimine…",
     "notesFailed": "Väljalaskemärkmeid ei õnnestunud siin laadida. Ava need GitHubis.",
     "notesRetry": "Proovi uuesti",
-    "notesOnGitHub": "Vaata täielikku väljalasket GitHubis"
+    "notesOnGitHub": "Vaata täielikku väljalasket GitHubis",
+    "yggdrasilHint": "Kasutatakse, kui seadmed ühenduvad otse sinu enda relee kaudu.",
+    "ageHint": "Pitseerib päringud seadmele, kellele need on mõeldud, kvantkindlate võtmetega."
   },
   "signin": {
     "name": "Nimi",

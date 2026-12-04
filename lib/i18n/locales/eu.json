@@ -382,7 +382,9 @@
     "notesLoading": "Bertsio-oharrak kargatzen…",
     "notesFailed": "Ezin izan dira bertsio-oharrak hemen kargatu. Ireki GitHub-en.",
     "notesRetry": "Saiatu berriro",
-    "notesOnGitHub": "Ikusi bertsio osoa GitHub-en"
+    "notesOnGitHub": "Ikusi bertsio osoa GitHub-en",
+    "yggdrasilHint": "Gailuak zure relay propioaren bidez zuzenean konektatzen direnean erabiltzen da.",
+    "ageHint": "Deiak zigilatzen ditu zuzenduta dauden gailurako, gako postkuantikoekin."
   },
   "signin": {
     "name": "Izena",

@@ -382,7 +382,9 @@
     "notesLoading": "Ladataan julkaisutietoja…",
     "notesFailed": "Julkaisutietoja ei voitu ladata tässä. Avaa ne GitHubissa.",
     "notesRetry": "Yritä uudelleen",
-    "notesOnGitHub": "Näytä koko julkaisu GitHubissa"
+    "notesOnGitHub": "Näytä koko julkaisu GitHubissa",
+    "yggdrasilHint": "Käytetään, kun laitteet yhdistyvät suoraan oman välityspalvelimesi kautta.",
+    "ageHint": "Sinetöi kutsut sille laitteelle, jolle ne on tarkoitettu, kvanttikestävillä avaimilla."
   },
   "signin": {
     "name": "Nimi",

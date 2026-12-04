@@ -378,7 +378,9 @@
     "notesLoading": "正在加载发行说明…",
     "notesFailed": "无法在此加载发行说明。请在 GitHub 上打开。",
     "notesRetry": "重试",
-    "notesOnGitHub": "在 GitHub 上查看完整发行版"
+    "notesOnGitHub": "在 GitHub 上查看完整发行版",
+    "yggdrasilHint": "设备通过你自己的中继直接相连时使用。",
+    "ageHint": "用后量子密钥封存调用，只有目标设备才能打开。"
   },
   "signin": {
     "name": "名称",

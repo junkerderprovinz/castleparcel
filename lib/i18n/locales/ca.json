@@ -386,7 +386,9 @@
     "notesLoading": "Carregant les notes de la versió…",
     "notesFailed": "No s'han pogut carregar aquí les notes de la versió. Obre-les a GitHub.",
     "notesRetry": "Torna-ho a provar",
-    "notesOnGitHub": "Mira la versió completa a GitHub"
+    "notesOnGitHub": "Mira la versió completa a GitHub",
+    "yggdrasilHint": "S'utilitza quan els dispositius es connecten directament a través del vostre propi relay.",
+    "ageHint": "Segella les crides per al dispositiu al qual van destinades, amb claus postquàntiques."
   },
   "signin": {
     "name": "Nom",

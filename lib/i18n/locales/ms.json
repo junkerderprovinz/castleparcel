@@ -378,7 +378,9 @@
     "notesLoading": "Memuatkan nota keluaran…",
     "notesFailed": "Nota keluaran gagal dimuatkan di sini. Buka di GitHub.",
     "notesRetry": "Cuba lagi",
-    "notesOnGitHub": "Lihat keluaran penuh di GitHub"
+    "notesOnGitHub": "Lihat keluaran penuh di GitHub",
+    "yggdrasilHint": "Digunakan apabila peranti bersambung terus melalui relay anda sendiri.",
+    "ageHint": "Memeterai panggilan untuk peranti yang dituju, dengan kunci pasca-kuantum."
   },
   "signin": {
     "name": "Nama",

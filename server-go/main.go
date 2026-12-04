@@ -254,6 +254,7 @@ func newRouter(cfg config.Config, db *sql.DB, auth *signin.Auth, hub *notices.Hu
 	releases := api.NewReleases()
 	r.Get("/api/latest-release", api.LatestReleaseHandler(releases))
 	r.Get("/api/release-notes/{tag}", api.ReleaseNotesHandler(releases))
+	r.Get("/api/components", api.ComponentsHandler())
 
 	r.Get(clientmanifest.Path, client.ManifestHandler())
 	r.Get(clientmanifest.TemplatePath, client.TemplateHandler())

@@ -382,7 +382,9 @@
     "notesLoading": "Lade Release-Notes…",
     "notesFailed": "Release-Notes konnten hier nicht geladen werden. Auf GitHub öffnen.",
     "notesRetry": "Erneut versuchen",
-    "notesOnGitHub": "Vollständige Release-Notes auf GitHub"
+    "notesOnGitHub": "Vollständige Release-Notes auf GitHub",
+    "yggdrasilHint": "Wird genutzt, wenn Geräte über dein eigenes Relay direkt verbunden werden.",
+    "ageHint": "Versiegelt Aufrufe für das Gerät, für das sie bestimmt sind, mit post-quanten-sicheren Schlüsseln."
   },
   "signin": {
     "name": "Name",

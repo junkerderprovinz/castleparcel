@@ -378,7 +378,9 @@
     "notesLoading": "リリースノートを読み込んでいます…",
     "notesFailed": "ここでリリースノートを読み込めませんでした。GitHub で開いてください。",
     "notesRetry": "再試行",
-    "notesOnGitHub": "GitHub で完全なリリースを表示"
+    "notesOnGitHub": "GitHub で完全なリリースを表示",
+    "yggdrasilHint": "自分のリレーを通じてデバイス同士が直接つながるときに使われます。",
+    "ageHint": "呼び出しを宛先のデバイスだけが開けるよう、耐量子鍵で封じます。"
   },
   "signin": {
     "name": "名前",

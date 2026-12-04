@@ -378,7 +378,9 @@
     "notesLoading": "Đang tải ghi chú phát hành…",
     "notesFailed": "Không thể tải ghi chú phát hành tại đây. Hãy mở trên GitHub.",
     "notesRetry": "Thử lại",
-    "notesOnGitHub": "Xem bản phát hành đầy đủ trên GitHub"
+    "notesOnGitHub": "Xem bản phát hành đầy đủ trên GitHub",
+    "yggdrasilHint": "Được dùng khi các thiết bị kết nối trực tiếp qua relay của riêng bạn.",
+    "ageHint": "Niêm phong các lệnh gọi cho đúng thiết bị nhận, bằng khóa hậu lượng tử."
   },
   "signin": {
     "name": "Tên",

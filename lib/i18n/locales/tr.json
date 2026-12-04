@@ -382,7 +382,9 @@
     "notesLoading": "Sürüm notları yükleniyor…",
     "notesFailed": "Sürüm notları burada yüklenemedi. GitHub'da aç.",
     "notesRetry": "Tekrar dene",
-    "notesOnGitHub": "Sürümün tamamını GitHub'da görüntüle"
+    "notesOnGitHub": "Sürümün tamamını GitHub'da görüntüle",
+    "yggdrasilHint": "Cihazlar kendi relay'in üzerinden doğrudan bağlandığında kullanılır.",
+    "ageHint": "Çağrıları gönderildikleri cihaz için kuantum sonrası anahtarlarla mühürler."
   },
   "signin": {
     "name": "Ad",

@@ -390,7 +390,9 @@
     "notesLoading": "Načítavajú sa poznámky k vydaniu…",
     "notesFailed": "Poznámky k vydaniu sa tu nepodarilo načítať. Otvor ich na GitHube.",
     "notesRetry": "Skúsiť znova",
-    "notesOnGitHub": "Zobraziť celé vydanie na GitHube"
+    "notesOnGitHub": "Zobraziť celé vydanie na GitHube",
+    "yggdrasilHint": "Používa sa, keď sa zariadenia spájajú priamo cez váš vlastný relay.",
+    "ageHint": "Zapečatí volania pre zariadenie, ktorému sú určené, postkvantovými kľúčmi."
   },
   "signin": {
     "name": "Meno",

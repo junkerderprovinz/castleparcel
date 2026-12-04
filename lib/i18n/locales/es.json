@@ -386,7 +386,9 @@
     "notesLoading": "Cargando las notas de la versión…",
     "notesFailed": "No se pudieron cargar las notas de la versión aquí. Ábrelas en GitHub.",
     "notesRetry": "Reintentar",
-    "notesOnGitHub": "Ver la versión completa en GitHub"
+    "notesOnGitHub": "Ver la versión completa en GitHub",
+    "yggdrasilHint": "Se usa cuando los dispositivos se conectan directamente a través de tu propio relay.",
+    "ageHint": "Sella las llamadas para el dispositivo al que van dirigidas, con claves poscuánticas."
   },
   "signin": {
     "name": "Nombre",

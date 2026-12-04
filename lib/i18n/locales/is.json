@@ -382,7 +382,9 @@
     "notesLoading": "Hleð útgáfuathugasemdum…",
     "notesFailed": "Ekki tókst að hlaða útgáfuathugasemdum hér. Opnaðu þær á GitHub.",
     "notesRetry": "Reyna aftur",
-    "notesOnGitHub": "Skoða fulla útgáfu á GitHub"
+    "notesOnGitHub": "Skoða fulla útgáfu á GitHub",
+    "yggdrasilHint": "Notað þegar tæki tengjast beint í gegnum þitt eigið relay.",
+    "ageHint": "Innsiglar köll fyrir tækið sem þau eru ætluð, með lyklum sem standast skammtatölvur."
   },
   "signin": {
     "name": "Heiti",

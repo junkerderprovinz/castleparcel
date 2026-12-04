@@ -386,7 +386,9 @@
     "notesLoading": "A carregar as notas de lançamento…",
     "notesFailed": "Não foi possível carregar aqui as notas de lançamento. Abre-as no GitHub.",
     "notesRetry": "Tentar novamente",
-    "notesOnGitHub": "Ver o lançamento completo no GitHub"
+    "notesOnGitHub": "Ver o lançamento completo no GitHub",
+    "yggdrasilHint": "Usado quando os dispositivos se ligam diretamente através do seu próprio relay.",
+    "ageHint": "Sela as chamadas para o dispositivo a que se destinam, com chaves pós-quânticas."
   },
   "signin": {
     "name": "Nome",

@@ -382,7 +382,9 @@
     "notesLoading": "Laster inn utgivelsesnotater…",
     "notesFailed": "Utgivelsesnotatene kunne ikke lastes inn her. Åpne dem på GitHub.",
     "notesRetry": "Prøv igjen",
-    "notesOnGitHub": "Se hele utgivelsen på GitHub"
+    "notesOnGitHub": "Se hele utgivelsen på GitHub",
+    "yggdrasilHint": "Brukes når enheter kobler seg direkte til hverandre gjennom ditt eget relay.",
+    "ageHint": "Forsegler kall for enheten de er ment for, med post-kvante-nøkler."
   },
   "signin": {
     "name": "Navn",

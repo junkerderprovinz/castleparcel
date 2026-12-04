@@ -390,7 +390,9 @@
     "notesLoading": "Wczytywanie informacji o wersji…",
     "notesFailed": "Nie udało się tutaj wczytać informacji o wersji. Otwórz je w GitHub.",
     "notesRetry": "Spróbuj ponownie",
-    "notesOnGitHub": "Zobacz pełne wydanie na GitHub"
+    "notesOnGitHub": "Zobacz pełne wydanie na GitHub",
+    "yggdrasilHint": "Używany, gdy urządzenia łączą się bezpośrednio przez Twój własny relay.",
+    "ageHint": "Pieczętuje wywołania dla urządzenia, do którego są przeznaczone, kluczami postkwantowymi."
   },
   "signin": {
     "name": "Nazwa",

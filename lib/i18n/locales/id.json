@@ -378,7 +378,9 @@
     "notesLoading": "Memuat catatan rilis…",
     "notesFailed": "Catatan rilis gagal dimuat di sini. Buka di GitHub.",
     "notesRetry": "Coba lagi",
-    "notesOnGitHub": "Lihat rilis lengkap di GitHub"
+    "notesOnGitHub": "Lihat rilis lengkap di GitHub",
+    "yggdrasilHint": "Dipakai saat perangkat terhubung langsung lewat relay milik Anda sendiri.",
+    "ageHint": "Menyegel panggilan untuk perangkat yang dituju, dengan kunci pasca-kuantum."
   },
   "signin": {
     "name": "Nama",

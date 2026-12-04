@@ -382,7 +382,9 @@
     "notesLoading": "Release-opmerkingen laden…",
     "notesFailed": "De release-opmerkingen konden hier niet worden geladen. Open ze op GitHub.",
     "notesRetry": "Opnieuw proberen",
-    "notesOnGitHub": "Volledige release op GitHub bekijken"
+    "notesOnGitHub": "Volledige release op GitHub bekijken",
+    "yggdrasilHint": "Gebruikt wanneer apparaten rechtstreeks verbinden via je eigen relay.",
+    "ageHint": "Verzegelt aanroepen voor het apparaat waarvoor ze bedoeld zijn, met post-kwantumsleutels."
   },
   "signin": {
     "name": "Naam",

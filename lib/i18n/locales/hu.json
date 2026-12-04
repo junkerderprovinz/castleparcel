@@ -382,7 +382,9 @@
     "notesLoading": "Kiadási megjegyzések betöltése…",
     "notesFailed": "A kiadási megjegyzéseket itt nem sikerült betölteni. Nyisd meg őket a GitHubon.",
     "notesRetry": "Próbáld újra",
-    "notesOnGitHub": "Teljes kiadás megtekintése a GitHubon"
+    "notesOnGitHub": "Teljes kiadás megtekintése a GitHubon",
+    "yggdrasilHint": "Akkor használatos, amikor az eszközök közvetlenül kapcsolódnak az Ön saját relayén keresztül.",
+    "ageHint": "Lepecsételi a hívásokat annak az eszköznek, amelynek szólnak, posztkvantum kulcsokkal."
   },
   "signin": {
     "name": "Név",

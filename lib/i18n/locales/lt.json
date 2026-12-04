@@ -390,7 +390,9 @@
     "notesLoading": "Įkeliamos leidimo pastabos…",
     "notesFailed": "Nepavyko čia įkelti leidimo pastabų. Atidaryk jas GitHub.",
     "notesRetry": "Bandyti dar kartą",
-    "notesOnGitHub": "Žiūrėti visą leidimą GitHub"
+    "notesOnGitHub": "Žiūrėti visą leidimą GitHub",
+    "yggdrasilHint": "Naudojamas, kai įrenginiai jungiasi tiesiogiai per tavo paties relę.",
+    "ageHint": "Užantspauduoja užklausas tam įrenginiui, kuriam jos skirtos, postkvantiniais raktais."
   },
   "signin": {
     "name": "Vardas",

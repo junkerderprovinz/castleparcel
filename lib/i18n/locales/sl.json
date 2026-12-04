@@ -390,7 +390,9 @@
     "notesLoading": "Nalaganje opomb o izdaji…",
     "notesFailed": "Opomb o izdaji tukaj ni bilo mogoče naložiti. Odpri jih na GitHubu.",
     "notesRetry": "Poskusi znova",
-    "notesOnGitHub": "Ogled celotne izdaje na GitHubu"
+    "notesOnGitHub": "Ogled celotne izdaje na GitHubu",
+    "yggdrasilHint": "Uporablja se, ko se naprave povežejo neposredno prek vašega lastnega relaya.",
+    "ageHint": "Zapečati klice za napravo, ki so ji namenjeni, s postkvantnimi ključi."
   },
   "signin": {
     "name": "Ime",

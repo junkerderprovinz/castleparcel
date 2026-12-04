@@ -382,7 +382,9 @@
     "notesLoading": "Loading release notes…",
     "notesFailed": "Couldn't load the release notes here. Open them on GitHub.",
     "notesRetry": "Try again",
-    "notesOnGitHub": "View full release on GitHub"
+    "notesOnGitHub": "View full release on GitHub",
+    "yggdrasilHint": "Used when devices connect directly through your own relay.",
+    "ageHint": "Seals calls for the device they are meant for, with post-quantum keys."
   },
   "signin": {
     "name": "Name",

@@ -386,7 +386,9 @@
     "notesLoading": "Chargement des notes de version…",
     "notesFailed": "Impossible de charger les notes de version ici. Ouvrez-les sur GitHub.",
     "notesRetry": "Réessayer",
-    "notesOnGitHub": "Voir la version complète sur GitHub"
+    "notesOnGitHub": "Voir la version complète sur GitHub",
+    "yggdrasilHint": "Utilisé quand les appareils se connectent directement via votre propre relais.",
+    "ageHint": "Scelle les appels pour l'appareil auquel ils sont destinés, avec des clés post-quantiques."
   },
   "signin": {
     "name": "Nom",

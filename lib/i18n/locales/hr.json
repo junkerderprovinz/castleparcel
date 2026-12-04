@@ -386,7 +386,9 @@
     "notesLoading": "Učitavanje bilješki o izdanju…",
     "notesFailed": "Bilješke o izdanju nisu se mogle učitati ovdje. Otvorite ih na GitHubu.",
     "notesRetry": "Pokušaj ponovno",
-    "notesOnGitHub": "Pogledaj cijelo izdanje na GitHubu"
+    "notesOnGitHub": "Pogledaj cijelo izdanje na GitHubu",
+    "yggdrasilHint": "Koristi se kad se uređaji povezuju izravno preko tvog vlastitog relaya.",
+    "ageHint": "Pečati pozive za uređaj kojem su namijenjeni, postkvantnim ključevima."
   },
   "signin": {
     "name": "Ime",

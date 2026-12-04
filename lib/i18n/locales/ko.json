@@ -378,7 +378,9 @@
     "notesLoading": "릴리스 노트를 불러오는 중…",
     "notesFailed": "여기에서 릴리스 노트를 불러올 수 없습니다. GitHub에서 여세요.",
     "notesRetry": "다시 시도",
-    "notesOnGitHub": "GitHub에서 전체 릴리스 보기"
+    "notesOnGitHub": "GitHub에서 전체 릴리스 보기",
+    "yggdrasilHint": "내 릴레이를 통해 기기끼리 직접 연결될 때 쓰입니다.",
+    "ageHint": "요청을 받을 기기만 열 수 있도록 양자 내성 키로 봉인합니다."
   },
   "signin": {
     "name": "이름",
