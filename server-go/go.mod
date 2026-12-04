@@ -9,8 +9,8 @@ require (
 	github.com/gofrs/flock v0.13.2
 	github.com/junkerderprovinz/parleyport v1.4.1
 	github.com/tus/tusd/v2 v2.10.4
-	golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/exp v0.0.0-20261201173642-769317750722
+	modernc.org/sqlite v1.64.0
 )
 
 require (
