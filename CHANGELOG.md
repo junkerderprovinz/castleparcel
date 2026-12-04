@@ -9,10 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.2.5] - 2026-12-04
 
+### Added
+
+- **The Components card lists Yggdrasil and age.** Under Settings, Info, each shows the version CastleParcel carries with a link to its project, and the (i) beside it says what it is for.
+
 ### Changed
 
-- **ParleyPort 1.4.0.** Every call between CastleParcel and another app in your fortress is sealed to that one app with an age key built on post-quantum hybrid keys (ML-KEM-768 with X25519). Each app works out its key from the one it already has, so nobody has to pair again, and apps that have not updated yet keep answering as before.
+- **Calls to the other apps in your fortress travel sealed with age.** With ParleyPort 1.4.1, every call is sealed to the one app it is for, with post-quantum hybrid keys (ML-KEM-768 with X25519). Each app works out its key from the one it already has, so nobody has to pair again, and apps that have not updated yet keep answering as before.
+- **Apps on your own relay reach each other directly over Yggdrasil.** Each app runs a small Yggdrasil node inside itself, with no extra service and no admin rights, and links up through your relay. Wherever the routers let them, two apps then talk to each other directly and their calls no longer pass through the relay.
 - **GlimStone 5.0.4.** A disabled button stays grey under the pointer and in a Windows contrast theme, and a busy button shows its ring in a contrast theme too.
+- **New words in all 42 languages** for the Yggdrasil and age lines behind the (i).
 
 ## [2.2.4] - 2026-12-01
 
