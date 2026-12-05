@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Apps on the project relay reach each other directly over Yggdrasil.** With ParleyPort 1.4.7, groups on the shared project relay link up over Yggdrasil the same way groups on a relay of your own already do. Wherever the routers let them, two apps talk to each other directly and their calls no longer pass through the relay.
+
+### Fixed
+
+- **An app that keeps calling a peer that just went offline stays connected.** The relay could drop it once the refusals piled up. It slows that app down instead.
+- **After a restart, an app rejoins the Yggdrasil network sooner.** Its node asks the others for fresh signatures right away instead of waiting for them.
+
 ## [2.2.5] - 2026-12-04
 
 ### Added
