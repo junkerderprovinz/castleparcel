@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.6] - 2026-12-05
+
 ### Changed
 
 - **Apps on the project relay reach each other directly over Yggdrasil.** With ParleyPort 1.4.7, groups on the shared project relay link up over Yggdrasil the same way groups on a relay of your own already do. Wherever the routers let them, two apps talk to each other directly and their calls no longer pass through the relay.
