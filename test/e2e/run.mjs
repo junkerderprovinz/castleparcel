@@ -876,6 +876,8 @@ async function castleLoaderPlays() {
 async function onlyTheOwnerSendsOnceThereIsAPassword() {
   const password = "an owner password for the run";
   const page = await open("owner", `${BASE}/settings/signin`);
+  // The card asks for its settings without a session, which the first password would turn away.
+  await page.waitForLoadState("networkidle", WAIT);
   const set = await page.evaluate(async (next) => {
     const r = await fetch("/api/signin/v1/me/password", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ next }) });
     return r.status;
