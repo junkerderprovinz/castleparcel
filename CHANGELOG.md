@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.7] - 2026-12-06
+
+### Changed
+
+- **Fresh building blocks.** CastleParcel moves to GlimStone 5.0.5 and golang.org/x/crypto 0.60.0, and its Yggdrasil node takes the MTU and shutdown fixes in the form upstream merged them.
+
+### Fixed
+
+- **A newcomer no longer waits when a member leaves mid-question.** If a member left the fortress, or turned this CastleParcel away, while it was being asked about a newcomer, the join hung until the 15 second timeout, and every newcomer behind it waited too. With ParleyPort 1.4.9 the join goes through straight away.
+
 ## [2.2.6] - 2026-12-05
 
 ### Changed
