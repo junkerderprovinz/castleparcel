@@ -2,14 +2,14 @@ module github.com/junkerderprovinz/castleparcel/server-go
 
 go 1.26.11
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/gofrs/flock v0.13.2
-	github.com/junkerderprovinz/parleyport v1.4.9
+	github.com/junkerderprovinz/parleyport v1.5.0
 	github.com/tus/tusd/v2 v2.10.4
-	golang.org/x/exp v0.0.0-20261204235906-32bfc6760be1
+	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
 	modernc.org/sqlite v1.64.0
 )
 
