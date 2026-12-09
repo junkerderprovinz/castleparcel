@@ -3,10 +3,13 @@ name: Build & Push Docker Image
 # Builds the multi-arch image and pushes it to GHCR. With the DOCKERHUB_USERNAME
 # variable and DOCKERHUB_TOKEN secret set it also pushes to
 # docker.io/<DOCKERHUB_USERNAME>/castleparcel. A push to another branch builds
-# and smoke-tests without pushing. A push to main gets :edge and
-# :sha-<short>. A vX.Y.Z tag gets :X.Y.Z, :X.Y, :X and :sha-<short>, plus :latest
-# when it is the newest tag. The weekly cron and a manual run rebuild the newest
-# release without the layer cache, under its version tags and :latest.
+# and smoke-tests without pushing. A push to main gets :edge and :sha-<short>,
+# plus :latest when every commit since the newest release came from a Renovate
+# pull request. A vX.Y.Z tag gets :X.Y.Z, :X.Y, :X and :sha-<short>, plus
+# :latest when it is the newest tag. The weekly cron and a manual run rebuild
+# the newest release without the layer cache, under its version tags and
+# :latest, or main under :edge and :latest when it is ahead by Renovate commits
+# only.
 
 on:
   push:
@@ -34,10 +37,18 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
-  # Rebuilds refresh the newest release, which is what people run, not the
-  # tip of main.
+  state:
+    if: github.event_name != 'pull_request' && github.ref_type != 'tag'
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: junkerderprovinz/junkerderprovinz/.github/workflows/release-state.yml@59ddd6f5a35ac6f4a3e623b1a0b2263b8158b191 # main
+
+  # Rebuilds refresh the newest release, which is what people run, unless main
+  # has moved on by Renovate commits alone and latest already carries it.
   release:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: state
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && needs.state.outputs.components-only != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -62,7 +73,7 @@ jobs:
     uses: junkerderprovinz/junkerderprovinz/.github/workflows/glimstone-current.yml@6ccdb3be1ee9d7f406081a4d768baeca4c06e639 # main
 
   build:
-    needs: [release, glimstone]
+    needs: [state, release, glimstone]
     if: ${{ !failure() && !cancelled() }}
     name: Build & Push
     runs-on: ubuntu-latest
@@ -97,23 +108,35 @@ jobs:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      # latest moves only for the newest tag, so re-cutting an older version
-      # cannot drag it backwards. checkout fetches no tags, and sort -V puts
-      # v8.10.0 after v8.9.0, but also v8.10.0-rc1 after v8.10.0, so only tags
-      # this workflow builds count.
-      - name: Is this the newest release tag?
-        id: newest
-        if: github.ref_type == 'tag'
+      # A tag build moves latest only for the newest tag, so re-cutting an older
+      # version cannot drag it backwards. checkout fetches no tags, and sort -V
+      # puts v8.10.0 after v8.9.0, but also v8.10.0-rc1 after v8.10.0, so only
+      # tags this workflow builds count.
+      - name: Does this build move latest?
+        id: latest
+        env:
+          REBUILD_TAG: ${{ needs.release.outputs.tag }}
+          COMPONENTS_ONLY: ${{ needs.state.outputs.components-only }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          git fetch --tags --force --quiet
-          newest=$(git tag -l | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
-          echo "this tag: ${GITHUB_REF_NAME}"
-          echo "newest:   ${newest}"
-          if [ "$newest" = "${GITHUB_REF_NAME}" ]; then
-            echo "is_newest=true" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          move=false
+          if [ "${GITHUB_REF_TYPE}" = tag ]; then
+            git fetch --tags --force --quiet
+            newest=$(git tag -l | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
+            echo "this tag: ${GITHUB_REF_NAME}, newest: ${newest}"
+            if [ "${newest}" = "${GITHUB_REF_NAME}" ]; then
+              move=true
+            fi
+          elif [ -n "${REBUILD_TAG}" ]; then
+            move=true
+          elif [ "${GITHUB_REF}" = "refs/heads/${DEFAULT_BRANCH}" ] && [ "${COMPONENTS_ONLY}" = true ]; then
+            move=true
+          fi
+          echo "move=${move}" >> "$GITHUB_OUTPUT"
+          if [ "${move}" = true ]; then
             echo "-> this build moves :latest"
           else
-            echo "is_newest=false" >> "$GITHUB_OUTPUT"
             echo "-> this build leaves :latest where it is"
           fi
 
@@ -124,9 +147,10 @@ jobs:
           images: |
             ${{ env.IMAGE_NAME }}
             name=docker.io/${{ vars.DOCKERHUB_USERNAME }}/castleparcel,enable=${{ vars.DOCKERHUB_USERNAME != '' }}
-          # latest is the newest release, so an unreleased merge never reaches
-          # people who pull it, and a rebuild of that release moves it too. The
-          # tip of main goes to edge. The action adds latest on its own for any
+          # latest is the newest release, or main when it differs from that
+          # release by Renovate merges alone, so a change of our own never
+          # reaches people who pull it before its release. The tip of main goes
+          # to edge. The action adds latest on its own for any
           # semver tag unless the flavor turns that off.
           #
           # {{major}} and {{major}}.{{minor}} follow whichever tag built last, so
@@ -137,7 +161,7 @@ jobs:
           tags: |
             type=sha,prefix=sha-,format=short,enable=${{ needs.release.outputs.tag == '' }}
             type=raw,value=edge,enable=${{ github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && needs.release.outputs.tag == '' }}
-            type=raw,value=latest,enable=${{ (github.ref_type == 'tag' && steps.newest.outputs.is_newest == 'true') || needs.release.outputs.tag != '' }}
+            type=raw,value=latest,enable=${{ steps.latest.outputs.move == 'true' }}
             type=semver,pattern={{version}},value=${{ needs.release.outputs.tag }}
             type=semver,pattern={{major}}.{{minor}},value=${{ needs.release.outputs.tag }}
             type=semver,pattern={{major}},value=${{ needs.release.outputs.tag }}
@@ -157,7 +181,7 @@ jobs:
           tags: castleparcel:smoke-amd64
           cache-from: type=gha
           cache-to: type=gha,mode=max
-          no-cache: ${{ needs.release.outputs.tag != '' }}
+          no-cache: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
 
       - name: Build arm64 image for smoke test
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
@@ -169,7 +193,7 @@ jobs:
           tags: castleparcel:smoke-arm64
           cache-from: type=gha
           cache-to: type=gha,mode=max
-          no-cache: ${{ needs.release.outputs.tag != '' }}
+          no-cache: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
 
       # :latest is multi-arch, so a green amd64 alone could still ship a broken
       # arm64 image. arm64 runs under QEMU and gets a larger boot budget.
@@ -233,7 +257,7 @@ jobs:
           sbom: true
           cache-from: type=gha
           cache-to: type=gha,mode=max
-          no-cache: ${{ needs.release.outputs.tag != '' }}
+          no-cache: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
 
       # Mirrors the README to the Docker Hub overview. An access token with read,
       # write and delete scope can edit the description, while the account
