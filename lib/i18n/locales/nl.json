@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Deze bestanden zijn verlopen",
-    "expiredText": "De afzender koos een tijd, en die is voorbij. Vraag of ze de bestanden opnieuw sturen.",
     "burnedTitle": "Al gedownload",
     "burnedText": "Deze bestanden konden een vast aantal keer gedownload worden, en dat aantal is op. Ze staan niet meer op de server.",
     "missingTitle": "Hier is niets",
-    "missingText": "Deze link leidt nergens heen. De share is misschien verlopen, opgebruikt of verwijderd, of er ging een letter verloren bij het kopiëren.",
     "nokeyTitle": "De sleutel ontbreekt",
     "nokeyText": "Het deel van de link na de # bevat de sleutel, en dat is niet aangekomen. Vraag opnieuw om de hele link.",
     "send": "Zelf bestanden versturen"

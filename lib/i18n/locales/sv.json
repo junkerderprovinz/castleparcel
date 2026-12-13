@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Filerna har gått ut",
-    "expiredText": "Avsändaren valde en tid, och den har passerat. Be dem skicka filerna igen.",
     "burnedTitle": "Redan nedladdat",
     "burnedText": "Filerna kunde laddas ner ett visst antal gånger, och det antalet är förbrukat. Nu är de borta från servern.",
     "missingTitle": "Inget här",
-    "missingText": "Den här länken leder ingenstans. Delningen kan ha gått ut, förbrukats eller raderats, eller så föll en bokstav bort när länken kopierades.",
     "nokeyTitle": "Nyckeln saknas",
     "nokeyText": "Delen av länken efter # innehåller nyckeln, och den kom inte fram. Be om hela länken igen.",
     "send": "Skicka dina egna filer"

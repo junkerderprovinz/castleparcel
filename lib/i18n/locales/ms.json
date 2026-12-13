@@ -186,11 +186,9 @@
   },
   "gone": {
     "expiredTitle": "Fail ini sudah tamat tempoh",
-    "expiredText": "Pengirim telah memilih satu tempoh, dan tempoh itu sudah berlalu. Minta mereka menghantar fail sekali lagi.",
     "burnedTitle": "Sudah dimuat turun",
     "burnedText": "Fail ini hanya boleh dimuat turun beberapa kali, dan bilangan itu sudah habis. Fail sudah tiada di pelayan.",
     "missingTitle": "Tiada apa-apa di sini",
-    "missingText": "Pautan ini tidak membawa ke mana-mana. Kiriman itu mungkin sudah tamat tempoh, habis digunakan atau dipadam, atau ada huruf yang tertinggal semasa pautan disalin.",
     "nokeyTitle": "Kuncinya tiada",
     "nokeyText": "Bahagian pautan selepas # menyimpan kunci, dan bahagian itu tidak sampai. Minta pautan penuh sekali lagi.",
     "send": "Hantar fail anda sendiri"

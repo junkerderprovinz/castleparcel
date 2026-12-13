@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Ezek a fájlok lejártak",
-    "expiredText": "A feladó megadott egy időpontot, és az elmúlt. Kérd meg, hogy küldje el újra a fájlokat.",
     "burnedTitle": "Már letöltötték",
     "burnedText": "Ezeket a fájlokat csak meghatározott számú alkalommal lehetett letölteni, és ez elfogyott. Már nincsenek a szerveren.",
     "missingTitle": "Itt nincs semmi",
-    "missingText": "Ez a link nem vezet sehová. A megosztás lejárhatott, elfogyhatott vagy törölhették, vagy egy betű elveszett a link másolásakor.",
     "nokeyTitle": "Hiányzik a kulcs",
     "nokeyText": "A link # utáni része tartalmazza a kulcsot, és az nem érkezett meg. Kérd el újra a teljes linket.",
     "send": "Küldd a saját fájljaidat"

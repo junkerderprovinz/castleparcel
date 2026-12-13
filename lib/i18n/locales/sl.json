@@ -198,11 +198,9 @@
   },
   "gone": {
     "expiredTitle": "Te datoteke so potekle",
-    "expiredText": "Pošiljatelj je izbral rok in ta je minil. Prosi ga, naj ti datoteke pošlje znova.",
     "burnedTitle": "Že preneseno",
     "burnedText": "Te datoteke je bilo mogoče prenesti določeno število krat in to število je porabljeno. Na strežniku jih ni več.",
     "missingTitle": "Tu ni ničesar",
-    "missingText": "Ta povezava ne vodi nikamor. Deljenje je morda poteklo, bilo porabljeno ali izbrisano, ali pa se je pri kopiranju povezave izgubila kakšna črka.",
     "nokeyTitle": "Manjka ključ",
     "nokeyText": "Del povezave za znakom # vsebuje ključ in ni prispel. Prosi še enkrat za celotno povezavo.",
     "send": "Pošlji svoje datoteke"

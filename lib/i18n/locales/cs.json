@@ -198,11 +198,9 @@
   },
   "gone": {
     "expiredTitle": "Tyto soubory vypršely",
-    "expiredText": "Odesílatel zvolil čas a ten už uplynul. Požádejte ho, ať soubory pošle znovu.",
     "burnedTitle": "Už staženo",
     "burnedText": "Tyto soubory šlo stáhnout jen určitý počet krát a ten je vyčerpaný. Na serveru už nejsou.",
     "missingTitle": "Tady nic není",
-    "missingText": "Tento odkaz nikam nevede. Sdílení možná vypršelo, vyčerpalo se nebo bylo smazáno, nebo se při kopírování odkazu ztratilo písmenko.",
     "nokeyTitle": "Chybí klíč",
     "nokeyText": "Část odkazu za znakem # obsahuje klíč a ta nedorazila. Požádejte znovu o celý odkaz.",
     "send": "Poslat vlastní soubory"

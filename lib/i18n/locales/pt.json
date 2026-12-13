@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Estes ficheiros expiraram",
-    "expiredText": "Quem os enviou escolheu um prazo, e já passou. Pede-lhe que os envie outra vez.",
     "burnedTitle": "Já transferidos",
     "burnedText": "Estes ficheiros só podiam ser transferidos um certo número de vezes, e esse número esgotou-se. Já não estão no servidor.",
     "missingTitle": "Não há nada aqui",
-    "missingText": "Este link não leva a lado nenhum. A partilha pode ter expirado, esgotado ou sido eliminada, ou perdeu-se uma letra ao copiar o link.",
     "nokeyTitle": "Falta a chave",
     "nokeyText": "A parte do link depois do # tem a chave, e não chegou. Pede outra vez o link completo.",
     "send": "Enviar os teus ficheiros"

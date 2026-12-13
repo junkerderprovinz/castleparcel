@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Ces fichiers ont expiré",
-    "expiredText": "L’expéditeur a choisi un délai, et il est passé. Demandez-lui de renvoyer les fichiers.",
     "burnedTitle": "Déjà téléchargés",
     "burnedText": "Ces fichiers pouvaient être téléchargés un nombre limité de fois, et ce nombre est atteint. Ils ne sont plus sur le serveur.",
     "missingTitle": "Rien ici",
-    "missingText": "Ce lien ne mène nulle part. Le partage a peut-être expiré, été épuisé ou supprimé, ou une lettre s’est perdue en copiant le lien.",
     "nokeyTitle": "La clé manque",
     "nokeyText": "La partie du lien après le # contient la clé, et elle n’est pas arrivée. Redemandez le lien complet.",
     "send": "Envoyer vos propres fichiers"

@@ -198,11 +198,9 @@
   },
   "gone": {
     "expiredTitle": "Šių failų galiojimas baigėsi",
-    "expiredText": "Siuntėjas pasirinko laiką, ir jis praėjo. Paprašyk atsiųsti failus dar kartą.",
     "burnedTitle": "Jau atsisiųsta",
     "burnedText": "Šiuos failus buvo galima atsisiųsti tam tikrą kartų skaičių, ir jis išnaudotas. Serveryje jų nebėra.",
     "missingTitle": "Čia nieko nėra",
-    "missingText": "Ši nuoroda niekur neveda. Bendrinimas galėjo baigtis, būti išnaudotas ar ištrintas, arba kopijuojant nuorodą pasimetė kokia raidė.",
     "nokeyTitle": "Trūksta rakto",
     "nokeyText": "Nuorodos dalyje po # yra raktas, ir ji neatkeliavo. Paprašyk visos nuorodos dar kartą.",
     "send": "Siųsti savo failus"

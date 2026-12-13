@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Fitxategi hauek iraungi dira",
-    "expiredText": "Bidaltzaileak epe bat aukeratu zuen, eta igaro da. Eskatu berriro bidaltzeko.",
     "burnedTitle": "Dagoeneko deskargatuta",
     "burnedText": "Fitxategi hauek aldi kopuru jakin batean deskarga zitezkeen, eta kopuru hori agortu da. Jada ez daude zerbitzarian.",
     "missingTitle": "Hemen ez dago ezer",
-    "missingText": "Esteka honek ez darama inora. Agian partekatzea iraungi, agortu edo ezabatu egin da, edo letra bat galdu da esteka kopiatzean.",
     "nokeyTitle": "Gakoa falta da",
     "nokeyText": "Estekako # ondorengo zatiak darama gakoa, eta ez da iritsi. Eskatu berriro esteka osoa.",
     "send": "Bidali zure fitxategiak"

@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Filerne er udløbet",
-    "expiredText": "Afsenderen valgte en tid, og den er gået. Bed dem sende filerne igen.",
     "burnedTitle": "Allerede downloadet",
     "burnedText": "Filerne kunne downloades et bestemt antal gange, og det antal er brugt op. De er væk fra serveren.",
     "missingTitle": "Intet her",
-    "missingText": "Dette link fører ingen steder hen. Delingen kan være udløbet, brugt op eller slettet, eller et bogstav er gået tabt, da linket blev kopieret.",
     "nokeyTitle": "Nøglen mangler",
     "nokeyText": "Delen af linket efter # indeholder nøglen, og den kom ikke med. Bed om hele linket igen.",
     "send": "Send dine egne filer"

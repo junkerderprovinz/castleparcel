@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Ove datoteke su istekle",
-    "expiredText": "Pošiljatelj je odabrao rok i on je prošao. Zamoli ga da ti ponovno pošalje datoteke.",
     "burnedTitle": "Već preuzeto",
     "burnedText": "Ove datoteke mogle su se preuzeti određen broj puta i taj je broj potrošen. Više ih nema na poslužitelju.",
     "missingTitle": "Ovdje nema ničega",
-    "missingText": "Ova poveznica ne vodi nikamo. Dijeljenje je možda isteklo, potrošeno je ili izbrisano, ili se pri kopiranju poveznice izgubilo neko slovo.",
     "nokeyTitle": "Nedostaje ključ",
     "nokeyText": "Dio poveznice iza znaka # sadrži ključ i nije stigao. Zatraži ponovno cijelu poveznicu.",
     "send": "Pošalji svoje datoteke"

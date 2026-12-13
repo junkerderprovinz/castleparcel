@@ -7,7 +7,7 @@ import { follow } from '@/src/router';
 
 <template>
   <section class="cp-narrow">
-    <EmptyState :glyph="emptyArt('link')" :title="t('gone.missingTitle')" :hint="t('gone.missingText')">
+    <EmptyState :glyph="emptyArt('link')" :title="t('gone.missingTitle')">
       <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
     </EmptyState>
   </section>

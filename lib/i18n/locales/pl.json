@@ -198,11 +198,9 @@
   },
   "gone": {
     "expiredTitle": "Te pliki wygasły",
-    "expiredText": "Nadawca ustawił czas i ten czas minął. Poproś o ponowne wysłanie plików.",
     "burnedTitle": "Już pobrane",
     "burnedText": "Te pliki można było pobrać określoną liczbę razy i ta liczba się wyczerpała. Nie ma ich już na serwerze.",
     "missingTitle": "Tu nic nie ma",
-    "missingText": "Ten link prowadzi donikąd. Udostępnienie mogło wygasnąć, wyczerpać się albo zostać usunięte, albo przy kopiowaniu zgubiła się jakaś litera.",
     "nokeyTitle": "Brakuje klucza",
     "nokeyText": "Część linku po znaku # zawiera klucz i nie dotarła. Poproś jeszcze raz o cały link.",
     "send": "Wyślij własne pliki"

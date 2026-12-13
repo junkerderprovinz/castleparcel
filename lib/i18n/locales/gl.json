@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Estes ficheiros caducaron",
-    "expiredText": "Quen os enviou escolleu un prazo, e xa pasou. Pídelle que cos volva enviar.",
     "burnedTitle": "Xa descargados",
     "burnedText": "Estes ficheiros podían descargarse un número fixo de veces, e xa se esgotou. Xa non están no servidor.",
     "missingTitle": "Aquí non hai nada",
-    "missingText": "Esta ligazón non leva a ningures. Pode que o envío caducase, se esgotase ou se borrase, ou que se perdese unha letra ao copiala.",
     "nokeyTitle": "Falta a chave",
     "nokeyText": "A parte da ligazón despois do # leva a chave, e non chegou. Pide outra vez a ligazón completa.",
     "send": "Enviar os teus propios ficheiros"

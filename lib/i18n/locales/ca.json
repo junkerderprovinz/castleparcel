@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Aquests fitxers han caducat",
-    "expiredText": "Qui els va enviar va triar un termini, i ja ha passat. Demana-li que te'ls torni a enviar.",
     "burnedTitle": "Ja s'han baixat",
     "burnedText": "Aquests fitxers es podien baixar un nombre determinat de vegades, i ja s'han esgotat. Ja no són al servidor.",
     "missingTitle": "Aquí no hi ha res",
-    "missingText": "Aquest enllaç no porta enlloc. Potser l'enviament ha caducat, s'ha esgotat o s'ha esborrat, o s'ha perdut una lletra en copiar l'enllaç.",
     "nokeyTitle": "Falta la clau",
     "nokeyText": "La part de l'enllaç després del # porta la clau, i no ha arribat. Torna a demanar l'enllaç sencer.",
     "send": "Envia els teus propis fitxers"

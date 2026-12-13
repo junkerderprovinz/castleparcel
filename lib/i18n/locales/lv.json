@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Šo failu termiņš ir beidzies",
-    "expiredText": "Sūtītājs izvēlējās laiku, un tas ir pagājis. Palūdz, lai faili tiek atsūtīti vēlreiz.",
     "burnedTitle": "Jau lejupielādēts",
     "burnedText": "Šos failus varēja lejupielādēt noteiktu reižu skaitu, un tas ir izsmelts. Serverī to vairs nav.",
     "missingTitle": "Te nekā nav",
-    "missingText": "Šī saite ved nekurienē. Kopīgojumam varbūt beidzās termiņš, tas ir izmantots vai izdzēsts, vai arī, kopējot saiti, pazuda kāds burts.",
     "nokeyTitle": "Trūkst atslēgas",
     "nokeyText": "Saites daļā pēc # ir atslēga, un tā neatnāca. Palūdz visu saiti vēlreiz.",
     "send": "Sūtīt savus failus"

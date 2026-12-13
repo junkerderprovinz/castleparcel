@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Need failid on aegunud",
-    "expiredText": "Saatja valis aja ja see on möödas. Palu tal failid uuesti saata.",
     "burnedTitle": "Juba alla laaditud",
     "burnedText": "Neid faile sai alla laadida kindla arvu kordi ja see arv on täis. Serveris neid enam pole.",
     "missingTitle": "Siin pole midagi",
-    "missingText": "See link ei vii kuhugi. Jagamine võib olla aegunud, ära kasutatud või kustutatud, või läks lingi kopeerimisel mõni täht kaduma.",
     "nokeyTitle": "Võti puudub",
     "nokeyText": "Lingi osa pärast märki # sisaldab võtit ja see ei jõudnud kohale. Küsi uuesti kogu linki.",
     "send": "Saada oma failid"

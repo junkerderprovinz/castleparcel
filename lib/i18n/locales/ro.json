@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Aceste fișiere au expirat",
-    "expiredText": "Expeditorul a ales un termen, iar acesta a trecut. Roagă-l să trimită din nou fișierele.",
     "burnedTitle": "Deja descărcate",
     "burnedText": "Aceste fișiere puteau fi descărcate de un număr stabilit de ori, iar numărul s-a epuizat. Nu mai sunt pe server.",
     "missingTitle": "Nimic aici",
-    "missingText": "Acest link nu duce nicăieri. Partajarea poate să fi expirat, să se fi epuizat sau să fi fost ștearsă, ori s-a pierdut o literă la copierea linkului.",
     "nokeyTitle": "Lipsește cheia",
     "nokeyText": "Partea din link de după # conține cheia, iar ea nu a ajuns. Cere din nou linkul întreg.",
     "send": "Trimite-ți propriile fișiere"

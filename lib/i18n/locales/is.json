@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Þessar skrár eru runnar út",
-    "expiredText": "Sendandinn valdi tíma og hann er liðinn. Biddu sendandann að senda skrárnar aftur.",
     "burnedTitle": "Þegar sótt",
     "burnedText": "Það mátti sækja þessar skrár ákveðið oft og það er uppurið. Þær eru farnar af þjóninum.",
     "missingTitle": "Ekkert hér",
-    "missingText": "Þessi hlekkur leiðir ekki neitt. Deilingin gæti hafa runnið út, verið fullnýtt eða eytt, eða stafur týnst þegar hlekkurinn var afritaður.",
     "nokeyTitle": "Lykilinn vantar",
     "nokeyText": "Hluti hlekksins á eftir # geymir lykilinn og hann skilaði sér ekki. Biddu aftur um allan hlekkinn.",
     "send": "Senda þínar eigin skrár"

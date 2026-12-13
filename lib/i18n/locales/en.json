@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "These files have expired",
-    "expiredText": "The sender chose a time, and it has passed. Ask them to send the files again.",
     "burnedTitle": "Already downloaded",
     "burnedText": "These files could be downloaded a set number of times, and that number is used up. They are gone from the server.",
     "missingTitle": "Nothing here",
-    "missingText": "This link leads nowhere. The share may have expired, been used up or deleted, or a letter got lost while copying the link.",
     "nokeyTitle": "The key is missing",
     "nokeyText": "The part of the link after the # holds the key, and it did not arrive. Ask for the whole link again.",
     "send": "Send your own files"

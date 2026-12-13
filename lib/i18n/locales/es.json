@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Estos archivos han caducado",
-    "expiredText": "Quien los envió eligió un plazo, y ya ha pasado. Pídele que te los vuelva a enviar.",
     "burnedTitle": "Ya descargados",
     "burnedText": "Estos archivos se podían descargar un número fijo de veces, y ya se ha agotado. Ya no están en el servidor.",
     "missingTitle": "Aquí no hay nada",
-    "missingText": "Este enlace no lleva a ninguna parte. Puede que haya caducado, que se haya agotado o borrado, o que se perdiera una letra al copiarlo.",
     "nokeyTitle": "Falta la clave",
     "nokeyText": "La parte del enlace tras el # lleva la clave, y no ha llegado. Pide otra vez el enlace completo.",
     "send": "Enviar tus propios archivos"

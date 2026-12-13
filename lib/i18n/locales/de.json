@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Diese Dateien sind abgelaufen",
-    "expiredText": "Wer sie geschickt hat, hat eine Frist gewählt, und die ist vorbei. Bitte um eine neue Sendung.",
     "burnedTitle": "Schon heruntergeladen",
     "burnedText": "Diese Dateien durften nur eine bestimmte Zahl von Malen heruntergeladen werden, und die ist erreicht. Auf dem Server sind sie weg.",
     "missingTitle": "Hier ist nichts",
-    "missingText": "Dieser Link führt ins Leere. Die Freigabe ist vielleicht abgelaufen, aufgebraucht oder gelöscht, oder beim Kopieren ging ein Zeichen verloren.",
     "nokeyTitle": "Der Schlüssel fehlt",
     "nokeyText": "Der Teil des Links hinter dem # trägt den Schlüssel, und der ist nicht angekommen. Bitte noch einmal um den ganzen Link.",
     "send": "Eigene Dateien senden"

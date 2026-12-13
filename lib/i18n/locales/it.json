@@ -194,11 +194,9 @@
   },
   "gone": {
     "expiredTitle": "Questi file sono scaduti",
-    "expiredText": "Chi li ha inviati ha scelto una scadenza, ed è passata. Chiedigli di inviarli di nuovo.",
     "burnedTitle": "Già scaricati",
     "burnedText": "Questi file potevano essere scaricati un numero fisso di volte, e quel numero è esaurito. Sul server non ci sono più.",
     "missingTitle": "Qui non c’è niente",
-    "missingText": "Questo link non porta da nessuna parte. La condivisione potrebbe essere scaduta, esaurita o eliminata, oppure si è persa una lettera copiando il link.",
     "nokeyTitle": "Manca la chiave",
     "nokeyText": "La parte del link dopo il # contiene la chiave, e non è arrivata. Chiedi di nuovo il link completo.",
     "send": "Invia i tuoi file"

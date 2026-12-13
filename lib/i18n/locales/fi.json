@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Nämä tiedostot ovat vanhentuneet",
-    "expiredText": "Lähettäjä valitsi ajan, ja se on nyt kulunut. Pyydä häntä lähettämään tiedostot uudelleen.",
     "burnedTitle": "Jo ladattu",
     "burnedText": "Nämä tiedostot sai ladata tietyn määrän kertoja, ja se määrä on käytetty. Ne on poistettu palvelimelta.",
     "missingTitle": "Täällä ei ole mitään",
-    "missingText": "Tämä linkki ei vie minnekään. Jako on voinut vanhentua, kulua loppuun tai tulla poistetuksi, tai linkistä katosi kirjain kopioidessa.",
     "nokeyTitle": "Avain puuttuu",
     "nokeyText": "Linkin #-merkin jälkeinen osa sisältää avaimen, eikä se tullut perille. Pyydä koko linkki uudelleen.",
     "send": "Lähetä omia tiedostoja"

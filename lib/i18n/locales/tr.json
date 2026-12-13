@@ -190,11 +190,9 @@
   },
   "gone": {
     "expiredTitle": "Bu dosyaların süresi doldu",
-    "expiredText": "Gönderen bir süre seçti ve o süre geçti. Dosyaları yeniden göndermesini iste.",
     "burnedTitle": "Zaten indirildi",
     "burnedText": "Bu dosyalar belirli sayıda indirilebiliyordu ve o sayı doldu. Artık sunucuda değiller.",
     "missingTitle": "Burada bir şey yok",
-    "missingText": "Bu bağlantı hiçbir yere çıkmıyor. Paylaşımın süresi dolmuş, hakkı bitmiş ya da silinmiş olabilir. Belki de bağlantı kopyalanırken bir harf kayboldu.",
     "nokeyTitle": "Anahtar eksik",
     "nokeyText": "Bağlantının # işaretinden sonraki kısmı anahtarı taşır ve o kısım gelmedi. Bağlantının tamamını yeniden iste.",
     "send": "Kendi dosyalarını gönder"

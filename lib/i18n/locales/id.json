@@ -186,11 +186,9 @@
   },
   "gone": {
     "expiredTitle": "File ini sudah kedaluwarsa",
-    "expiredText": "Pengirim memilih batas waktu, dan waktunya sudah lewat. Minta mereka mengirim filenya lagi.",
     "burnedTitle": "Sudah diunduh",
     "burnedText": "File ini hanya bisa diunduh beberapa kali, dan jatahnya sudah habis. File sudah tidak ada di server.",
     "missingTitle": "Tidak ada apa-apa di sini",
-    "missingText": "Tautan ini tidak mengarah ke mana pun. Kirimannya mungkin sudah kedaluwarsa, habis jatahnya, atau dihapus, atau ada huruf yang hilang saat tautan disalin.",
     "nokeyTitle": "Kuncinya hilang",
     "nokeyText": "Bagian tautan setelah # menyimpan kuncinya, dan bagian itu tidak ikut sampai. Minta tautan lengkapnya lagi.",
     "send": "Kirim file milikmu sendiri"

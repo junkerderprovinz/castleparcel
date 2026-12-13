@@ -186,11 +186,9 @@
   },
   "gone": {
     "expiredTitle": "Các tệp này đã hết hạn",
-    "expiredText": "Người gửi đã chọn một thời hạn, và thời hạn đó đã qua. Hãy nhờ họ gửi lại tệp.",
     "burnedTitle": "Đã được tải xuống",
     "burnedText": "Các tệp này chỉ tải được một số lần nhất định, và số lần đó đã hết. Tệp không còn trên máy chủ.",
     "missingTitle": "Không có gì ở đây",
-    "missingText": "Liên kết này không dẫn đến đâu cả. Chia sẻ có thể đã hết hạn, hết lượt hoặc bị xóa, hoặc một ký tự bị mất khi sao chép liên kết.",
     "nokeyTitle": "Thiếu khóa",
     "nokeyText": "Phần liên kết sau dấu # chứa khóa, và phần đó đã không đến nơi. Hãy xin lại toàn bộ liên kết.",
     "send": "Gửi tệp của riêng bạn"
