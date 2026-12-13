@@ -8,8 +8,9 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import AppMark from '@/src/components/AppMark.vue';
 import NoteView from '@/src/components/NoteView.vue';
 import PreviewWindow from '@/src/components/PreviewWindow.vue';
+import { type EmptyKind, emptyArt } from '@/src/emptyArt';
 import { dateTime, fileCount, relative, size } from '@/src/format';
-import { G, fileGlyph, glyph } from '@/src/glyphs';
+import { G, fileGlyph } from '@/src/glyphs';
 import { num, plural, t } from '@/src/i18n';
 import {
   canPick,
@@ -30,7 +31,7 @@ import { follow, route } from '@/src/router';
 import { toast } from '@/src/toast';
 import { eyeWords, shake, toTop } from '@/src/ui';
 
-const GONE_GLYPH: Record<Gone, string> = { expired: 'IconHourglass', burned: 'IconEmpty', missing: 'IconUnlink', nokey: 'IconKeyRevoke' };
+const GONE_ART: Record<Gone, EmptyKind> = { expired: 'expired', burned: 'burned', missing: 'link', nokey: 'nokey' };
 
 void openShare(route.parts[1] ?? '', location.hash);
 onBeforeUnmount(leaveShare);
@@ -88,7 +89,7 @@ async function submit() {
 
     <div :key="share.view" class="cp-panel glim-content-fade" :data-cp="`view-${share.view}`">
       <section v-if="share.view === 'gone'" class="cp-column" data-cp="gone">
-        <EmptyState :glyph="glyph(GONE_GLYPH[share.gone])" :title="t(`gone.${share.gone}Title`)" :hint="t(`gone.${share.gone}Text`)">
+        <EmptyState :glyph="emptyArt(GONE_ART[share.gone])" :title="t(`gone.${share.gone}Title`)" :hint="t(`gone.${share.gone}Text`)">
           <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
         </EmptyState>
       </section>

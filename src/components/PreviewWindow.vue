@@ -5,8 +5,8 @@
 // the files that have a preview, and the download is the window's forward step.
 import { BusyRing, EmptyState, Window, type WindowAction } from '@glimstone/vue';
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { emptyArt } from '@/src/emptyArt';
 import { size } from '@/src/format';
-import { fileGlyph, glyph } from '@/src/glyphs';
 import { t } from '@/src/i18n';
 import { closePreview, loadPreview, type Entry, type Preview } from '@/src/receive';
 import { windowWords } from '@/src/ui';
@@ -61,7 +61,7 @@ const actions = computed<WindowAction[]>(() => [
       <video v-else-if="shown?.kind === 'video'" :src="shown.url" controls></video>
       <audio v-else-if="shown?.kind === 'audio'" :src="shown.url" controls></audio>
       <embed v-else-if="shown?.kind === 'pdf'" :src="shown.url" type="application/pdf">
-      <EmptyState v-else nested :glyph="glyph(fileGlyph(item.name))" :title="note || t('receive.noPreview')" />
+      <EmptyState v-else nested :glyph="emptyArt('preview')" :title="note || t('receive.noPreview')" />
     </div>
   </Window>
 </template>

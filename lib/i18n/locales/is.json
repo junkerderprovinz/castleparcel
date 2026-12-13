@@ -81,8 +81,7 @@
     "metadata": "Fjarlægja lýsigögn mynda",
     "metadataHint": "Upplýsingar um myndavél og GPS-staðsetning eru teknar úr JPEG-myndum fyrir dulkóðun.",
     "upload": "Hlaða upp og deila",
-    "emptyTitle": "Engar skrár hér enn",
-    "emptyHint": "Bættu við skrám til að senda þær."
+    "emptyTitle": "Engar skrár hér enn"
   },
   "expiry": {
     "1h": "1 klukkustund",
@@ -258,7 +257,6 @@
     "title": "Skrár sendar til þín",
     "requestLink": "Beiðnahlekkur",
     "empty": "Ekkert hefur borist enn.",
-    "emptyHint": "Það sem er sent í gegnum beiðnahlekkinn birtist hér.",
     "sentAt": "Sent {when}",
     "note": "Miði",
     "unreadableTitle": "Þessi upphleðsla opnast ekki",

@@ -83,8 +83,7 @@
     "metadata": "Odstrani metapodatke fotografij",
     "metadataHint": "Podatki o fotoaparatu in položaj GPS se pred šifriranjem odstranijo iz fotografij JPEG.",
     "upload": "Naloži in deli",
-    "emptyTitle": "Tukaj še ni datotek",
-    "emptyHint": "Dodaj datoteke, ki jih želiš poslati."
+    "emptyTitle": "Tukaj še ni datotek"
   },
   "expiry": {
     "1h": "1 ura",
@@ -266,7 +265,6 @@
     "title": "Datoteke zate",
     "requestLink": "Povezava zahteve",
     "empty": "Nič še ni prispelo.",
-    "emptyHint": "Vse, kar pride prek povezave zahteve, se prikaže tukaj.",
     "sentAt": "Poslano {when}",
     "note": "Zapisek",
     "unreadableTitle": "Tega nalaganja ni mogoče odpreti",

@@ -80,8 +80,7 @@
     "metadata": "사진 메타데이터 제거",
     "metadataHint": "암호화하기 전에 JPEG 사진에서 카메라 정보와 GPS 위치를 빼요.",
     "upload": "업로드 및 공유",
-    "emptyTitle": "아직 파일이 없어요",
-    "emptyHint": "보낼 파일을 추가해 주세요."
+    "emptyTitle": "아직 파일이 없어요"
   },
   "expiry": {
     "1h": "1시간",
@@ -254,7 +253,6 @@
     "title": "받은 파일",
     "requestLink": "요청 링크",
     "empty": "아직 도착한 것이 없어요.",
-    "emptyHint": "요청 링크로 보낸 것은 여기에 나타나요.",
     "sentAt": "보낸 시각: {when}",
     "note": "메모",
     "unreadableTitle": "이 업로드는 열리지 않아요",

@@ -81,8 +81,7 @@
     "metadata": "Poista kuvan metatiedot",
     "metadataHint": "Kameran tiedot ja GPS-sijainti poistetaan JPEG-kuvista ennen salausta.",
     "upload": "Lähetä ja jaa",
-    "emptyTitle": "Täällä ei ole vielä tiedostoja",
-    "emptyHint": "Lisää tiedostoja, niin voit lähettää ne."
+    "emptyTitle": "Täällä ei ole vielä tiedostoja"
   },
   "expiry": {
     "1h": "1 tunti",
@@ -258,7 +257,6 @@
     "title": "Sinulle lähetetyt tiedostot",
     "requestLink": "Pyyntölinkki",
     "empty": "Mitään ei ole vielä saapunut.",
-    "emptyHint": "Kaikki pyyntölinkin kautta lähetetty näkyy täällä.",
     "sentAt": "Lähetetty: {when}",
     "note": "Muistiinpano",
     "unreadableTitle": "Tätä lähetystä ei voi avata",

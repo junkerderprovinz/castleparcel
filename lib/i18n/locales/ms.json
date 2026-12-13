@@ -80,8 +80,7 @@
     "metadata": "Buang metadata foto",
     "metadataHint": "Butiran kamera dan kedudukan GPS dibuang daripada foto JPEG sebelum penyulitan.",
     "upload": "Muat naik dan kongsi",
-    "emptyTitle": "Belum ada fail di sini",
-    "emptyHint": "Tambah beberapa fail untuk dihantar."
+    "emptyTitle": "Belum ada fail di sini"
   },
   "expiry": {
     "1h": "1 jam",
@@ -254,7 +253,6 @@
     "title": "Fail yang dihantar kepada anda",
     "requestLink": "Pautan permintaan",
     "empty": "Belum ada apa-apa yang tiba.",
-    "emptyHint": "Apa sahaja yang dihantar melalui pautan permintaan akan muncul di sini.",
     "sentAt": "Dihantar {when}",
     "note": "Nota",
     "unreadableTitle": "Muat naik ini tidak boleh dibuka",

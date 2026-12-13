@@ -82,8 +82,7 @@
     "metadata": "Treu les metadades de les fotos",
     "metadataHint": "Les dades de la càmera i la posició GPS surten de les fotos JPEG abans de xifrar-les.",
     "upload": "Puja i comparteix",
-    "emptyTitle": "Encara no hi ha cap fitxer",
-    "emptyHint": "Afegeix fitxers per enviar-los."
+    "emptyTitle": "Encara no hi ha cap fitxer"
   },
   "expiry": {
     "1h": "1 hora",
@@ -262,7 +261,6 @@
     "title": "Fitxers per a tu",
     "requestLink": "Enllaç de sol·licitud",
     "empty": "Encara no ha arribat res.",
-    "emptyHint": "El que s'enviï per l'enllaç de sol·licitud apareixerà aquí.",
     "sentAt": "Enviat el {when}",
     "note": "Nota",
     "unreadableTitle": "Aquesta pujada no s'obre",

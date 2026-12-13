@@ -7,8 +7,8 @@ import { computed, ref } from 'vue';
 import { HttpError } from '@/lib/e2e/http-error';
 import { manageTokenFromFragment, revokeShare } from '@/lib/e2e/manage-link';
 import { confirm } from '@/src/confirm';
+import { emptyArt } from '@/src/emptyArt';
 import { dateTime, size, wait } from '@/src/format';
-import { glyph } from '@/src/glyphs';
 import { num, t } from '@/src/i18n';
 import { follow, route } from '@/src/router';
 import { toast } from '@/src/toast';
@@ -50,7 +50,7 @@ async function remove() {
 <template>
   <section v-if="phase === 'deleted' || phase === 'notfound'" class="cp-narrow" data-cp="manage-end">
     <EmptyState
-      :glyph="glyph(phase === 'deleted' ? 'IconTrash' : 'IconUnlink')"
+      :glyph="emptyArt(phase === 'deleted' ? 'deleted' : 'link')"
       :title="phase === 'deleted' ? t('manage.deletedTitle') : t('manage.notFoundTitle')"
       :hint="phase === 'deleted' ? t('manage.deletedText') : t('manage.notFoundText')"
     >

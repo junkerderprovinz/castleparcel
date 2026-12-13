@@ -81,8 +81,7 @@
     "metadata": "Ta bort fotometadata",
     "metadataHint": "Kamerauppgifter och GPS-position tas bort från JPEG-foton före krypteringen.",
     "upload": "Ladda upp och dela",
-    "emptyTitle": "Inga filer här än",
-    "emptyHint": "Lägg till några filer för att skicka dem."
+    "emptyTitle": "Inga filer här än"
   },
   "expiry": {
     "1h": "1 timme",
@@ -258,7 +257,6 @@
     "title": "Filer till dig",
     "requestLink": "Förfrågningslänk",
     "empty": "Inget har kommit än.",
-    "emptyHint": "Det som skickas via förfrågningslänken dyker upp här.",
     "sentAt": "Skickat {when}",
     "note": "Anteckning",
     "unreadableTitle": "Den här uppladdningen går inte att öppna",

@@ -21,8 +21,9 @@ import { cryptoWorker } from '@/lib/e2e/v2/crypto-worker';
 import NoteView from '@/src/components/NoteView.vue';
 import { baseUrl } from '@/src/config';
 import { confirm } from '@/src/confirm';
+import { emptyArt } from '@/src/emptyArt';
 import { dateTime, fileCount, size } from '@/src/format';
-import { G, fileGlyph, glyph } from '@/src/glyphs';
+import { G, fileGlyph } from '@/src/glyphs';
 import { plural, t } from '@/src/i18n';
 import { follow } from '@/src/router';
 import { toast } from '@/src/toast';
@@ -108,7 +109,7 @@ const files = (up: Extract<CollectedUpload, { readable: true }>) => up.header.fi
 <template>
   <section v-if="phase === 'notfound' || phase === 'closed'" class="cp-narrow" data-cp="collect-end">
     <EmptyState
-      :glyph="glyph(phase === 'closed' ? 'IconTrash' : 'IconUnlink')"
+      :glyph="emptyArt(phase === 'closed' ? 'deleted' : 'link')"
       :title="t(phase === 'closed' ? 'collect.closedTitle' : 'send.notFoundTitle')"
       :hint="t(phase === 'closed' ? 'collect.closedText' : 'send.notFoundText')"
     >
@@ -118,7 +119,7 @@ const files = (up: Extract<CollectedUpload, { readable: true }>) => up.header.fi
   <section v-else class="cp-column">
     <Card :title="t('collect.title')">
       <CopyField v-if="shareLink" :value="shareLink" :label="t('collect.requestLink')" width="fill" :text="copyWords()" data-cp="request-link" />
-      <EmptyState v-if="phase === 'ready' && !uploads.length" nested :glyph="glyph('IconEmpty')" :title="t('collect.empty')" :hint="t('collect.emptyHint')" />
+      <EmptyState v-if="phase === 'ready' && !uploads.length" nested :glyph="emptyArt('inbox')" :title="t('collect.empty')" />
     </Card>
 
     <template v-for="up in uploads" :key="up.id">

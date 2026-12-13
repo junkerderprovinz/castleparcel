@@ -80,8 +80,7 @@
     "metadata": "Hapus metadata foto",
     "metadataHint": "Info kamera dan lokasi GPS dihapus dari foto JPEG sebelum dienkripsi.",
     "upload": "Unggah dan bagikan",
-    "emptyTitle": "Belum ada file di sini",
-    "emptyHint": "Tambahkan beberapa file untuk dikirim."
+    "emptyTitle": "Belum ada file di sini"
   },
   "expiry": {
     "1h": "1 jam",
@@ -254,7 +253,6 @@
     "title": "File yang dikirim untukmu",
     "requestLink": "Tautan permintaan",
     "empty": "Belum ada yang masuk.",
-    "emptyHint": "Apa pun yang dikirim lewat tautan permintaan akan muncul di sini.",
     "sentAt": "Dikirim {when}",
     "note": "Catatan",
     "unreadableTitle": "Unggahan ini tidak bisa dibuka",

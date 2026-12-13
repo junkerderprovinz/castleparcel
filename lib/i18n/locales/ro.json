@@ -82,8 +82,7 @@
     "metadata": "Elimină metadatele foto",
     "metadataHint": "Detaliile camerei și poziția GPS sunt scoase din fotografiile JPEG înainte de criptare.",
     "upload": "Încarcă și partajează",
-    "emptyTitle": "Încă niciun fișier aici",
-    "emptyHint": "Adaugă fișiere ca să le trimiți."
+    "emptyTitle": "Încă niciun fișier aici"
   },
   "expiry": {
     "1h": "1 oră",
@@ -262,7 +261,6 @@
     "title": "Fișiere pentru tine",
     "requestLink": "Linkul cererii",
     "empty": "Încă nu a sosit nimic.",
-    "emptyHint": "Tot ce se trimite prin linkul cererii apare aici.",
     "sentAt": "Trimis {when}",
     "note": "Notă",
     "unreadableTitle": "Această încărcare nu se deschide",

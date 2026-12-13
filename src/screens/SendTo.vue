@@ -14,8 +14,9 @@ import {
 } from '@/lib/e2e/request-flow';
 import { tusUpload } from '@/lib/e2e/tus-upload';
 import { cryptoWorker } from '@/lib/e2e/v2/crypto-worker';
+import { emptyArt } from '@/src/emptyArt';
 import { fileCount, size } from '@/src/format';
-import { G, fileGlyph, glyph } from '@/src/glyphs';
+import { G, fileGlyph } from '@/src/glyphs';
 import { t } from '@/src/i18n';
 import { pickFiles, takeFiles } from '@/src/intake';
 import { follow } from '@/src/router';
@@ -84,7 +85,7 @@ function more() {
   <section v-if="phase === 'notfound' || phase === 'closed' || phase === 'sent'" class="cp-narrow" data-cp="send-end">
     <EmptyState
       v-if="phase === 'sent'"
-      :glyph="glyph('IconCheck')"
+      :glyph="emptyArt('sent')"
       :title="t('send.sentTitle')"
       :hint="t('send.sentText')"
     >
@@ -92,7 +93,7 @@ function more() {
     </EmptyState>
     <EmptyState
       v-else
-      :glyph="glyph(phase === 'closed' ? 'IconEmpty' : 'IconUnlink')"
+      :glyph="emptyArt(phase === 'closed' ? 'full' : 'link')"
       :title="t(phase === 'closed' ? 'send.closedTitle' : 'send.notFoundTitle')"
       :hint="t(phase === 'closed' ? 'send.closedText' : 'send.notFoundText')"
     >
@@ -102,7 +103,7 @@ function more() {
   <section v-else class="cp-column">
     <Card :title="t('send.title')" :hint="t('send.intro')">
       <p v-if="cap !== null" class="cp-text" data-cp="cap">{{ t('send.cap', { size: size(cap) }) }}</p>
-      <EmptyState v-if="!files.length" nested :glyph="glyph('IconUpload')" :title="t('send.choose')" :hint="t('home.drop')" />
+      <EmptyState v-if="!files.length" nested :glyph="emptyArt('add')" :title="t('send.choose')" />
       <div v-else class="cp-rows" role="list">
         <ListRow v-for="(f, i) in files" :key="i" :name="f.name" role="listitem">
           <template #tile><G :n="fileGlyph(f.name)" /></template>

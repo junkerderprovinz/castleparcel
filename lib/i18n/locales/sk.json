@@ -83,8 +83,7 @@
     "metadata": "Odstrániť metadáta fotiek",
     "metadataHint": "Údaje o fotoaparáte a poloha GPS zmiznú z fotiek JPEG ešte pred šifrovaním.",
     "upload": "Nahrať a zdieľať",
-    "emptyTitle": "Zatiaľ tu nie sú žiadne súbory",
-    "emptyHint": "Pridaj súbory, ktoré chceš poslať."
+    "emptyTitle": "Zatiaľ tu nie sú žiadne súbory"
   },
   "expiry": {
     "1h": "1 hodina",
@@ -266,7 +265,6 @@
     "title": "Súbory pre teba",
     "requestLink": "Odkaz žiadosti",
     "empty": "Zatiaľ nič neprišlo.",
-    "emptyHint": "Čokoľvek príde cez odkaz žiadosti, objaví sa tu.",
     "sentAt": "Odoslané {when}",
     "note": "Poznámka",
     "unreadableTitle": "Toto nahratie sa nedá otvoriť",

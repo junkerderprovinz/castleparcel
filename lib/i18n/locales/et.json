@@ -81,8 +81,7 @@
     "metadata": "Eemalda fotode metaandmed",
     "metadataHint": "Kaamera andmed ja GPS-asukoht eemaldatakse JPEG-fotodest enne krüpteerimist.",
     "upload": "Laadi üles ja jaga",
-    "emptyTitle": "Siin pole veel faile",
-    "emptyHint": "Lisa faile, et neid saata."
+    "emptyTitle": "Siin pole veel faile"
   },
   "expiry": {
     "1h": "1 tund",
@@ -258,7 +257,6 @@
     "title": "Sulle saadetud failid",
     "requestLink": "Päringulink",
     "empty": "Midagi pole veel saabunud.",
-    "emptyHint": "Kõik, mis päringulingi kaudu saadetakse, ilmub siia.",
     "sentAt": "Saadetud {when}",
     "note": "Märge",
     "unreadableTitle": "Seda üleslaadimist ei saa avada",

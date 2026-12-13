@@ -81,8 +81,7 @@
     "metadata": "Fotometadata verwijderen",
     "metadataHint": "Cameragegevens en de GPS-locatie gaan uit JPEG-foto's voordat ze versleuteld worden.",
     "upload": "Uploaden en delen",
-    "emptyTitle": "Nog geen bestanden",
-    "emptyHint": "Voeg bestanden toe om ze te versturen."
+    "emptyTitle": "Nog geen bestanden"
   },
   "expiry": {
     "1h": "1 uur",
@@ -258,7 +257,6 @@
     "title": "Bestanden voor jou",
     "requestLink": "Aanvraaglink",
     "empty": "Er is nog niets binnengekomen.",
-    "emptyHint": "Alles wat via de aanvraaglink binnenkomt, verschijnt hier.",
     "sentAt": "Verstuurd {when}",
     "note": "Notitie",
     "unreadableTitle": "Deze upload gaat niet open",

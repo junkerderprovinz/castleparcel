@@ -82,8 +82,7 @@
     "metadata": "Ukloni metapodatke fotografija",
     "metadataHint": "Podaci o fotoaparatu i GPS lokacija uklanjaju se iz JPEG fotografija prije šifriranja.",
     "upload": "Prenesi i podijeli",
-    "emptyTitle": "Ovdje još nema datoteka",
-    "emptyHint": "Dodaj datoteke koje želiš poslati."
+    "emptyTitle": "Ovdje još nema datoteka"
   },
   "expiry": {
     "1h": "1 sat",
@@ -262,7 +261,6 @@
     "title": "Datoteke poslane tebi",
     "requestLink": "Poveznica zahtjeva",
     "empty": "Još ništa nije stiglo.",
-    "emptyHint": "Sve što se pošalje preko poveznice zahtjeva pojavit će se ovdje.",
     "sentAt": "Poslano {when}",
     "note": "Bilješka",
     "unreadableTitle": "Ovaj prijenos se ne otvara",

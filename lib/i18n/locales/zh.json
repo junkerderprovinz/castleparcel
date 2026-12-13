@@ -80,8 +80,7 @@
     "metadata": "移除照片元数据",
     "metadataHint": "加密前会从 JPEG 照片中去掉相机信息和 GPS 位置。",
     "upload": "上传并分享",
-    "emptyTitle": "还没有文件",
-    "emptyHint": "添加一些文件来发送吧。"
+    "emptyTitle": "还没有文件"
   },
   "expiry": {
     "1h": "1 小时",
@@ -254,7 +253,6 @@
     "title": "发给你的文件",
     "requestLink": "请求链接",
     "empty": "还没有收到任何内容。",
-    "emptyHint": "通过请求链接发来的内容会显示在这里。",
     "sentAt": "发送于 {when}",
     "note": "笔记",
     "unreadableTitle": "这个上传打不开",

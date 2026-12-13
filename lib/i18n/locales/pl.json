@@ -83,8 +83,7 @@
     "metadata": "Usuń metadane zdjęć",
     "metadataHint": "Dane aparatu i pozycja GPS znikają ze zdjęć JPEG przed szyfrowaniem.",
     "upload": "Prześlij i udostępnij",
-    "emptyTitle": "Nie ma tu jeszcze plików",
-    "emptyHint": "Dodaj pliki, aby je wysłać."
+    "emptyTitle": "Nie ma tu jeszcze plików"
   },
   "expiry": {
     "1h": "1 godzina",
@@ -266,7 +265,6 @@
     "title": "Pliki dla Ciebie",
     "requestLink": "Link prośby",
     "empty": "Nic jeszcze nie przyszło.",
-    "emptyHint": "Wszystko, co przyjdzie przez link prośby, pojawi się tutaj.",
     "sentAt": "Wysłano {when}",
     "note": "Notatka",
     "unreadableTitle": "Tego przesłania nie da się otworzyć",

@@ -82,8 +82,7 @@
     "metadata": "Rimuovi metadati foto",
     "metadataHint": "I dati della fotocamera e la posizione GPS vengono tolti dalle foto JPEG prima della cifratura.",
     "upload": "Carica e condividi",
-    "emptyTitle": "Ancora nessun file qui",
-    "emptyHint": "Aggiungi dei file per inviarli."
+    "emptyTitle": "Ancora nessun file qui"
   },
   "expiry": {
     "1h": "1 ora",
@@ -262,7 +261,6 @@
     "title": "File per te",
     "requestLink": "Link di richiesta",
     "empty": "Non è ancora arrivato nulla.",
-    "emptyHint": "Quello che arriva tramite il link di richiesta compare qui.",
     "sentAt": "Inviato {when}",
     "note": "Nota",
     "unreadableTitle": "Questo invio non si apre",

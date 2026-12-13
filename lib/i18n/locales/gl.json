@@ -81,8 +81,7 @@
     "metadata": "Quitar metadatos das fotos",
     "metadataHint": "Os datos da cámara e a posición GPS saen das fotos JPEG antes de cifralas.",
     "upload": "Subir e compartir",
-    "emptyTitle": "Aínda non hai ficheiros",
-    "emptyHint": "Engade ficheiros para envialos."
+    "emptyTitle": "Aínda non hai ficheiros"
   },
   "expiry": {
     "1h": "1 hora",
@@ -258,7 +257,6 @@
     "title": "Ficheiros para ti",
     "requestLink": "Ligazón de solicitude",
     "empty": "Aínda non chegou nada.",
-    "emptyHint": "O que se envíe pola ligazón de solicitude aparecerá aquí.",
     "sentAt": "Enviado o {when}",
     "note": "Nota",
     "unreadableTitle": "Esta subida non se abre",

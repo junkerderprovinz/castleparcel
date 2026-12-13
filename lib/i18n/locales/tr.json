@@ -81,8 +81,7 @@
     "metadata": "Fotoğraf meta verilerini kaldır",
     "metadataHint": "Kamera bilgileri ve GPS konumu, şifrelemeden önce JPEG fotoğraflardan çıkarılır.",
     "upload": "Yükle ve paylaş",
-    "emptyTitle": "Henüz dosya yok",
-    "emptyHint": "Göndermek için birkaç dosya ekle."
+    "emptyTitle": "Henüz dosya yok"
   },
   "expiry": {
     "1h": "1 saat",
@@ -258,7 +257,6 @@
     "title": "Sana gelen dosyalar",
     "requestLink": "İstek bağlantısı",
     "empty": "Henüz bir şey gelmedi.",
-    "emptyHint": "İstek bağlantısıyla gönderilen her şey burada görünür.",
     "sentAt": "Gönderildi: {when}",
     "note": "Not",
     "unreadableTitle": "Bu yükleme açılmıyor",

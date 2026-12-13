@@ -81,8 +81,7 @@
     "metadata": "Fotó-metaadatok eltávolítása",
     "metadataHint": "A kamera adatai és a GPS-pozíció titkosítás előtt kikerülnek a JPEG fotókból.",
     "upload": "Feltöltés és megosztás",
-    "emptyTitle": "Még nincs itt fájl",
-    "emptyHint": "Adj hozzá fájlokat a küldéshez."
+    "emptyTitle": "Még nincs itt fájl"
   },
   "expiry": {
     "1h": "1 óra",
@@ -258,7 +257,6 @@
     "title": "Neked küldött fájlok",
     "requestLink": "A kérés linkje",
     "empty": "Még nem érkezett semmi.",
-    "emptyHint": "Ami a kérés linkjén keresztül érkezik, itt jelenik meg.",
     "sentAt": "Elküldve: {when}",
     "note": "Jegyzet",
     "unreadableTitle": "Ez a feltöltés nem nyílik meg",

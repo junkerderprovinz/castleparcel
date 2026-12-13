@@ -83,8 +83,7 @@
     "metadata": "Pašalinti nuotraukų metaduomenis",
     "metadataHint": "Prieš šifruojant iš JPEG nuotraukų pašalinami fotoaparato duomenys ir GPS vieta.",
     "upload": "Įkelti ir bendrinti",
-    "emptyTitle": "Kol kas failų nėra",
-    "emptyHint": "Pridėk failų, kad galėtum juos išsiųsti."
+    "emptyTitle": "Kol kas failų nėra"
   },
   "expiry": {
     "1h": "1 valanda",
@@ -266,7 +265,6 @@
     "title": "Tau atsiųsti failai",
     "requestLink": "Prašymo nuoroda",
     "empty": "Kol kas nieko neatkeliavo.",
-    "emptyHint": "Viskas, kas atsiųsta per prašymo nuorodą, atsiras čia.",
     "sentAt": "Išsiųsta {when}",
     "note": "Užrašas",
     "unreadableTitle": "Šio įkėlimo atidaryti nepavyksta",

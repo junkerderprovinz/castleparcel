@@ -80,8 +80,7 @@
     "metadata": "Xóa siêu dữ liệu ảnh",
     "metadataHint": "Thông tin máy ảnh và vị trí GPS được xóa khỏi ảnh JPEG trước khi mã hóa.",
     "upload": "Tải lên và chia sẻ",
-    "emptyTitle": "Chưa có tệp nào ở đây",
-    "emptyHint": "Thêm vài tệp để gửi đi nhé."
+    "emptyTitle": "Chưa có tệp nào ở đây"
   },
   "expiry": {
     "1h": "1 giờ",
@@ -254,7 +253,6 @@
     "title": "Tệp gửi cho bạn",
     "requestLink": "Liên kết yêu cầu",
     "empty": "Chưa có gì được gửi đến.",
-    "emptyHint": "Những gì gửi qua liên kết yêu cầu sẽ hiện ở đây.",
     "sentAt": "Đã gửi {when}",
     "note": "Ghi chú",
     "unreadableTitle": "Không mở được lượt tải lên này",

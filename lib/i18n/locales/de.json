@@ -81,8 +81,7 @@
     "metadata": "Fotodaten entfernen",
     "metadataHint": "Kameradaten und GPS-Position fliegen vor dem Verschlüsseln aus JPEG-Fotos.",
     "upload": "Hochladen und teilen",
-    "emptyTitle": "Noch keine Dateien drin",
-    "emptyHint": "Füg Dateien hinzu, um sie zu senden."
+    "emptyTitle": "Noch keine Dateien drin"
   },
   "expiry": {
     "1h": "1 Stunde",
@@ -258,7 +257,6 @@
     "title": "Dateien für dich",
     "requestLink": "Anfragelink",
     "empty": "Noch ist nichts angekommen.",
-    "emptyHint": "Was über den Anfragelink geschickt wird, taucht hier auf.",
     "sentAt": "Gesendet {when}",
     "note": "Notiz",
     "unreadableTitle": "Dieser Upload lässt sich nicht öffnen",

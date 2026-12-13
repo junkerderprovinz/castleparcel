@@ -81,8 +81,7 @@
     "metadata": "Fjern fotometadata",
     "metadataHint": "Kameradetaljer og GPS-posisjon fjernes fra JPEG-bilder før krypteringen.",
     "upload": "Last opp og del",
-    "emptyTitle": "Ingen filer her ennå",
-    "emptyHint": "Legg til noen filer for å sende dem."
+    "emptyTitle": "Ingen filer her ennå"
   },
   "expiry": {
     "1h": "1 time",
@@ -258,7 +257,6 @@
     "title": "Filer til deg",
     "requestLink": "Forespørselslenke",
     "empty": "Ingenting har kommet ennå.",
-    "emptyHint": "Det som sendes via forespørselslenken, dukker opp her.",
     "sentAt": "Sendt {when}",
     "note": "Notat",
     "unreadableTitle": "Denne opplastingen kan ikke åpnes",

@@ -2,8 +2,9 @@
 import { Button, Card, EmptyState, FieldRow, ListRow, NumberField, PasswordField, Selector, Toggle } from '@glimstone/vue';
 import { Select } from '@glimstone/vue/Select';
 import { computed } from 'vue';
+import { emptyArt } from '@/src/emptyArt';
 import { fileCount, size } from '@/src/format';
-import { G, fileGlyph, glyph } from '@/src/glyphs';
+import { G, fileGlyph } from '@/src/glyphs';
 import { t } from '@/src/i18n';
 import { pickFiles } from '@/src/intake';
 import { expiryChoices, hasJpeg, passwordMissing, passwordShort, removeFile, resetSend, send, sizes, startUpload, total } from '@/src/upload';
@@ -24,7 +25,7 @@ const count = computed({ get: () => send.count, set: (v: number | null) => { sen
 <template>
   <section class="cp-column">
     <Card :title="t('options.files')" :hint="t('options.filesHint')">
-      <EmptyState v-if="!send.items.length" nested :glyph="glyph('IconEmpty')" :title="t('options.emptyTitle')" :hint="t('options.emptyHint')" />
+      <EmptyState v-if="!send.items.length" nested :glyph="emptyArt('add')" :title="t('options.emptyTitle')" />
       <div v-else class="cp-rows" role="list">
         <ListRow v-for="x in send.items" :key="x.id" :name="x.file.name" role="listitem">
           <template #tile><G :n="fileGlyph(x.file.name)" /></template>

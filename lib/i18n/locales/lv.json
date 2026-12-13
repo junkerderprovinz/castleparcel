@@ -82,8 +82,7 @@
     "metadata": "Noņemt foto metadatus",
     "metadataHint": "Pirms šifrēšanas no JPEG fotoattēliem tiek izņemti kameras dati un GPS atrašanās vieta.",
     "upload": "Augšupielādēt un kopīgot",
-    "emptyTitle": "Vēl nav neviena faila",
-    "emptyHint": "Pievieno failus, lai tos nosūtītu."
+    "emptyTitle": "Vēl nav neviena faila"
   },
   "expiry": {
     "1h": "1 stunda",
@@ -262,7 +261,6 @@
     "title": "Tev atsūtītie faili",
     "requestLink": "Pieprasījuma saite",
     "empty": "Vēl nekas nav pienācis.",
-    "emptyHint": "Viss, kas atsūtīts caur pieprasījuma saiti, parādīsies šeit.",
     "sentAt": "Nosūtīts {when}",
     "note": "Piezīme",
     "unreadableTitle": "Šo augšupielādi nevar atvērt",
