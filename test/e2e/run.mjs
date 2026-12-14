@@ -616,7 +616,7 @@ async function requestRoundTrip() {
   const after = await ctx.newPage();
   after.on("pageerror", (e) => errors.push("collect after close: " + e));
   await after.goto(collectUrl, { waitUntil: "domcontentloaded", ...WAIT });
-  await after.getByText(/has expired, or the link is incomplete/i).waitFor({ timeout: 30_000 });
+  await after.locator("[data-cp=collect-end]").getByText(/no request here/i).waitFor({ timeout: 30_000 });
   console.log("request: sent through the request link, collected and closed through the collect link ✓");
 }
 
