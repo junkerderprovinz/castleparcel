@@ -104,3 +104,39 @@ test("an empty state or end page shows its picture and title with no line under 
     }
   }
 });
+
+const engine = readFileSync(new URL("../src/glimstone-art.css", import.meta.url), "utf8");
+const LEVELS = [":root", ":root[data-motion='wild']", ":root[data-motion='off']", ":root[data-motion='storm']"];
+
+// The art dials each innermost rule with exactly this selector declares.
+function dials(selector: string): string[] {
+  const found = new Set<string>();
+  for (const [, sel, body] of engine.replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    if (sel.trim() !== selector) continue;
+    for (const [, dial] of body.matchAll(/(--motion-art-[a-z-]+)\s*:/g)) found.add(dial);
+  }
+  return [...found].sort();
+}
+
+test("the picture engine loads right after GlimStone's tokens", () => {
+  const main = readFileSync(new URL("../src/main.ts", import.meta.url), "utf8");
+  assert.match(main, /^import "@glimstone\/core\/tokens\.css";\s+import "\.\/glimstone-art\.css";/);
+});
+
+test("the picture engine paints every colour role the pictures use", () => {
+  const roles = new Set(files.flatMap((f) => [...source(f).matchAll(/glim-art-(?:fill|stroke)-[a-z-]+/g)].map((m) => m[0])));
+  assert.ok(roles.size > 0);
+  for (const role of roles) assert.match(engine, new RegExp(`\\.${role} \\{`), role);
+});
+
+test("the picture engine answers every art dial at every motion level", () => {
+  const lively = dials(":root[data-motion='wild']");
+  assert.ok(lively.length >= 6);
+  for (const level of LEVELS) assert.deepEqual(dials(level), lively, level);
+});
+
+test("a picture moves only where the system allows motion", () => {
+  const gate = engine.search(/@media \(prefers-reduced-motion: no-preference\) \{\s*\/\*/);
+  assert.ok(gate > 0);
+  assert.doesNotMatch(engine.slice(0, gate), /animation:/);
+});
