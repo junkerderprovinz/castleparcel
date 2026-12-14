@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.8] - 2026-12-14
+
+### Changed
+
+- **Every empty state has its own picture.** A link that leads nowhere shows a broken chain, expired files an hourglass, used-up downloads an open empty parcel, and a link without its key a padlock beside the key's shadow. A deleted share or a closed request shows a bin. A request shows a letterbox that stays shut while it waits and spills envelopes once it is full. The pictures build up in layers and then move gently, and they stay still when your system asks for less motion.
+- **End pages show only their picture and title.** The line of explanation under an expired, used-up, missing or deleted link and under a closed or full request is gone, and so are the "nothing here yet" hints.
+- **Fresh building blocks.** CastleParcel moves to GlimStone 5.1.2, ParleyPort 1.5.2, Go 1.27.5 and Node.js 24.24.0. With ParleyPort 1.5 the apps in your fortress punch through NAT to reach each other directly wherever the routers allow it, so fewer calls go through the relay.
+- **Dependency updates reach the latest image between releases.** When everything merged since the last release is a dependency update, the image tagged latest is rebuilt with it, without waiting for a new version.
+
+### Fixed
+
+- **The weekly rebuild no longer moves latest back.** It rebuilt the newest published release, so while a new release was still a draft, latest and the major and minor tags fell back to the version before. It now rebuilds the newest version tag.
+
 ## [2.2.7] - 2026-12-06
 
 ### Changed
