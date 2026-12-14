@@ -1,5 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="24.2 23 170.7 128" class="glim-art glim-art-scene" aria-hidden="true">
-  <g id="cp-empty-inbox-post" data-part="post"><rect x="91" y="118" width="18" height="26" rx="4" class="glim-art-fill-stone-shade" /><path d="M108.03 119.39A4 4 0 0 0 105 118H95A4 4 0 0 0 91 122V140A4 4 0 0 0 91.97 142.61Z" class="glim-art-fill-stone" /></g>
-  <g id="cp-empty-inbox-box" data-part="box" class="glim-art-l1"><rect x="56" y="30" width="88" height="96" rx="18" class="glim-art-fill-stone-shade" /><path d="M138.96 35.5A18 18 0 0 0 126 30H74A18 18 0 0 0 56 48V108A18 18 0 0 0 61.04 120.5Z" class="glim-art-fill-stone" /><rect x="68" y="74" width="64" height="40" rx="9" class="glim-art-fill-stone-shade" /><circle cx="120" cy="94" r="4" class="glim-art-fill-detail" /><rect x="70" y="46" width="60" height="12" rx="6" class="glim-art-fill-deep" /></g>
-  <g id="cp-empty-inbox-flag" data-part="flag" class="glim-art-l3"><g class="glim-art-pop"><rect x="144" y="66" width="6" height="34" rx="3" class="glim-art-fill-detail" /><rect x="150" y="74" width="13" height="26" rx="4" class="glim-art-fill-accent-shade" /><path d="M162.2 75.6A4 4 0 0 0 159 74H154A4 4 0 0 0 150 78V96A4 4 0 0 0 150.8 98.4Z" class="glim-art-fill-accent" /></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 23.5 164 123" class="glim-art glim-art-scene" aria-hidden="true">
+  <defs>
+    <clipPath id="cp-empty-inbox-c0"><path d="M57 34H153A27 27 0 0 1 180 61V99Q180 104 175 104H57Z" /></clipPath>
+  </defs>
+  <g id="cp-empty-inbox-post" data-part="post"><rect x="96" y="100" width="18" height="36" rx="4" class="glim-art-fill-stone-shade" /><path d="M113.2 101.6A4 4 0 0 0 110 100H100A4 4 0 0 0 96 104V132A4 4 0 0 0 96.8 134.4Z" class="glim-art-fill-stone" /></g>
+  <g id="cp-empty-inbox-box" data-part="box" class="glim-art-l1"><path d="M57 34H153A27 27 0 0 1 180 61V99Q180 104 175 104H57Z" class="glim-art-fill-stone-shade" /><path d="M57 34H180L57 126Z" clip-path="url(#cp-empty-inbox-c0)" class="glim-art-fill-stone" /></g>
+  <g id="cp-empty-inbox-door" data-part="door" class="glim-art-l2"><path d="M35 104Q30 104 30 99V61A27 27 0 0 1 84 61V99Q84 104 79 104Z" class="glim-art-fill-stone-shade" /><rect x="50" y="42" width="14" height="6" rx="3" class="glim-art-fill-detail" /></g>
+  <g id="cp-empty-inbox-flag" data-part="flag" class="glim-art-l3"><g class="glim-art-pop"><rect x="93" y="67" width="58" height="6" rx="3" class="glim-art-fill-detail" /><rect x="89" y="60" width="24" height="20" rx="4" class="glim-art-fill-accent-shade" /><path d="M111.72 61.07A4 4 0 0 0 109 60H93A4 4 0 0 0 89 64V76A4 4 0 0 0 90.28 78.93Z" class="glim-art-fill-accent" /></g></g>
 </svg>
