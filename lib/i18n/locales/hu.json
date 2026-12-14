@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Ezek a fájlok lejártak",
     "burnedTitle": "Már letöltötték",
-    "burnedText": "Ezeket a fájlokat csak meghatározott számú alkalommal lehetett letölteni, és ez elfogyott. Már nincsenek a szerveren.",
     "missingTitle": "Itt nincs semmi",
     "nokeyTitle": "Hiányzik a kulcs",
-    "nokeyText": "A link # utáni része tartalmazza a kulcsot, és az nem érkezett meg. Kérd el újra a teljes linket.",
     "send": "Küldd a saját fájljaidat"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Törlöd most ezt a megosztást? A link mindenkinek megszűnik működni, és ez nem vonható vissza.",
     "deleted": "Megosztás törölve",
     "deletedTitle": "Megosztás törölve",
-    "deletedText": "A fájlok és a link eltűntek.",
     "deleteFailed": "A törlés nem sikerült. Megpróbálod újra?",
-    "notFoundTitle": "Nincs mit kezelni",
-    "notFoundText": "Ez a kezelési hivatkozás hiányos, vagy a megosztás már lejárt vagy törölve lett."
+    "notFoundTitle": "Nincs mit kezelni"
   },
   "request": {
     "title": "Fájlok kérése",
@@ -242,12 +238,9 @@
     "choose": "Fájlok kiválasztása",
     "send": "Titkosítás és küldés",
     "sentTitle": "Elküldve",
-    "sentText": "Csak az nyithatja meg, aki kérte.",
     "more": "Küldj még",
     "closedTitle": "Ez a kérés megtelt",
-    "closedText": "Már nem fogad több feltöltést.",
     "notFoundTitle": "Itt nincs kérés",
-    "notFoundText": "Ez a kérés lejárt, vagy a link hiányos.",
     "tooLarge": "Ez több, mint amit ez a kérés fogad, ami titkosítás után {size}.",
     "busy": "Túl sok feltöltés fut most erre a kérésre. Próbáld újra, ha valamelyik befejeződött."
   },
@@ -264,8 +257,7 @@
     "close": "Kérés lezárása",
     "closeHint": "Törli a kérést és mindent, ami érkezett rá.",
     "closeQuestion": "Lezárod most a kérést? Minden, ami érkezett rá, törlődik, és ez nem vonható vissza.",
-    "closedTitle": "Kérés lezárva",
-    "closedText": "Minden, ami érkezett rá, törölve."
+    "closedTitle": "Kérés lezárva"
   },
   "settings": {
     "title": "Beállítások",

@@ -199,10 +199,8 @@
   "gone": {
     "expiredTitle": "Platnosť týchto súborov vypršala",
     "burnedTitle": "Už stiahnuté",
-    "burnedText": "Tieto súbory sa dali stiahnuť len určitý počet ráz a ten sa minul. Na serveri už nie sú.",
     "missingTitle": "Nič tu nie je",
     "nokeyTitle": "Chýba kľúč",
-    "nokeyText": "Časť odkazu za znakom # obsahuje kľúč a tá nedorazila. Popros znova o celý odkaz.",
     "send": "Poslať vlastné súbory"
   },
   "manage": {
@@ -217,10 +215,8 @@
     "deleteQuestion": "Vymazať toto zdieľanie hneď teraz? Odkaz prestane fungovať pre všetkých a nedá sa to vrátiť späť.",
     "deleted": "Zdieľanie vymazané",
     "deletedTitle": "Zdieľanie vymazané",
-    "deletedText": "Súbory aj odkaz sú preč.",
     "deleteFailed": "Vymazanie nevyšlo. Skúsiš to znova?",
-    "notFoundTitle": "Nie je čo spravovať",
-    "notFoundText": "Tento odkaz na správu je neúplný, alebo zdieľanie už vypršalo či bolo vymazané."
+    "notFoundTitle": "Nie je čo spravovať"
   },
   "request": {
     "title": "Požiadať o súbory",
@@ -250,12 +246,9 @@
     "choose": "Vybrať súbory",
     "send": "Zašifrovať a odoslať",
     "sentTitle": "Odoslané",
-    "sentText": "Otvoriť to môže iba ten, kto žiadal.",
     "more": "Poslať ďalšie",
     "closedTitle": "Táto žiadosť je plná",
-    "closedText": "Ďalšie nahratia už neprijíma.",
     "notFoundTitle": "Žiadna žiadosť tu nie je",
-    "notFoundText": "Táto žiadosť vypršala, alebo je odkaz neúplný.",
     "tooLarge": "To je viac, než táto žiadosť prijme, a to je {size} po zašifrovaní.",
     "busy": "Do tejto žiadosti teraz beží priveľa nahrávaní. Skús to znova, keď niektoré skončí."
   },
@@ -272,8 +265,7 @@
     "close": "Uzavrieť žiadosť",
     "closeHint": "Vymaže žiadosť aj všetko, čo do nej prišlo.",
     "closeQuestion": "Uzavrieť žiadosť hneď teraz? Všetko, čo do nej prišlo, sa vymaže a nedá sa to vrátiť späť.",
-    "closedTitle": "Žiadosť uzavretá",
-    "closedText": "Všetko, čo do nej prišlo, je vymazané."
+    "closedTitle": "Žiadosť uzavretá"
   },
   "settings": {
     "title": "Nastavenia",

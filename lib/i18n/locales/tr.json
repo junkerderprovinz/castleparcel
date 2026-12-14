@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Bu dosyaların süresi doldu",
     "burnedTitle": "Zaten indirildi",
-    "burnedText": "Bu dosyalar belirli sayıda indirilebiliyordu ve o sayı doldu. Artık sunucuda değiller.",
     "missingTitle": "Burada bir şey yok",
     "nokeyTitle": "Anahtar eksik",
-    "nokeyText": "Bağlantının # işaretinden sonraki kısmı anahtarı taşır ve o kısım gelmedi. Bağlantının tamamını yeniden iste.",
     "send": "Kendi dosyalarını gönder"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Bu paylaşım şimdi silinsin mi? Bağlantı herkes için çalışmayı bırakır ve bu geri alınamaz.",
     "deleted": "Paylaşım silindi",
     "deletedTitle": "Paylaşım silindi",
-    "deletedText": "Dosyalar ve bağlantı artık yok.",
     "deleteFailed": "Silme olmadı. Tekrar dener misin?",
-    "notFoundTitle": "Yönetilecek bir şey yok",
-    "notFoundText": "Bu yönetim bağlantısı eksik ya da paylaşımın süresi dolmuş veya silinmiş."
+    "notFoundTitle": "Yönetilecek bir şey yok"
   },
   "request": {
     "title": "Dosya iste",
@@ -242,12 +238,9 @@
     "choose": "Dosya seç",
     "send": "Şifrele ve gönder",
     "sentTitle": "Gönderildi",
-    "sentText": "Yalnızca isteyen kişi açabilir.",
     "more": "Daha fazla gönder",
     "closedTitle": "Bu istek doldu",
-    "closedText": "Artık yükleme kabul etmiyor.",
     "notFoundTitle": "Burada istek yok",
-    "notFoundText": "Bu isteğin süresi doldu ya da bağlantı eksik.",
     "tooLarge": "Bu, isteğin kabul ettiğinden fazla. Sınır, şifrelemeden sonra {size}.",
     "busy": "Bu isteğe şu anda çok fazla yükleme yapılıyor. Biri bitince tekrar dene."
   },
@@ -264,8 +257,7 @@
     "close": "İsteği kapat",
     "closeHint": "İsteği ve ona gönderilen her şeyi siler.",
     "closeQuestion": "İstek şimdi kapatılsın mı? Ona gönderilen her şey silinir ve bu geri alınamaz.",
-    "closedTitle": "İstek kapatıldı",
-    "closedText": "Ona gönderilen her şey silindi."
+    "closedTitle": "İstek kapatıldı"
   },
   "settings": {
     "title": "Ayarlar",

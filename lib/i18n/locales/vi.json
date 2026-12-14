@@ -187,10 +187,8 @@
   "gone": {
     "expiredTitle": "Các tệp này đã hết hạn",
     "burnedTitle": "Đã được tải xuống",
-    "burnedText": "Các tệp này chỉ tải được một số lần nhất định, và số lần đó đã hết. Tệp không còn trên máy chủ.",
     "missingTitle": "Không có gì ở đây",
     "nokeyTitle": "Thiếu khóa",
-    "nokeyText": "Phần liên kết sau dấu # chứa khóa, và phần đó đã không đến nơi. Hãy xin lại toàn bộ liên kết.",
     "send": "Gửi tệp của riêng bạn"
   },
   "manage": {
@@ -205,10 +203,8 @@
     "deleteQuestion": "Xóa chia sẻ này ngay? Liên kết sẽ ngừng hoạt động với mọi người, và không thể hoàn tác.",
     "deleted": "Đã xóa chia sẻ",
     "deletedTitle": "Đã xóa chia sẻ",
-    "deletedText": "Tệp và liên kết đã không còn nữa.",
     "deleteFailed": "Không xóa được. Thử lại nhé?",
-    "notFoundTitle": "Không có gì để quản lý",
-    "notFoundText": "Liên kết quản lý này không đầy đủ, hoặc chia sẻ đã hết hạn hoặc bị xóa."
+    "notFoundTitle": "Không có gì để quản lý"
   },
   "request": {
     "title": "Yêu cầu tệp",
@@ -238,12 +234,9 @@
     "choose": "Chọn tệp",
     "send": "Mã hóa và gửi",
     "sentTitle": "Đã gửi",
-    "sentText": "Chỉ người yêu cầu mới mở được.",
     "more": "Gửi thêm",
     "closedTitle": "Yêu cầu này đã đầy",
-    "closedText": "Yêu cầu không nhận thêm lượt tải lên nào nữa.",
     "notFoundTitle": "Không có yêu cầu nào ở đây",
-    "notFoundText": "Yêu cầu này đã hết hạn hoặc liên kết không đầy đủ.",
     "tooLarge": "Vượt quá mức yêu cầu này nhận, tức là {size} sau khi mã hóa.",
     "busy": "Đang có quá nhiều lượt tải lên vào yêu cầu này. Hãy thử lại khi một lượt đã xong."
   },
@@ -260,8 +253,7 @@
     "close": "Đóng yêu cầu",
     "closeHint": "Xóa yêu cầu và mọi thứ đã gửi đến.",
     "closeQuestion": "Đóng yêu cầu ngay? Mọi thứ đã gửi đến sẽ bị xóa, và không thể hoàn tác.",
-    "closedTitle": "Đã đóng yêu cầu",
-    "closedText": "Mọi thứ gửi đến đã bị xóa."
+    "closedTitle": "Đã đóng yêu cầu"
   },
   "settings": {
     "title": "Cài đặt",

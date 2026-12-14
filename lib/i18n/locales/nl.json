@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Deze bestanden zijn verlopen",
     "burnedTitle": "Al gedownload",
-    "burnedText": "Deze bestanden konden een vast aantal keer gedownload worden, en dat aantal is op. Ze staan niet meer op de server.",
     "missingTitle": "Hier is niets",
     "nokeyTitle": "De sleutel ontbreekt",
-    "nokeyText": "Het deel van de link na de # bevat de sleutel, en dat is niet aangekomen. Vraag opnieuw om de hele link.",
     "send": "Zelf bestanden versturen"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Deze share nu verwijderen? De link werkt dan voor niemand meer, en dit kan niet ongedaan worden.",
     "deleted": "Share verwijderd",
     "deletedTitle": "Share verwijderd",
-    "deletedText": "De bestanden en de link zijn weg.",
     "deleteFailed": "Verwijderen lukte niet. Nog een keer?",
-    "notFoundTitle": "Niets te beheren",
-    "notFoundText": "Deze beheerlink is onvolledig, of de share is al verlopen of verwijderd."
+    "notFoundTitle": "Niets te beheren"
   },
   "request": {
     "title": "Bestanden opvragen",
@@ -242,12 +238,9 @@
     "choose": "Bestanden kiezen",
     "send": "Versleutelen en versturen",
     "sentTitle": "Verstuurd",
-    "sentText": "Alleen wie erom vroeg kan het openen.",
     "more": "Meer versturen",
     "closedTitle": "Deze aanvraag zit vol",
-    "closedText": "Hij neemt geen uploads meer aan.",
     "notFoundTitle": "Hier is geen aanvraag",
-    "notFoundText": "Deze aanvraag is verlopen of de link is onvolledig.",
     "tooLarge": "Dat is meer dan deze aanvraag aanneemt, en dat is {size} na versleuteling.",
     "busy": "Er lopen nu te veel uploads naar deze aanvraag. Probeer het opnieuw zodra er een klaar is."
   },
@@ -264,8 +257,7 @@
     "close": "Aanvraag sluiten",
     "closeHint": "Verwijdert de aanvraag en alles wat binnenkwam.",
     "closeQuestion": "De aanvraag nu sluiten? Alles wat binnenkwam wordt verwijderd, en dit kan niet ongedaan worden.",
-    "closedTitle": "Aanvraag gesloten",
-    "closedText": "Alles wat binnenkwam is verwijderd."
+    "closedTitle": "Aanvraag gesloten"
   },
   "settings": {
     "title": "Instellingen",

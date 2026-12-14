@@ -187,10 +187,8 @@
   "gone": {
     "expiredTitle": "这些文件已过期",
     "burnedTitle": "已经被下载过了",
-    "burnedText": "这些文件只能下载设定的次数，现在次数已经用完，文件也已从服务器上删除。",
     "missingTitle": "这里什么都没有",
     "nokeyTitle": "缺少密钥",
-    "nokeyText": "链接中 # 后面的部分是密钥，但这部分没有传过来。请向对方重新要一次完整的链接。",
     "send": "发送你自己的文件"
   },
   "manage": {
@@ -205,10 +203,8 @@
     "deleteQuestion": "现在删除此分享吗？链接将对所有人失效，且无法撤销。",
     "deleted": "分享已删除",
     "deletedTitle": "分享已删除",
-    "deletedText": "文件和链接都已删除。",
     "deleteFailed": "没能删除。再试一次？",
-    "notFoundTitle": "没有可管理的内容",
-    "notFoundText": "此管理链接不完整，或分享已过期或已被删除。"
+    "notFoundTitle": "没有可管理的内容"
   },
   "request": {
     "title": "索取文件",
@@ -238,12 +234,9 @@
     "choose": "选择文件",
     "send": "加密并发送",
     "sentTitle": "已发送",
-    "sentText": "只有发出请求的人能打开。",
     "more": "继续发送",
     "closedTitle": "此请求已满",
-    "closedText": "它不再接收上传了。",
     "notFoundTitle": "这里没有请求",
-    "notFoundText": "此请求已过期，或链接不完整。",
     "tooLarge": "超出了此请求的上限，上限是加密后 {size}。",
     "busy": "此请求正在进行的上传太多了。等其中一个完成后再试吧。"
   },
@@ -260,8 +253,7 @@
     "close": "关闭请求",
     "closeHint": "删除请求以及收到的所有内容。",
     "closeQuestion": "现在关闭请求吗？收到的所有内容都会被删除，且无法撤销。",
-    "closedTitle": "请求已关闭",
-    "closedText": "收到的所有内容都已删除。"
+    "closedTitle": "请求已关闭"
   },
   "settings": {
     "title": "设置",

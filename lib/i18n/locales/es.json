@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Estos archivos han caducado",
     "burnedTitle": "Ya descargados",
-    "burnedText": "Estos archivos se podían descargar un número fijo de veces, y ya se ha agotado. Ya no están en el servidor.",
     "missingTitle": "Aquí no hay nada",
     "nokeyTitle": "Falta la clave",
-    "nokeyText": "La parte del enlace tras el # lleva la clave, y no ha llegado. Pide otra vez el enlace completo.",
     "send": "Enviar tus propios archivos"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "¿Eliminar este enlace compartido ahora? Dejará de funcionar para todos, y no se puede deshacer.",
     "deleted": "Enlace eliminado",
     "deletedTitle": "Enlace eliminado",
-    "deletedText": "Los archivos y el enlace ya no están.",
     "deleteFailed": "No se pudo eliminar. ¿Lo intentas otra vez?",
-    "notFoundTitle": "Nada que gestionar",
-    "notFoundText": "Este enlace de gestión está incompleto, o lo compartido ya ha caducado o se ha eliminado."
+    "notFoundTitle": "Nada que gestionar"
   },
   "request": {
     "title": "Pedir archivos",
@@ -246,12 +242,9 @@
     "choose": "Elegir archivos",
     "send": "Cifrar y enviar",
     "sentTitle": "Enviado",
-    "sentText": "Solo quien lo pidió puede abrirlo.",
     "more": "Enviar más",
     "closedTitle": "Esta solicitud está completa",
-    "closedText": "Ya no acepta más envíos.",
     "notFoundTitle": "Aquí no hay ninguna solicitud",
-    "notFoundText": "Esta solicitud ha caducado o el enlace está incompleto.",
     "tooLarge": "Es más de lo que acepta esta solicitud, que son {size} tras el cifrado.",
     "busy": "Ahora mismo hay demasiados envíos en curso a esta solicitud. Vuelve a intentarlo cuando termine alguno."
   },
@@ -268,8 +261,7 @@
     "close": "Cerrar solicitud",
     "closeHint": "Borra la solicitud y todo lo que se le ha enviado.",
     "closeQuestion": "¿Cerrar la solicitud ahora? Se borra todo lo enviado, y no se puede deshacer.",
-    "closedTitle": "Solicitud cerrada",
-    "closedText": "Todo lo enviado se ha borrado."
+    "closedTitle": "Solicitud cerrada"
   },
   "settings": {
     "title": "Ajustes",

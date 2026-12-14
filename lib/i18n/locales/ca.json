@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Aquests fitxers han caducat",
     "burnedTitle": "Ja s'han baixat",
-    "burnedText": "Aquests fitxers es podien baixar un nombre determinat de vegades, i ja s'han esgotat. Ja no són al servidor.",
     "missingTitle": "Aquí no hi ha res",
     "nokeyTitle": "Falta la clau",
-    "nokeyText": "La part de l'enllaç després del # porta la clau, i no ha arribat. Torna a demanar l'enllaç sencer.",
     "send": "Envia els teus propis fitxers"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Vols esborrar aquest enviament ara? L'enllaç deixarà de funcionar per a tothom, i no es pot desfer.",
     "deleted": "Enviament esborrat",
     "deletedTitle": "Enviament esborrat",
-    "deletedText": "Els fitxers i l'enllaç ja no hi són.",
     "deleteFailed": "No s'ha pogut esborrar. Ho tornes a provar?",
-    "notFoundTitle": "Res a gestionar",
-    "notFoundText": "Aquest enllaç de gestió està incomplet, o l'enviament ja ha caducat o s'ha esborrat."
+    "notFoundTitle": "Res a gestionar"
   },
   "request": {
     "title": "Demana fitxers",
@@ -246,12 +242,9 @@
     "choose": "Tria fitxers",
     "send": "Xifra i envia",
     "sentTitle": "Enviat",
-    "sentText": "Només qui ho ha demanat ho pot obrir.",
     "more": "Envia'n més",
     "closedTitle": "Aquesta sol·licitud està plena",
-    "closedText": "Ja no accepta més pujades.",
     "notFoundTitle": "Aquí no hi ha cap sol·licitud",
-    "notFoundText": "Aquesta sol·licitud ha caducat o l'enllaç està incomplet.",
     "tooLarge": "És més del que accepta aquesta sol·licitud, que són {size} després del xifratge.",
     "busy": "Ara mateix hi ha massa pujades en curs cap a aquesta sol·licitud. Torna-ho a provar quan n'acabi alguna."
   },
@@ -268,8 +261,7 @@
     "close": "Tanca la sol·licitud",
     "closeHint": "Esborra la sol·licitud i tot el que s'hi ha enviat.",
     "closeQuestion": "Vols tancar la sol·licitud ara? S'esborra tot el que s'hi ha enviat, i no es pot desfer.",
-    "closedTitle": "Sol·licitud tancada",
-    "closedText": "Tot el que s'hi havia enviat s'ha esborrat."
+    "closedTitle": "Sol·licitud tancada"
   },
   "settings": {
     "title": "Configuració",

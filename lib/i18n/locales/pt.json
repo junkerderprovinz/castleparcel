@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Estes ficheiros expiraram",
     "burnedTitle": "Já transferidos",
-    "burnedText": "Estes ficheiros só podiam ser transferidos um certo número de vezes, e esse número esgotou-se. Já não estão no servidor.",
     "missingTitle": "Não há nada aqui",
     "nokeyTitle": "Falta a chave",
-    "nokeyText": "A parte do link depois do # tem a chave, e não chegou. Pede outra vez o link completo.",
     "send": "Enviar os teus ficheiros"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Eliminar esta partilha agora? O link deixa de funcionar para todos, e não é possível desfazer.",
     "deleted": "Partilha eliminada",
     "deletedTitle": "Partilha eliminada",
-    "deletedText": "Os ficheiros e o link desapareceram.",
     "deleteFailed": "Não deu para eliminar. Tentas outra vez?",
-    "notFoundTitle": "Nada para gerir",
-    "notFoundText": "Este link de gestão está incompleto, ou a partilha já expirou ou foi eliminada."
+    "notFoundTitle": "Nada para gerir"
   },
   "request": {
     "title": "Pedir ficheiros",
@@ -246,12 +242,9 @@
     "choose": "Escolher ficheiros",
     "send": "Encriptar e enviar",
     "sentTitle": "Enviado",
-    "sentText": "Só quem o pediu o pode abrir.",
     "more": "Enviar mais",
     "closedTitle": "Este pedido está cheio",
-    "closedText": "Já não aceita envios.",
     "notFoundTitle": "Não há nenhum pedido aqui",
-    "notFoundText": "Este pedido expirou ou o link está incompleto.",
     "tooLarge": "É mais do que este pedido aceita, que são {size} depois da encriptação.",
     "busy": "Há demasiados envios para este pedido a decorrer agora. Tenta outra vez quando um deles terminar."
   },
@@ -268,8 +261,7 @@
     "close": "Fechar pedido",
     "closeHint": "Elimina o pedido e tudo o que lhe foi enviado.",
     "closeQuestion": "Fechar o pedido agora? Tudo o que lhe foi enviado é eliminado, e não é possível desfazer.",
-    "closedTitle": "Pedido fechado",
-    "closedText": "Tudo o que foi enviado foi apagado."
+    "closedTitle": "Pedido fechado"
   },
   "settings": {
     "title": "Definições",

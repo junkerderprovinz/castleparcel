@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Filerna har gått ut",
     "burnedTitle": "Redan nedladdat",
-    "burnedText": "Filerna kunde laddas ner ett visst antal gånger, och det antalet är förbrukat. Nu är de borta från servern.",
     "missingTitle": "Inget här",
     "nokeyTitle": "Nyckeln saknas",
-    "nokeyText": "Delen av länken efter # innehåller nyckeln, och den kom inte fram. Be om hela länken igen.",
     "send": "Skicka dina egna filer"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Radera delningen nu? Länken slutar fungera för alla, och det går inte att ångra.",
     "deleted": "Delning raderad",
     "deletedTitle": "Delning raderad",
-    "deletedText": "Filerna och länken är borta.",
     "deleteFailed": "Det gick inte att radera. Försök igen?",
-    "notFoundTitle": "Inget att hantera",
-    "notFoundText": "Den här hanteringslänken är ofullständig, eller så har delningen redan gått ut eller raderats."
+    "notFoundTitle": "Inget att hantera"
   },
   "request": {
     "title": "Be om filer",
@@ -242,12 +238,9 @@
     "choose": "Välj filer",
     "send": "Kryptera och skicka",
     "sentTitle": "Skickat",
-    "sentText": "Bara den som frågade kan öppna det.",
     "more": "Skicka fler",
     "closedTitle": "Förfrågan är full",
-    "closedText": "Den tar inte emot fler uppladdningar.",
     "notFoundTitle": "Ingen förfrågan här",
-    "notFoundText": "Förfrågan har gått ut, eller så är länken ofullständig.",
     "tooLarge": "Det är mer än den här förfrågan tar emot, som är {size} efter krypteringen.",
     "busy": "För många uppladdningar till den här förfrågan pågår just nu. Försök igen när någon av dem är klar."
   },
@@ -264,8 +257,7 @@
     "close": "Stäng förfrågan",
     "closeHint": "Raderar förfrågan och allt som skickats till den.",
     "closeQuestion": "Stänga förfrågan nu? Allt som skickats till den raderas, och det går inte att ångra.",
-    "closedTitle": "Förfrågan stängd",
-    "closedText": "Allt som skickats till den är raderat."
+    "closedTitle": "Förfrågan stängd"
   },
   "settings": {
     "title": "Inställningar",

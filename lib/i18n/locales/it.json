@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Questi file sono scaduti",
     "burnedTitle": "Già scaricati",
-    "burnedText": "Questi file potevano essere scaricati un numero fisso di volte, e quel numero è esaurito. Sul server non ci sono più.",
     "missingTitle": "Qui non c’è niente",
     "nokeyTitle": "Manca la chiave",
-    "nokeyText": "La parte del link dopo il # contiene la chiave, e non è arrivata. Chiedi di nuovo il link completo.",
     "send": "Invia i tuoi file"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Eliminare ora questa condivisione? Il link smette di funzionare per tutti, e non si può annullare.",
     "deleted": "Condivisione eliminata",
     "deletedTitle": "Condivisione eliminata",
-    "deletedText": "I file e il link non ci sono più.",
     "deleteFailed": "Eliminazione non riuscita. Riprovi?",
-    "notFoundTitle": "Niente da gestire",
-    "notFoundText": "Questo link di gestione è incompleto, oppure la condivisione è già scaduta o è stata eliminata."
+    "notFoundTitle": "Niente da gestire"
   },
   "request": {
     "title": "Richiedi file",
@@ -246,12 +242,9 @@
     "choose": "Scegli file",
     "send": "Cifra e invia",
     "sentTitle": "Inviato",
-    "sentText": "Solo chi l’ha chiesto può aprirlo.",
     "more": "Invia altro",
     "closedTitle": "Questa richiesta è al completo",
-    "closedText": "Non accetta più invii.",
     "notFoundTitle": "Nessuna richiesta qui",
-    "notFoundText": "Questa richiesta è scaduta oppure il link è incompleto.",
     "tooLarge": "È più di quanto accetta questa richiesta, cioè {size} dopo la cifratura.",
     "busy": "Ci sono troppi invii in corso verso questa richiesta. Riprova quando uno di loro è finito."
   },
@@ -268,8 +261,7 @@
     "close": "Chiudi richiesta",
     "closeHint": "Elimina la richiesta e tutto ciò che è arrivato.",
     "closeQuestion": "Chiudere ora la richiesta? Tutto ciò che è arrivato viene eliminato, e non si può annullare.",
-    "closedTitle": "Richiesta chiusa",
-    "closedText": "Tutto ciò che è arrivato è stato eliminato."
+    "closedTitle": "Richiesta chiusa"
   },
   "settings": {
     "title": "Impostazioni",

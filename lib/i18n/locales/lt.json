@@ -199,10 +199,8 @@
   "gone": {
     "expiredTitle": "Šių failų galiojimas baigėsi",
     "burnedTitle": "Jau atsisiųsta",
-    "burnedText": "Šiuos failus buvo galima atsisiųsti tam tikrą kartų skaičių, ir jis išnaudotas. Serveryje jų nebėra.",
     "missingTitle": "Čia nieko nėra",
     "nokeyTitle": "Trūksta rakto",
-    "nokeyText": "Nuorodos dalyje po # yra raktas, ir ji neatkeliavo. Paprašyk visos nuorodos dar kartą.",
     "send": "Siųsti savo failus"
   },
   "manage": {
@@ -217,10 +215,8 @@
     "deleteQuestion": "Ištrinti šį bendrinimą dabar? Nuoroda nustos veikti visiems, ir to nebus galima atšaukti.",
     "deleted": "Bendrinimas ištrintas",
     "deletedTitle": "Bendrinimas ištrintas",
-    "deletedText": "Failų ir nuorodos nebėra.",
     "deleteFailed": "Ištrinti nepavyko. Bandysi dar kartą?",
-    "notFoundTitle": "Nėra ką tvarkyti",
-    "notFoundText": "Ši valdymo nuoroda neišsami, arba bendrinimas jau baigėsi ar buvo ištrintas."
+    "notFoundTitle": "Nėra ką tvarkyti"
   },
   "request": {
     "title": "Paprašyti failų",
@@ -250,12 +246,9 @@
     "choose": "Pasirinkti failus",
     "send": "Užšifruoti ir siųsti",
     "sentTitle": "Išsiųsta",
-    "sentText": "Atidaryti tai gali tik tas, kuris paprašė.",
     "more": "Siųsti daugiau",
     "closedTitle": "Šis prašymas pilnas",
-    "closedText": "Daugiau įkėlimų jis nebepriima.",
     "notFoundTitle": "Čia prašymo nėra",
-    "notFoundText": "Šis prašymas nebegalioja arba nuoroda neišsami.",
     "tooLarge": "Tai daugiau, nei priima šis prašymas, o jis priima {size} po šifravimo.",
     "busy": "Šiuo metu pagal šį prašymą vyksta per daug įkėlimų. Bandyk dar kartą, kai kuris nors iš jų baigsis."
   },
@@ -272,8 +265,7 @@
     "close": "Uždaryti prašymą",
     "closeHint": "Ištrina prašymą ir viską, kas pagal jį atsiųsta.",
     "closeQuestion": "Uždaryti prašymą dabar? Viskas, kas atsiųsta, bus ištrinta, ir to nebus galima atšaukti.",
-    "closedTitle": "Prašymas uždarytas",
-    "closedText": "Viskas, kas buvo atsiųsta, ištrinta."
+    "closedTitle": "Prašymas uždarytas"
   },
   "settings": {
     "title": "Nustatymai",

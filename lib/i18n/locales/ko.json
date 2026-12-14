@@ -187,10 +187,8 @@
   "gone": {
     "expiredTitle": "파일이 만료됐어요",
     "burnedTitle": "이미 다운로드됐어요",
-    "burnedText": "이 파일은 정해진 횟수만큼만 다운로드할 수 있었고, 그 횟수를 다 썼어요. 서버에서도 사라졌어요.",
     "missingTitle": "여기에 아무것도 없어요",
     "nokeyTitle": "키가 없어요",
-    "nokeyText": "링크에서 # 뒤의 부분이 키인데, 그 부분이 오지 않았어요. 링크 전체를 다시 받아 주세요.",
     "send": "내 파일 보내기"
   },
   "manage": {
@@ -205,10 +203,8 @@
     "deleteQuestion": "이 공유를 지금 삭제할까요? 링크가 모두에게 더 이상 열리지 않고, 되돌릴 수 없어요.",
     "deleted": "공유를 삭제했어요",
     "deletedTitle": "공유를 삭제했어요",
-    "deletedText": "파일과 링크가 사라졌어요.",
     "deleteFailed": "삭제하지 못했어요. 다시 해 볼까요?",
-    "notFoundTitle": "관리할 것이 없어요",
-    "notFoundText": "이 관리 링크가 불완전하거나, 공유가 이미 만료되었거나 삭제되었어요."
+    "notFoundTitle": "관리할 것이 없어요"
   },
   "request": {
     "title": "파일 요청하기",
@@ -238,12 +234,9 @@
     "choose": "파일 선택",
     "send": "암호화하여 보내기",
     "sentTitle": "보냈어요",
-    "sentText": "요청한 사람만 열 수 있어요.",
     "more": "더 보내기",
     "closedTitle": "이 요청은 꽉 찼어요",
-    "closedText": "더 이상 업로드를 받지 않아요.",
     "notFoundTitle": "여기엔 요청이 없어요",
-    "notFoundText": "이 요청이 만료되었거나 링크가 불완전해요.",
     "tooLarge": "이 요청이 받을 수 있는 양을 넘었어요. 한도는 암호화 후 기준 {size}.",
     "busy": "지금 이 요청으로 진행 중인 업로드가 너무 많아요. 하나가 끝나면 다시 해 보세요."
   },
@@ -260,8 +253,7 @@
     "close": "요청 닫기",
     "closeHint": "요청과 받은 모든 것을 삭제해요.",
     "closeQuestion": "지금 요청을 닫을까요? 받은 모든 것이 삭제되고, 되돌릴 수 없어요.",
-    "closedTitle": "요청을 닫았어요",
-    "closedText": "받은 모든 것이 삭제되었어요."
+    "closedTitle": "요청을 닫았어요"
   },
   "settings": {
     "title": "설정",

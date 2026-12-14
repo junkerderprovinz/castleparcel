@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Aceste fișiere au expirat",
     "burnedTitle": "Deja descărcate",
-    "burnedText": "Aceste fișiere puteau fi descărcate de un număr stabilit de ori, iar numărul s-a epuizat. Nu mai sunt pe server.",
     "missingTitle": "Nimic aici",
     "nokeyTitle": "Lipsește cheia",
-    "nokeyText": "Partea din link de după # conține cheia, iar ea nu a ajuns. Cere din nou linkul întreg.",
     "send": "Trimite-ți propriile fișiere"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Ștergi acum această partajare? Linkul nu va mai funcționa pentru nimeni, iar acțiunea nu poate fi anulată.",
     "deleted": "Partajare ștearsă",
     "deletedTitle": "Partajare ștearsă",
-    "deletedText": "Fișierele și linkul au dispărut.",
     "deleteFailed": "Ștergerea nu a mers. Mai încerci o dată?",
-    "notFoundTitle": "Nimic de gestionat",
-    "notFoundText": "Acest link de gestionare este incomplet, sau partajarea a expirat deja ori a fost ștearsă."
+    "notFoundTitle": "Nimic de gestionat"
   },
   "request": {
     "title": "Cere fișiere",
@@ -246,12 +242,9 @@
     "choose": "Alege fișiere",
     "send": "Criptează și trimite",
     "sentTitle": "Trimis",
-    "sentText": "Doar cine a cerut îl poate deschide.",
     "more": "Trimite mai multe",
     "closedTitle": "Această cerere e plină",
-    "closedText": "Nu mai primește încărcări.",
     "notFoundTitle": "Nicio cerere aici",
-    "notFoundText": "Această cerere a expirat sau linkul este incomplet.",
     "tooLarge": "Este mai mult decât primește această cerere, adică {size} după criptare.",
     "busy": "Prea multe încărcări rulează acum în această cerere. Încearcă din nou după ce se termină una dintre ele."
   },
@@ -268,8 +261,7 @@
     "close": "Închide cererea",
     "closeHint": "Șterge cererea și tot ce s-a trimis prin ea.",
     "closeQuestion": "Închizi cererea acum? Tot ce s-a trimis prin ea va fi șters, iar acțiunea nu poate fi anulată.",
-    "closedTitle": "Cerere închisă",
-    "closedText": "Tot ce s-a trimis prin ea a fost șters."
+    "closedTitle": "Cerere închisă"
   },
   "settings": {
     "title": "Setări",

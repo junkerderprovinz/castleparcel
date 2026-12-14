@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Nämä tiedostot ovat vanhentuneet",
     "burnedTitle": "Jo ladattu",
-    "burnedText": "Nämä tiedostot sai ladata tietyn määrän kertoja, ja se määrä on käytetty. Ne on poistettu palvelimelta.",
     "missingTitle": "Täällä ei ole mitään",
     "nokeyTitle": "Avain puuttuu",
-    "nokeyText": "Linkin #-merkin jälkeinen osa sisältää avaimen, eikä se tullut perille. Pyydä koko linkki uudelleen.",
     "send": "Lähetä omia tiedostoja"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Poistetaanko jako nyt? Linkki lakkaa toimimasta kaikilta, eikä tätä voi perua.",
     "deleted": "Jako poistettu",
     "deletedTitle": "Jako poistettu",
-    "deletedText": "Tiedostot ja linkki ovat poissa.",
     "deleteFailed": "Poistaminen ei onnistunut. Yritätkö uudelleen?",
-    "notFoundTitle": "Ei mitään hallittavaa",
-    "notFoundText": "Tämä hallintalinkki on vajaa, tai jako on jo vanhentunut tai poistettu."
+    "notFoundTitle": "Ei mitään hallittavaa"
   },
   "request": {
     "title": "Pyydä tiedostoja",
@@ -242,12 +238,9 @@
     "choose": "Valitse tiedostot",
     "send": "Salaa ja lähetä",
     "sentTitle": "Lähetetty",
-    "sentText": "Vain pyytäjä voi avata sen.",
     "more": "Lähetä lisää",
     "closedTitle": "Tämä pyyntö on täynnä",
-    "closedText": "Se ei ota enää vastaan lähetyksiä.",
     "notFoundTitle": "Täällä ei ole pyyntöä",
-    "notFoundText": "Tämä pyyntö on vanhentunut tai linkki on vajaa.",
     "tooLarge": "Se on enemmän kuin tämä pyyntö ottaa vastaan, eli {size} salauksen jälkeen.",
     "busy": "Tähän pyyntöön on juuri nyt käynnissä liian monta lähetystä. Yritä uudelleen, kun jokin niistä on valmis."
   },
@@ -264,8 +257,7 @@
     "close": "Sulje pyyntö",
     "closeHint": "Poistaa pyynnön ja kaiken sille lähetetyn.",
     "closeQuestion": "Suljetaanko pyyntö nyt? Kaikki sille lähetetty poistetaan, eikä tätä voi perua.",
-    "closedTitle": "Pyyntö suljettu",
-    "closedText": "Kaikki sille lähetetty on poistettu."
+    "closedTitle": "Pyyntö suljettu"
   },
   "settings": {
     "title": "Asetukset",

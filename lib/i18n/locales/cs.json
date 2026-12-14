@@ -199,10 +199,8 @@
   "gone": {
     "expiredTitle": "Tyto soubory vypršely",
     "burnedTitle": "Už staženo",
-    "burnedText": "Tyto soubory šlo stáhnout jen určitý počet krát a ten je vyčerpaný. Na serveru už nejsou.",
     "missingTitle": "Tady nic není",
     "nokeyTitle": "Chybí klíč",
-    "nokeyText": "Část odkazu za znakem # obsahuje klíč a ta nedorazila. Požádejte znovu o celý odkaz.",
     "send": "Poslat vlastní soubory"
   },
   "manage": {
@@ -217,10 +215,8 @@
     "deleteQuestion": "Smazat toto sdílení hned teď? Odkaz přestane fungovat pro všechny a nejde to vrátit zpět.",
     "deleted": "Sdílení smazáno",
     "deletedTitle": "Sdílení smazáno",
-    "deletedText": "Soubory i odkaz jsou pryč.",
     "deleteFailed": "Smazání nevyšlo. Zkusíte to znovu?",
-    "notFoundTitle": "Není co spravovat",
-    "notFoundText": "Tento odkaz pro správu je neúplný, nebo sdílení už vypršelo či bylo smazáno."
+    "notFoundTitle": "Není co spravovat"
   },
   "request": {
     "title": "Požádat o soubory",
@@ -250,12 +246,9 @@
     "choose": "Vybrat soubory",
     "send": "Zašifrovat a odeslat",
     "sentTitle": "Odesláno",
-    "sentText": "Otevřít to může jen ten, kdo žádal.",
     "more": "Poslat další",
     "closedTitle": "Tato žádost je plná",
-    "closedText": "Už nepřijímá další nahrání.",
     "notFoundTitle": "Tady žádná žádost není",
-    "notFoundText": "Platnost žádosti vypršela, nebo je odkaz neúplný.",
     "tooLarge": "To je víc, než tato žádost přijímá, a to je {size} po zašifrování.",
     "busy": "Do této žádosti teď běží příliš mnoho nahrávání. Zkuste to znovu, až některé skončí."
   },
@@ -272,8 +265,7 @@
     "close": "Uzavřít žádost",
     "closeHint": "Smaže žádost i vše, co do ní přišlo.",
     "closeQuestion": "Uzavřít žádost hned teď? Vše, co do ní přišlo, se smaže a nejde to vrátit zpět.",
-    "closedTitle": "Žádost uzavřena",
-    "closedText": "Vše, co do ní přišlo, je smazáno."
+    "closedTitle": "Žádost uzavřena"
   },
   "settings": {
     "title": "Nastavení",

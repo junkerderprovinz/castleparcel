@@ -94,3 +94,13 @@ test("ids differ between pictures, so any two can share a page", () => {
     }
   }
 });
+
+test("an empty state or end page shows its picture and title with no line under them", () => {
+  const src = new URL("../src/", import.meta.url);
+  const vue = readdirSync(src, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".vue"));
+  for (const f of vue) {
+    for (const [tag] of readFileSync(new URL(f, src), "utf8").matchAll(/<EmptyState\b[^>]*>/g)) {
+      assert.doesNotMatch(tag, /\shint=|:hint=/, `${f}: ${tag.replace(/\s+/g, " ")}`);
+    }
+  }
+});

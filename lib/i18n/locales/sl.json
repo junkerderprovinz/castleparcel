@@ -199,10 +199,8 @@
   "gone": {
     "expiredTitle": "Te datoteke so potekle",
     "burnedTitle": "Že preneseno",
-    "burnedText": "Te datoteke je bilo mogoče prenesti določeno število krat in to število je porabljeno. Na strežniku jih ni več.",
     "missingTitle": "Tu ni ničesar",
     "nokeyTitle": "Manjka ključ",
-    "nokeyText": "Del povezave za znakom # vsebuje ključ in ni prispel. Prosi še enkrat za celotno povezavo.",
     "send": "Pošlji svoje datoteke"
   },
   "manage": {
@@ -217,10 +215,8 @@
     "deleteQuestion": "Želiš zdaj izbrisati to deljenje? Povezava preneha delovati za vse in tega ni mogoče razveljaviti.",
     "deleted": "Deljenje izbrisano",
     "deletedTitle": "Deljenje izbrisano",
-    "deletedText": "Datotek in povezave ni več.",
     "deleteFailed": "Brisanje ni uspelo. Poskusiš znova?",
-    "notFoundTitle": "Tu ni ničesar za upravljanje",
-    "notFoundText": "Ta povezava za upravljanje je nepopolna, ali pa je deljenje že poteklo ali bilo izbrisano."
+    "notFoundTitle": "Tu ni ničesar za upravljanje"
   },
   "request": {
     "title": "Prosi za datoteke",
@@ -250,12 +246,9 @@
     "choose": "Izberi datoteke",
     "send": "Šifriraj in pošlji",
     "sentTitle": "Poslano",
-    "sentText": "Odpre lahko samo tisti, ki je prosil.",
     "more": "Pošlji še",
     "closedTitle": "Ta zahteva je polna",
-    "closedText": "Ne sprejema več nalaganj.",
     "notFoundTitle": "Tu ni zahteve",
-    "notFoundText": "Ta zahteva je potekla ali pa je povezava nepopolna.",
     "tooLarge": "To je več, kot sprejme ta zahteva, torej {size} po šifriranju.",
     "busy": "Na to zahtevo trenutno teče preveč nalaganj. Poskusi znova, ko se katero konča."
   },
@@ -272,8 +265,7 @@
     "close": "Zapri zahtevo",
     "closeHint": "Izbriše zahtevo in vse, kar je prispelo nanjo.",
     "closeQuestion": "Želiš zdaj zapreti zahtevo? Vse, kar je prispelo nanjo, se izbriše in tega ni mogoče razveljaviti.",
-    "closedTitle": "Zahteva zaprta",
-    "closedText": "Vse, kar je prispelo nanjo, je izbrisano."
+    "closedTitle": "Zahteva zaprta"
   },
   "settings": {
     "title": "Nastavitve",

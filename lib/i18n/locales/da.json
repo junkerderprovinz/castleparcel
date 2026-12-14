@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Filerne er udløbet",
     "burnedTitle": "Allerede downloadet",
-    "burnedText": "Filerne kunne downloades et bestemt antal gange, og det antal er brugt op. De er væk fra serveren.",
     "missingTitle": "Intet her",
     "nokeyTitle": "Nøglen mangler",
-    "nokeyText": "Delen af linket efter # indeholder nøglen, og den kom ikke med. Bed om hele linket igen.",
     "send": "Send dine egne filer"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Slet denne deling nu? Linket holder op med at virke for alle, og det kan ikke fortrydes.",
     "deleted": "Deling slettet",
     "deletedTitle": "Deling slettet",
-    "deletedText": "Filerne og linket er væk.",
     "deleteFailed": "Sletningen virkede ikke. Prøv igen?",
-    "notFoundTitle": "Intet at administrere",
-    "notFoundText": "Dette administrationslink er ufuldstændigt, eller delingen er allerede udløbet eller slettet."
+    "notFoundTitle": "Intet at administrere"
   },
   "request": {
     "title": "Bed om filer",
@@ -242,12 +238,9 @@
     "choose": "Vælg filer",
     "send": "Kryptér og send",
     "sentTitle": "Sendt",
-    "sentText": "Kun den, der spurgte, kan åbne det.",
     "more": "Send flere",
     "closedTitle": "Denne anmodning er fuld",
-    "closedText": "Den tager ikke imod flere uploads.",
     "notFoundTitle": "Ingen anmodning her",
-    "notFoundText": "Denne anmodning er udløbet, eller linket er ufuldstændigt.",
     "tooLarge": "Det er mere, end denne anmodning tager imod, som er {size} efter krypteringen.",
     "busy": "Der kører for mange uploads til denne anmodning lige nu. Prøv igen, når en af dem er færdig."
   },
@@ -264,8 +257,7 @@
     "close": "Luk anmodning",
     "closeHint": "Sletter anmodningen og alt, der er sendt til den.",
     "closeQuestion": "Luk anmodningen nu? Alt, der er sendt til den, slettes, og det kan ikke fortrydes.",
-    "closedTitle": "Anmodningen er lukket",
-    "closedText": "Alt, der blev sendt til den, er slettet."
+    "closedTitle": "Anmodningen er lukket"
   },
   "settings": {
     "title": "Indstillinger",

@@ -32,8 +32,6 @@ import { toast } from '@/src/toast';
 import { eyeWords, shake, toTop } from '@/src/ui';
 
 const GONE_ART: Record<Gone, EmptyKind> = { expired: 'expired', burned: 'burned', missing: 'link', nokey: 'nokey' };
-// An expired or missing link says enough with its picture and title.
-const GONE_HINT: Partial<Record<Gone, string>> = { burned: 'gone.burnedText', nokey: 'gone.nokeyText' };
 
 void openShare(route.parts[1] ?? '', location.hash);
 onBeforeUnmount(leaveShare);
@@ -91,7 +89,7 @@ async function submit() {
 
     <div :key="share.view" class="cp-panel glim-content-fade" :data-cp="`view-${share.view}`">
       <section v-if="share.view === 'gone'" class="cp-column" data-cp="gone">
-        <EmptyState :glyph="emptyArt(GONE_ART[share.gone])" :title="t(`gone.${share.gone}Title`)" :hint="GONE_HINT[share.gone] && t(GONE_HINT[share.gone]!)">
+        <EmptyState :glyph="emptyArt(GONE_ART[share.gone])" :title="t(`gone.${share.gone}Title`)">
           <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
         </EmptyState>
       </section>

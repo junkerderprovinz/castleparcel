@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Þessar skrár eru runnar út",
     "burnedTitle": "Þegar sótt",
-    "burnedText": "Það mátti sækja þessar skrár ákveðið oft og það er uppurið. Þær eru farnar af þjóninum.",
     "missingTitle": "Ekkert hér",
     "nokeyTitle": "Lykilinn vantar",
-    "nokeyText": "Hluti hlekksins á eftir # geymir lykilinn og hann skilaði sér ekki. Biddu aftur um allan hlekkinn.",
     "send": "Senda þínar eigin skrár"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Eyða þessari deilingu núna? Hlekkurinn hættir að virka fyrir alla og það er ekki hægt að afturkalla.",
     "deleted": "Deilingu eytt",
     "deletedTitle": "Deilingu eytt",
-    "deletedText": "Skrárnar og hlekkurinn eru horfin.",
     "deleteFailed": "Ekki tókst að eyða. Reyna aftur?",
-    "notFoundTitle": "Ekkert til að sjá um",
-    "notFoundText": "Þessi umsjónarhlekkur er ófullgerður, eða deilingin er þegar runnin út eða henni eytt."
+    "notFoundTitle": "Ekkert til að sjá um"
   },
   "request": {
     "title": "Biðja um skrár",
@@ -242,12 +238,9 @@
     "choose": "Velja skrár",
     "send": "Dulkóða og senda",
     "sentTitle": "Sent",
-    "sentText": "Aðeins sá sem bað um það getur opnað það.",
     "more": "Senda meira",
     "closedTitle": "Þessi beiðni er full",
-    "closedText": "Hún tekur ekki við fleiri upphleðslum.",
     "notFoundTitle": "Engin beiðni hér",
-    "notFoundText": "Þessi beiðni er runnin út eða hlekkurinn er ófullgerður.",
     "tooLarge": "Þetta er meira en þessi beiðni tekur við, sem er {size} eftir dulkóðun.",
     "busy": "Of margar upphleðslur á þessa beiðni eru í gangi núna. Reyndu aftur þegar einhver þeirra hefur klárast."
   },
@@ -264,8 +257,7 @@
     "close": "Loka beiðni",
     "closeHint": "Eyðir beiðninni og öllu sem var sent til hennar.",
     "closeQuestion": "Loka beiðninni núna? Öllu sem var sent til hennar er eytt og það er ekki hægt að afturkalla.",
-    "closedTitle": "Beiðni lokað",
-    "closedText": "Öllu sem var sent til hennar hefur verið eytt."
+    "closedTitle": "Beiðni lokað"
   },
   "settings": {
     "title": "Stillingar",

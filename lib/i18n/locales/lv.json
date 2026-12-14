@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Šo failu termiņš ir beidzies",
     "burnedTitle": "Jau lejupielādēts",
-    "burnedText": "Šos failus varēja lejupielādēt noteiktu reižu skaitu, un tas ir izsmelts. Serverī to vairs nav.",
     "missingTitle": "Te nekā nav",
     "nokeyTitle": "Trūkst atslēgas",
-    "nokeyText": "Saites daļā pēc # ir atslēga, un tā neatnāca. Palūdz visu saiti vēlreiz.",
     "send": "Sūtīt savus failus"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Dzēst šo kopīgojumu tagad? Saite pārstās darboties visiem, un to nevarēs atsaukt.",
     "deleted": "Kopīgojums izdzēsts",
     "deletedTitle": "Kopīgojums izdzēsts",
-    "deletedText": "Faili un saite ir prom.",
     "deleteFailed": "Izdzēst neizdevās. Mēģināsi vēlreiz?",
-    "notFoundTitle": "Nav ko pārvaldīt",
-    "notFoundText": "Šī pārvaldības saite ir nepilnīga, vai arī kopīgojuma termiņš jau beidzies vai tas ir izdzēsts."
+    "notFoundTitle": "Nav ko pārvaldīt"
   },
   "request": {
     "title": "Pieprasīt failus",
@@ -246,12 +242,9 @@
     "choose": "Izvēlēties failus",
     "send": "Šifrēt un sūtīt",
     "sentTitle": "Nosūtīts",
-    "sentText": "Atvērt to var tikai tas, kurš lūdza.",
     "more": "Sūtīt vēl",
     "closedTitle": "Šis pieprasījums ir pilns",
-    "closedText": "Tas vairs nepieņem augšupielādes.",
     "notFoundTitle": "Te nav pieprasījuma",
-    "notFoundText": "Šī pieprasījuma termiņš ir beidzies, vai arī saite ir nepilnīga.",
     "tooLarge": "Tas ir vairāk, nekā pieņem šis pieprasījums, proti, {size} pēc šifrēšanas.",
     "busy": "Šim pieprasījumam pašlaik notiek pārāk daudz augšupielāžu. Mēģini vēlreiz, kad kāda no tām beigsies."
   },
@@ -268,8 +261,7 @@
     "close": "Slēgt pieprasījumu",
     "closeHint": "Izdzēš pieprasījumu un visu tam atsūtīto.",
     "closeQuestion": "Slēgt pieprasījumu tagad? Viss atsūtītais tiks izdzēsts, un to nevarēs atsaukt.",
-    "closedTitle": "Pieprasījums slēgts",
-    "closedText": "Viss tam atsūtītais ir izdzēsts."
+    "closedTitle": "Pieprasījums slēgts"
   },
   "settings": {
     "title": "Iestatījumi",

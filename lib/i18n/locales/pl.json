@@ -199,10 +199,8 @@
   "gone": {
     "expiredTitle": "Te pliki wygasły",
     "burnedTitle": "Już pobrane",
-    "burnedText": "Te pliki można było pobrać określoną liczbę razy i ta liczba się wyczerpała. Nie ma ich już na serwerze.",
     "missingTitle": "Tu nic nie ma",
     "nokeyTitle": "Brakuje klucza",
-    "nokeyText": "Część linku po znaku # zawiera klucz i nie dotarła. Poproś jeszcze raz o cały link.",
     "send": "Wyślij własne pliki"
   },
   "manage": {
@@ -217,10 +215,8 @@
     "deleteQuestion": "Usunąć to udostępnienie teraz? Link przestanie działać dla wszystkich i nie da się tego cofnąć.",
     "deleted": "Udostępnienie usunięte",
     "deletedTitle": "Udostępnienie usunięte",
-    "deletedText": "Pliki i link zniknęły.",
     "deleteFailed": "Usuwanie się nie udało. Spróbujesz jeszcze raz?",
-    "notFoundTitle": "Nie ma czym zarządzać",
-    "notFoundText": "Ten link do zarządzania jest niekompletny albo udostępnienie już wygasło lub zostało usunięte."
+    "notFoundTitle": "Nie ma czym zarządzać"
   },
   "request": {
     "title": "Poproś o pliki",
@@ -250,12 +246,9 @@
     "choose": "Wybierz pliki",
     "send": "Zaszyfruj i wyślij",
     "sentTitle": "Wysłano",
-    "sentText": "Otworzyć to może tylko osoba, która prosiła.",
     "more": "Wyślij więcej",
     "closedTitle": "Ta prośba jest już pełna",
-    "closedText": "Nie przyjmuje już więcej przesłań.",
     "notFoundTitle": "Nie ma tu prośby",
-    "notFoundText": "Ta prośba wygasła albo link jest niekompletny.",
     "tooLarge": "To więcej, niż przyjmuje ta prośba, czyli {size} po zaszyfrowaniu.",
     "busy": "Do tej prośby trwa teraz za dużo przesłań. Spróbuj ponownie, gdy któreś się skończy."
   },
@@ -272,8 +265,7 @@
     "close": "Zamknij prośbę",
     "closeHint": "Usuwa prośbę i wszystko, co do niej przyszło.",
     "closeQuestion": "Zamknąć prośbę teraz? Wszystko, co przyszło, zostanie usunięte i nie da się tego cofnąć.",
-    "closedTitle": "Prośba zamknięta",
-    "closedText": "Wszystko, co przyszło, zostało usunięte."
+    "closedTitle": "Prośba zamknięta"
   },
   "settings": {
     "title": "Ustawienia",

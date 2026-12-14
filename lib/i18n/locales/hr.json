@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Ove datoteke su istekle",
     "burnedTitle": "Već preuzeto",
-    "burnedText": "Ove datoteke mogle su se preuzeti određen broj puta i taj je broj potrošen. Više ih nema na poslužitelju.",
     "missingTitle": "Ovdje nema ničega",
     "nokeyTitle": "Nedostaje ključ",
-    "nokeyText": "Dio poveznice iza znaka # sadrži ključ i nije stigao. Zatraži ponovno cijelu poveznicu.",
     "send": "Pošalji svoje datoteke"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Izbrisati ovo dijeljenje sada? Poveznica prestaje raditi za sve i to se ne može poništiti.",
     "deleted": "Dijeljenje izbrisano",
     "deletedTitle": "Dijeljenje izbrisano",
-    "deletedText": "Datoteke i poveznica su nestale.",
     "deleteFailed": "Brisanje nije uspjelo. Pokušaš ponovno?",
-    "notFoundTitle": "Nema čime upravljati",
-    "notFoundText": "Ova poveznica za upravljanje je nepotpuna, ili je dijeljenje već isteklo ili izbrisano."
+    "notFoundTitle": "Nema čime upravljati"
   },
   "request": {
     "title": "Zatraži datoteke",
@@ -246,12 +242,9 @@
     "choose": "Odaberi datoteke",
     "send": "Šifriraj i pošalji",
     "sentTitle": "Poslano",
-    "sentText": "Otvoriti to može samo osoba koja je tražila.",
     "more": "Pošalji još",
     "closedTitle": "Ovaj zahtjev je popunjen",
-    "closedText": "Više ne prima prijenose.",
     "notFoundTitle": "Ovdje nema zahtjeva",
-    "notFoundText": "Ovaj zahtjev je istekao ili je poveznica nepotpuna.",
     "tooLarge": "To je više nego što ovaj zahtjev prima, a to je {size} nakon šifriranja.",
     "busy": "Na ovaj zahtjev trenutno ide previše prijenosa. Pokušaj ponovno kad neki od njih završi."
   },
@@ -268,8 +261,7 @@
     "close": "Zatvori zahtjev",
     "closeHint": "Briše zahtjev i sve što je stiglo na njega.",
     "closeQuestion": "Zatvoriti zahtjev sada? Sve što je stiglo bit će izbrisano i to se ne može poništiti.",
-    "closedTitle": "Zahtjev zatvoren",
-    "closedText": "Sve što je stiglo na njega je izbrisano."
+    "closedTitle": "Zahtjev zatvoren"
   },
   "settings": {
     "title": "Postavke",

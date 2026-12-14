@@ -87,7 +87,6 @@ function more() {
       v-if="phase === 'sent'"
       :glyph="emptyArt('sent')"
       :title="t('send.sentTitle')"
-      :hint="t('send.sentText')"
     >
       <Button :label="t('send.more')" label-key="IconAdd" @click="more" />
     </EmptyState>
@@ -95,7 +94,6 @@ function more() {
       v-else
       :glyph="emptyArt(phase === 'closed' ? 'full' : 'link')"
       :title="t(phase === 'closed' ? 'send.closedTitle' : 'send.notFoundTitle')"
-      :hint="t(phase === 'closed' ? 'send.closedText' : 'send.notFoundText')"
     >
       <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
     </EmptyState>

@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Need failid on aegunud",
     "burnedTitle": "Juba alla laaditud",
-    "burnedText": "Neid faile sai alla laadida kindla arvu kordi ja see arv on täis. Serveris neid enam pole.",
     "missingTitle": "Siin pole midagi",
     "nokeyTitle": "Võti puudub",
-    "nokeyText": "Lingi osa pärast märki # sisaldab võtit ja see ei jõudnud kohale. Küsi uuesti kogu linki.",
     "send": "Saada oma failid"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Kustutada see jagamine kohe? Link lakkab kõigi jaoks töötamast ja seda ei saa tagasi võtta.",
     "deleted": "Jagamine kustutatud",
     "deletedTitle": "Jagamine kustutatud",
-    "deletedText": "Failid ja link on kadunud.",
     "deleteFailed": "Kustutamine ei õnnestunud. Proovid uuesti?",
-    "notFoundTitle": "Pole midagi hallata",
-    "notFoundText": "See halduslink on puudulik või on jagamine juba aegunud või kustutatud."
+    "notFoundTitle": "Pole midagi hallata"
   },
   "request": {
     "title": "Küsi faile",
@@ -242,12 +238,9 @@
     "choose": "Vali failid",
     "send": "Krüpteeri ja saada",
     "sentTitle": "Saadetud",
-    "sentText": "Seda saab avada ainult see, kes palus.",
     "more": "Saada veel",
     "closedTitle": "See päring on täis",
-    "closedText": "See ei võta enam üleslaadimisi vastu.",
     "notFoundTitle": "Siin pole päringut",
-    "notFoundText": "See päring on aegunud või on link puudulik.",
     "tooLarge": "See on rohkem, kui see päring vastu võtab, ehk {size} pärast krüpteerimist.",
     "busy": "Sellele päringule käib praegu liiga palju üleslaadimisi. Proovi uuesti, kui mõni neist on lõppenud."
   },
@@ -264,8 +257,7 @@
     "close": "Sulge päring",
     "closeHint": "Kustutab päringu ja kõik sellele saadetu.",
     "closeQuestion": "Sulgeda päring kohe? Kõik sellele saadetu kustutatakse ja seda ei saa tagasi võtta.",
-    "closedTitle": "Päring suletud",
-    "closedText": "Kõik sellele saadetu on kustutatud."
+    "closedTitle": "Päring suletud"
   },
   "settings": {
     "title": "Seaded",

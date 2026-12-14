@@ -52,7 +52,6 @@ async function remove() {
     <EmptyState
       :glyph="emptyArt(phase === 'deleted' ? 'deleted' : 'link')"
       :title="phase === 'deleted' ? t('manage.deletedTitle') : t('manage.notFoundTitle')"
-      :hint="phase === 'deleted' ? t('manage.deletedText') : t('manage.notFoundText')"
     >
       <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
     </EmptyState>

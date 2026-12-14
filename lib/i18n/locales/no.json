@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Filene har utløpt",
     "burnedTitle": "Allerede lastet ned",
-    "burnedText": "Filene kunne lastes ned et bestemt antall ganger, og det antallet er brukt opp. De er borte fra serveren.",
     "missingTitle": "Ingenting her",
     "nokeyTitle": "Nøkkelen mangler",
-    "nokeyText": "Delen av lenken etter # inneholder nøkkelen, og den kom ikke fram. Be om hele lenken på nytt.",
     "send": "Send dine egne filer"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Slette denne delingen nå? Lenken slutter å virke for alle, og dette kan ikke angres.",
     "deleted": "Deling slettet",
     "deletedTitle": "Deling slettet",
-    "deletedText": "Filene og lenken er borte.",
     "deleteFailed": "Slettingen virket ikke. Prøve igjen?",
-    "notFoundTitle": "Ingenting å administrere",
-    "notFoundText": "Denne administrasjonslenken er ufullstendig, eller delingen er allerede utløpt eller slettet."
+    "notFoundTitle": "Ingenting å administrere"
   },
   "request": {
     "title": "Be om filer",
@@ -242,12 +238,9 @@
     "choose": "Velg filer",
     "send": "Krypter og send",
     "sentTitle": "Sendt",
-    "sentText": "Bare den som spurte, kan åpne det.",
     "more": "Send flere",
     "closedTitle": "Denne forespørselen er full",
-    "closedText": "Den tar ikke imot flere opplastinger.",
     "notFoundTitle": "Ingen forespørsel her",
-    "notFoundText": "Forespørselen har utløpt, eller lenken er ufullstendig.",
     "tooLarge": "Det er mer enn denne forespørselen tar imot, som er {size} etter krypteringen.",
     "busy": "For mange opplastinger til denne forespørselen pågår akkurat nå. Prøv igjen når en av dem er ferdig."
   },
@@ -264,8 +257,7 @@
     "close": "Lukk forespørselen",
     "closeHint": "Sletter forespørselen og alt som er sendt til den.",
     "closeQuestion": "Lukke forespørselen nå? Alt som er sendt til den, slettes, og dette kan ikke angres.",
-    "closedTitle": "Forespørselen er lukket",
-    "closedText": "Alt som ble sendt til den, er slettet."
+    "closedTitle": "Forespørselen er lukket"
   },
   "settings": {
     "title": "Innstillinger",

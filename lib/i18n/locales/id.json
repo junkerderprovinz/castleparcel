@@ -187,10 +187,8 @@
   "gone": {
     "expiredTitle": "File ini sudah kedaluwarsa",
     "burnedTitle": "Sudah diunduh",
-    "burnedText": "File ini hanya bisa diunduh beberapa kali, dan jatahnya sudah habis. File sudah tidak ada di server.",
     "missingTitle": "Tidak ada apa-apa di sini",
     "nokeyTitle": "Kuncinya hilang",
-    "nokeyText": "Bagian tautan setelah # menyimpan kuncinya, dan bagian itu tidak ikut sampai. Minta tautan lengkapnya lagi.",
     "send": "Kirim file milikmu sendiri"
   },
   "manage": {
@@ -205,10 +203,8 @@
     "deleteQuestion": "Hapus kiriman ini sekarang? Tautannya berhenti berfungsi untuk semua orang, dan ini tidak bisa dibatalkan.",
     "deleted": "Kiriman dihapus",
     "deletedTitle": "Kiriman dihapus",
-    "deletedText": "File dan tautannya sudah hilang.",
     "deleteFailed": "Gagal menghapus. Coba lagi?",
-    "notFoundTitle": "Tidak ada yang bisa dikelola",
-    "notFoundText": "Tautan kelola ini tidak lengkap, atau kirimannya sudah kedaluwarsa atau dihapus."
+    "notFoundTitle": "Tidak ada yang bisa dikelola"
   },
   "request": {
     "title": "Minta file",
@@ -238,12 +234,9 @@
     "choose": "Pilih file",
     "send": "Enkripsi dan kirim",
     "sentTitle": "Terkirim",
-    "sentText": "Hanya orang yang meminta yang bisa membukanya.",
     "more": "Kirim lagi",
     "closedTitle": "Permintaan ini sudah penuh",
-    "closedText": "Permintaan ini tidak menerima unggahan lagi.",
     "notFoundTitle": "Tidak ada permintaan di sini",
-    "notFoundText": "Permintaan ini sudah kedaluwarsa, atau tautannya tidak lengkap.",
     "tooLarge": "Itu melebihi batas permintaan ini, yaitu {size} setelah enkripsi.",
     "busy": "Terlalu banyak unggahan ke permintaan ini yang sedang berjalan. Coba lagi setelah salah satunya selesai."
   },
@@ -260,8 +253,7 @@
     "close": "Tutup permintaan",
     "closeHint": "Menghapus permintaan dan semua yang dikirim ke sana.",
     "closeQuestion": "Tutup permintaan sekarang? Semua yang dikirim ke sana akan dihapus, dan ini tidak bisa dibatalkan.",
-    "closedTitle": "Permintaan ditutup",
-    "closedText": "Semua yang dikirim ke sana sudah dihapus."
+    "closedTitle": "Permintaan ditutup"
   },
   "settings": {
     "title": "Pengaturan",

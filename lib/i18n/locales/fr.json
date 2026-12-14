@@ -195,10 +195,8 @@
   "gone": {
     "expiredTitle": "Ces fichiers ont expiré",
     "burnedTitle": "Déjà téléchargés",
-    "burnedText": "Ces fichiers pouvaient être téléchargés un nombre limité de fois, et ce nombre est atteint. Ils ne sont plus sur le serveur.",
     "missingTitle": "Rien ici",
     "nokeyTitle": "La clé manque",
-    "nokeyText": "La partie du lien après le # contient la clé, et elle n’est pas arrivée. Redemandez le lien complet.",
     "send": "Envoyer vos propres fichiers"
   },
   "manage": {
@@ -213,10 +211,8 @@
     "deleteQuestion": "Supprimer ce partage maintenant ? Le lien ne marchera plus pour personne, et c’est irréversible.",
     "deleted": "Partage supprimé",
     "deletedTitle": "Partage supprimé",
-    "deletedText": "Les fichiers et le lien ont disparu.",
     "deleteFailed": "La suppression n’a pas marché. Réessayer ?",
-    "notFoundTitle": "Rien à gérer",
-    "notFoundText": "Ce lien de gestion est incomplet, ou le partage a déjà expiré ou été supprimé."
+    "notFoundTitle": "Rien à gérer"
   },
   "request": {
     "title": "Demander des fichiers",
@@ -246,12 +242,9 @@
     "choose": "Choisir des fichiers",
     "send": "Chiffrer et envoyer",
     "sentTitle": "Envoyé",
-    "sentText": "Seule la personne qui l’a demandé peut l’ouvrir.",
     "more": "Envoyer autre chose",
     "closedTitle": "Cette demande est complète",
-    "closedText": "Elle n’accepte plus d’envois.",
     "notFoundTitle": "Pas de demande ici",
-    "notFoundText": "Cette demande a expiré ou le lien est incomplet.",
     "tooLarge": "C’est plus que ce que cette demande accepte, soit {size} après le chiffrement.",
     "busy": "Trop d’envois vers cette demande sont en cours. Réessayez quand l’un d’eux sera terminé."
   },
@@ -268,8 +261,7 @@
     "close": "Clore la demande",
     "closeHint": "Supprime la demande et tout ce qui y a été envoyé.",
     "closeQuestion": "Clore la demande maintenant ? Tout ce qui y a été envoyé sera supprimé, et c’est irréversible.",
-    "closedTitle": "Demande close",
-    "closedText": "Tout ce qui y a été envoyé est supprimé."
+    "closedTitle": "Demande close"
   },
   "settings": {
     "title": "Réglages",

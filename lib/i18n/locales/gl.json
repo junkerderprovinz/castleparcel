@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Estes ficheiros caducaron",
     "burnedTitle": "Xa descargados",
-    "burnedText": "Estes ficheiros podían descargarse un número fixo de veces, e xa se esgotou. Xa non están no servidor.",
     "missingTitle": "Aquí non hai nada",
     "nokeyTitle": "Falta a chave",
-    "nokeyText": "A parte da ligazón despois do # leva a chave, e non chegou. Pide outra vez a ligazón completa.",
     "send": "Enviar os teus propios ficheiros"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Eliminar este envío agora? A ligazón deixará de funcionar para todo o mundo, e non se pode desfacer.",
     "deleted": "Envío eliminado",
     "deletedTitle": "Envío eliminado",
-    "deletedText": "Os ficheiros e a ligazón xa non están.",
     "deleteFailed": "Non se puido eliminar. Téntalo outra vez?",
-    "notFoundTitle": "Nada que xestionar",
-    "notFoundText": "Esta ligazón de xestión está incompleta, ou o envío xa caducou ou se eliminou."
+    "notFoundTitle": "Nada que xestionar"
   },
   "request": {
     "title": "Pedir ficheiros",
@@ -242,12 +238,9 @@
     "choose": "Escoller ficheiros",
     "send": "Cifrar e enviar",
     "sentTitle": "Enviado",
-    "sentText": "Só quen o pediu pode abrilo.",
     "more": "Enviar máis",
     "closedTitle": "Esta solicitude está completa",
-    "closedText": "Xa non acepta máis subidas.",
     "notFoundTitle": "Aquí non hai ningunha solicitude",
-    "notFoundText": "Esta solicitude caducou ou a ligazón está incompleta.",
     "tooLarge": "É máis do que acepta esta solicitude, que son {size} despois do cifrado.",
     "busy": "Agora mesmo hai demasiadas subidas en curso a esta solicitude. Téntao de novo cando remate algunha."
   },
@@ -264,8 +257,7 @@
     "close": "Pechar solicitude",
     "closeHint": "Borra a solicitude e todo o que se lle enviou.",
     "closeQuestion": "Pechar a solicitude agora? Bórrase todo o que se lle enviou, e non se pode desfacer.",
-    "closedTitle": "Solicitude pechada",
-    "closedText": "Todo o que se lle enviou está borrado."
+    "closedTitle": "Solicitude pechada"
   },
   "settings": {
     "title": "Axustes",

@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "These files have expired",
     "burnedTitle": "Already downloaded",
-    "burnedText": "These files could be downloaded a set number of times, and that number is used up. They are gone from the server.",
     "missingTitle": "Nothing here",
     "nokeyTitle": "The key is missing",
-    "nokeyText": "The part of the link after the # holds the key, and it did not arrive. Ask for the whole link again.",
     "send": "Send your own files"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Delete this share now? The link stops working for everyone, and this cannot be undone.",
     "deleted": "Share deleted",
     "deletedTitle": "Share deleted",
-    "deletedText": "The files and the link are gone.",
     "deleteFailed": "Deleting did not work. Try again?",
-    "notFoundTitle": "Nothing to manage",
-    "notFoundText": "This management link is incomplete, or the share has already expired or been deleted."
+    "notFoundTitle": "Nothing to manage"
   },
   "request": {
     "title": "Ask for files",
@@ -242,12 +238,9 @@
     "choose": "Choose files",
     "send": "Encrypt and send",
     "sentTitle": "Sent",
-    "sentText": "Only the person who asked can open it.",
     "more": "Send more",
     "closedTitle": "This request is full",
-    "closedText": "It does not take any more uploads.",
     "notFoundTitle": "No request here",
-    "notFoundText": "This request has expired, or the link is incomplete.",
     "tooLarge": "That is more than this request takes, which is {size} after encryption.",
     "busy": "Too many uploads to this request are running right now. Try again once one of them has finished."
   },
@@ -264,8 +257,7 @@
     "close": "Close request",
     "closeHint": "Deletes the request and everything sent to it.",
     "closeQuestion": "Close the request now? Everything sent to it is deleted, and this cannot be undone.",
-    "closedTitle": "Request closed",
-    "closedText": "Everything sent to it is deleted."
+    "closedTitle": "Request closed"
   },
   "settings": {
     "title": "Settings",

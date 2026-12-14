@@ -111,7 +111,6 @@ const files = (up: Extract<CollectedUpload, { readable: true }>) => up.header.fi
     <EmptyState
       :glyph="emptyArt(phase === 'closed' ? 'deleted' : 'link')"
       :title="t(phase === 'closed' ? 'collect.closedTitle' : 'send.notFoundTitle')"
-      :hint="t(phase === 'closed' ? 'collect.closedText' : 'send.notFoundText')"
     >
       <Button :label="t('gone.send')" label-key="IconUpload" href="/" @click="follow($event, '/')" />
     </EmptyState>

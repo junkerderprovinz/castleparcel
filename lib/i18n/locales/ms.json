@@ -187,10 +187,8 @@
   "gone": {
     "expiredTitle": "Fail ini sudah tamat tempoh",
     "burnedTitle": "Sudah dimuat turun",
-    "burnedText": "Fail ini hanya boleh dimuat turun beberapa kali, dan bilangan itu sudah habis. Fail sudah tiada di pelayan.",
     "missingTitle": "Tiada apa-apa di sini",
     "nokeyTitle": "Kuncinya tiada",
-    "nokeyText": "Bahagian pautan selepas # menyimpan kunci, dan bahagian itu tidak sampai. Minta pautan penuh sekali lagi.",
     "send": "Hantar fail anda sendiri"
   },
   "manage": {
@@ -205,10 +203,8 @@
     "deleteQuestion": "Padam kiriman ini sekarang? Pautan akan berhenti berfungsi untuk semua orang, dan ini tidak boleh dibuat asal.",
     "deleted": "Kiriman dipadam",
     "deletedTitle": "Kiriman dipadam",
-    "deletedText": "Fail dan pautan sudah tiada.",
     "deleteFailed": "Gagal memadam. Cuba lagi?",
-    "notFoundTitle": "Tiada apa-apa untuk diurus",
-    "notFoundText": "Pautan pengurusan ini tidak lengkap, atau kiriman itu sudah tamat tempoh atau dipadam."
+    "notFoundTitle": "Tiada apa-apa untuk diurus"
   },
   "request": {
     "title": "Minta fail",
@@ -238,12 +234,9 @@
     "choose": "Pilih fail",
     "send": "Sulitkan dan hantar",
     "sentTitle": "Dihantar",
-    "sentText": "Hanya orang yang meminta boleh membukanya.",
     "more": "Hantar lagi",
     "closedTitle": "Permintaan ini sudah penuh",
-    "closedText": "Ia tidak menerima muat naik lagi.",
     "notFoundTitle": "Tiada permintaan di sini",
-    "notFoundText": "Permintaan ini sudah tamat tempoh, atau pautannya tidak lengkap.",
     "tooLarge": "Itu melebihi had permintaan ini, iaitu {size} selepas penyulitan.",
     "busy": "Terlalu banyak muat naik ke permintaan ini sedang berjalan sekarang. Cuba lagi selepas salah satunya selesai."
   },
@@ -260,8 +253,7 @@
     "close": "Tutup permintaan",
     "closeHint": "Memadam permintaan dan semua yang dihantar kepadanya.",
     "closeQuestion": "Tutup permintaan sekarang? Semua yang dihantar kepadanya akan dipadam, dan ini tidak boleh dibuat asal.",
-    "closedTitle": "Permintaan ditutup",
-    "closedText": "Semua yang dihantar kepadanya sudah dipadam."
+    "closedTitle": "Permintaan ditutup"
   },
   "settings": {
     "title": "Tetapan",

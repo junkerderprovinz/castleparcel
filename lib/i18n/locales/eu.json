@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Fitxategi hauek iraungi dira",
     "burnedTitle": "Dagoeneko deskargatuta",
-    "burnedText": "Fitxategi hauek aldi kopuru jakin batean deskarga zitezkeen, eta kopuru hori agortu da. Jada ez daude zerbitzarian.",
     "missingTitle": "Hemen ez dago ezer",
     "nokeyTitle": "Gakoa falta da",
-    "nokeyText": "Estekako # ondorengo zatiak darama gakoa, eta ez da iritsi. Eskatu berriro esteka osoa.",
     "send": "Bidali zure fitxategiak"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Partekatze hau orain ezabatu? Estekak ez du inorentzat funtzionatuko, eta ezin da desegin.",
     "deleted": "Partekatzea ezabatuta",
     "deletedTitle": "Partekatzea ezabatuta",
-    "deletedText": "Fitxategiak eta esteka desagertu dira.",
     "deleteFailed": "Ezin izan da ezabatu. Berriro saiatu?",
-    "notFoundTitle": "Ez dago kudeatzeko ezer",
-    "notFoundText": "Kudeatzeko esteka hau osatu gabe dago, edo partekatzea dagoeneko iraungi edo ezabatu da."
+    "notFoundTitle": "Ez dago kudeatzeko ezer"
   },
   "request": {
     "title": "Eskatu fitxategiak",
@@ -242,12 +238,9 @@
     "choose": "Aukeratu fitxategiak",
     "send": "Zifratu eta bidali",
     "sentTitle": "Bidalita",
-    "sentText": "Eskatu dizunak bakarrik ireki dezake.",
     "more": "Bidali gehiago",
     "closedTitle": "Eskaera hau beteta dago",
-    "closedText": "Ez du igoera gehiagorik onartzen.",
     "notFoundTitle": "Hemen ez dago eskaerarik",
-    "notFoundText": "Eskaera hau iraungi da, edo esteka osatu gabe dago.",
     "tooLarge": "Eskaera honek onartzen duena baino gehiago da: {size} zifratu ondoren.",
     "busy": "Eskaera honetara igoera gehiegi daude martxan une honetan. Saiatu berriro horietako bat amaitzen denean."
   },
@@ -264,8 +257,7 @@
     "close": "Itxi eskaera",
     "closeHint": "Eskaera eta hara bidalitako guztia ezabatzen ditu.",
     "closeQuestion": "Eskaera orain itxi? Hara bidalitako guztia ezabatzen da, eta ezin da desegin.",
-    "closedTitle": "Eskaera itxita",
-    "closedText": "Hara bidalitako guztia ezabatu da."
+    "closedTitle": "Eskaera itxita"
   },
   "settings": {
     "title": "Ezarpenak",

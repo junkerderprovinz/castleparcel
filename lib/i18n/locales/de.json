@@ -191,10 +191,8 @@
   "gone": {
     "expiredTitle": "Diese Dateien sind abgelaufen",
     "burnedTitle": "Schon heruntergeladen",
-    "burnedText": "Diese Dateien durften nur eine bestimmte Zahl von Malen heruntergeladen werden, und die ist erreicht. Auf dem Server sind sie weg.",
     "missingTitle": "Hier ist nichts",
     "nokeyTitle": "Der Schlüssel fehlt",
-    "nokeyText": "Der Teil des Links hinter dem # trägt den Schlüssel, und der ist nicht angekommen. Bitte noch einmal um den ganzen Link.",
     "send": "Eigene Dateien senden"
   },
   "manage": {
@@ -209,10 +207,8 @@
     "deleteQuestion": "Diese Freigabe jetzt löschen? Der Link geht dann für niemanden mehr, und das lässt sich nicht rückgängig machen.",
     "deleted": "Freigabe gelöscht",
     "deletedTitle": "Freigabe gelöscht",
-    "deletedText": "Die Dateien und der Link sind weg.",
     "deleteFailed": "Löschen hat nicht geklappt. Noch einmal?",
-    "notFoundTitle": "Nichts zu verwalten",
-    "notFoundText": "Dieser Verwaltungslink ist unvollständig, oder die Freigabe ist schon abgelaufen oder gelöscht."
+    "notFoundTitle": "Nichts zu verwalten"
   },
   "request": {
     "title": "Dateien anfordern",
@@ -242,12 +238,9 @@
     "choose": "Dateien auswählen",
     "send": "Verschlüsseln und senden",
     "sentTitle": "Gesendet",
-    "sentText": "Öffnen kann es nur, wer gefragt hat.",
     "more": "Mehr senden",
     "closedTitle": "Diese Anfrage ist voll",
-    "closedText": "Sie nimmt keine Uploads mehr an.",
     "notFoundTitle": "Hier ist keine Anfrage",
-    "notFoundText": "Diese Anfrage ist abgelaufen oder der Link ist unvollständig.",
     "tooLarge": "Das ist mehr, als diese Anfrage annimmt, nämlich {size} nach dem Verschlüsseln.",
     "busy": "Gerade laufen zu viele Uploads an diese Anfrage. Versuch es noch einmal, sobald einer fertig ist."
   },
@@ -264,8 +257,7 @@
     "close": "Anfrage schließen",
     "closeHint": "Löscht die Anfrage und alles, was dafür kam.",
     "closeQuestion": "Anfrage jetzt schließen? Alles, was dafür kam, wird gelöscht, und das lässt sich nicht rückgängig machen.",
-    "closedTitle": "Anfrage geschlossen",
-    "closedText": "Alles, was dafür kam, ist gelöscht."
+    "closedTitle": "Anfrage geschlossen"
   },
   "settings": {
     "title": "Einstellungen",
