@@ -17,6 +17,6 @@ export type EmptyKind = keyof typeof ART;
 
 const components = new Map<EmptyKind, FunctionalComponent>();
 export function emptyArt(kind: EmptyKind): FunctionalComponent {
-  if (!components.has(kind)) components.set(kind, () => h('span', { class: 'glim-empty-art', innerHTML: ART[kind] }));
+  if (!components.has(kind)) components.set(kind, () => h('span', { class: 'glim-empty-art cp-empty-art', innerHTML: ART[kind] }));
   return components.get(kind)!;
 }
