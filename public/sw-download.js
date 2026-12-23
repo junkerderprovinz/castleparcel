@@ -18,6 +18,8 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("message", (event) => {
   const data = event.data ?? {};
+  // The event alone keeps a running download alive.
+  if (data.type === "keepalive") return;
   if (data.type === "fd-preview-register") {
     registerPreview(data);
     return;

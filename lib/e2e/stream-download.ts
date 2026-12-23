@@ -7,6 +7,8 @@ export function canStreamDownload(): boolean {
   return "serviceWorker" in navigator;
 }
 
+const KEEPALIVE_MS = 10_000;
+
 let _swReady: Promise<ServiceWorkerRegistration> | null = null;
 
 function ensureSwRegistered(): Promise<ServiceWorkerRegistration> {
@@ -43,8 +45,16 @@ export async function streamToDownload(
 
   const id = crypto.randomUUID();
 
-  sw.postMessage({ id, stream, filename, size }, [
-    stream as unknown as Transferable,
+  // Firefox stops a worker 30 seconds after its last event, even in the middle
+  // of a streamed response, so the page keeps messaging it until the stream ends.
+  // See https://github.com/jimmywarting/StreamSaver.js/issues/366
+  const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
+  const keepalive = setInterval(() => sw.postMessage({ type: "keepalive" }), KEEPALIVE_MS);
+  const stop = () => clearInterval(keepalive);
+  stream.pipeTo(writable).then(stop, stop);
+
+  sw.postMessage({ id, stream: readable, filename, size }, [
+    readable as unknown as Transferable,
   ]);
 
   // The message reaches the worker before the iframe's fetch does, so the
