@@ -54,8 +54,8 @@ export function tileText(): SignInTileText {
   const days = (n: number) => plural(n, 'signin.tile.tokens.days');
   return {
     cancel: t('common.cancel'), close: t('common.close'), confirm: tile('confirm'), ...copyWords(), back: s('back'),
-    save: s('save'), remove: t('common.remove'), ...eyeWords(), confirmPassword: field.confirm, mismatch: field.mismatch,
-    failed: s('failed'),
+    save: s('save'), remove: t('common.remove'), ...eyeWords(), confirmPassword: field.confirm, again: field.again,
+    mismatch: field.mismatch, failed: s('failed'),
     needsPassword: { title: tile('needsPassword.title') },
     notLocal: { title: tile('notLocal.title') },
     password: {
