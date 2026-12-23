@@ -9,9 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.2.9] - 2026-12-23
 
+### Added
+
+- **Give without leaving CastleParcel.** Buy Me a Coffee opens its own widget in a window. PayPal lets you pick how often and how much, then pays by account or by card. The crypto window shows a QR code and the address for each currency and network.
+
 ### Changed
 
-- **A new About card.** It tells who forges CastleParcel, and the windows for a coffee, PayPal and crypto open with a fresh appeal. The crypto window asks for a currency instead of a coin.
+- **A new About card.** It tells who forges CastleParcel.
 - **Fresh building blocks.** CastleParcel moves to GlimStone 5.3.5 and ParleyPort 1.6.2.
 
 ### Fixed

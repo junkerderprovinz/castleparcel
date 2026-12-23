@@ -269,7 +269,7 @@ func TestRouter_ExternalLogoAllowedAsImageOnly(t *testing.T) {
 	h := newFullRouter(t, func(c *config.Config) { c.AppLogo = "https://cdn.example.com/brand/logo.png" })
 
 	csp := get(h, "/").Header().Get("Content-Security-Policy")
-	if !strings.Contains(csp, "img-src 'self' blob: data: https://cdn.example.com;") {
+	if !strings.Contains(csp, "img-src 'self' blob: data: https://www.paypalobjects.com https://cdn.example.com;") {
 		t.Errorf("Content-Security-Policy = %q, want the logo origin in img-src", csp)
 	}
 }

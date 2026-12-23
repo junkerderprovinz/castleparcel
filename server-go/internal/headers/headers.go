@@ -19,23 +19,27 @@ const PermissionsPolicy = "accelerometer=(), autoplay=(), bluetooth=(), browsing
 // WebAssembly at runtime, Vue sets inline style attributes, Vite inlines the
 // smallest font files as data: URLs, previews are blob: URLs, the PDF preview
 // is an <embed> and the crypto worker starts from a blob: URL made from code
-// inside the pinned main script. A non-empty logoOrigin, the origin of an
+// inside the pinned main script. The giving windows load PayPal's SDK, which
+// frames its buttons and card form, and frame Buy Me a Coffee's widget, both
+// only once somebody opens them. A non-empty logoOrigin, the origin of an
 // external APP_LOGO, is allowed for images and nothing else.
 func ContentSecurityPolicy(logoOrigin string) string {
-	img := "'self' blob: data:"
+	const paypal = "https://www.paypal.com https://*.paypal.com https://*.paypalobjects.com"
+	img := "'self' blob: data: https://www.paypalobjects.com"
 	if logoOrigin != "" {
 		img += " " + logoOrigin
 	}
 	return strings.Join([]string{
 		"default-src 'self'",
-		"script-src 'self' 'wasm-unsafe-eval'",
+		"script-src 'self' 'wasm-unsafe-eval' " + paypal,
 		"style-src 'self' 'unsafe-inline'",
 		"img-src " + img,
 		"font-src 'self' data:",
 		"media-src 'self' blob:",
 		"object-src blob:",
 		"worker-src 'self' blob:",
-		"connect-src 'self'",
+		"connect-src 'self' " + paypal,
+		"frame-src 'self' " + paypal + " https://buymeacoffee.com",
 		"frame-ancestors 'none'",
 		"base-uri 'none'",
 		"form-action 'self'",

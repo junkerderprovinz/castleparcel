@@ -26,17 +26,19 @@ func directives(t *testing.T, policy string) map[string]string {
 }
 
 func TestContentSecurityPolicy(t *testing.T) {
+	const paypal = "https://www.paypal.com https://*.paypal.com https://*.paypalobjects.com"
 	got := directives(t, ContentSecurityPolicy(""))
 	want := map[string]string{
 		"default-src":     "'self'",
-		"script-src":      "'self' 'wasm-unsafe-eval'",
+		"script-src":      "'self' 'wasm-unsafe-eval' " + paypal,
 		"style-src":       "'self' 'unsafe-inline'",
-		"img-src":         "'self' blob: data:",
+		"img-src":         "'self' blob: data: https://www.paypalobjects.com",
 		"font-src":        "'self' data:",
 		"media-src":       "'self' blob:",
 		"object-src":      "blob:",
 		"worker-src":      "'self' blob:",
-		"connect-src":     "'self'",
+		"connect-src":     "'self' " + paypal,
+		"frame-src":       "'self' " + paypal + " https://buymeacoffee.com",
 		"frame-ancestors": "'none'",
 		"base-uri":        "'none'",
 		"form-action":     "'self'",
@@ -50,7 +52,7 @@ func TestContentSecurityPolicy(t *testing.T) {
 
 func TestContentSecurityPolicy_LogoOriginJoinsImgSrcOnly(t *testing.T) {
 	got := directives(t, ContentSecurityPolicy("https://cdn.example.com"))
-	if want := "'self' blob: data: https://cdn.example.com"; got["img-src"] != want {
+	if want := "'self' blob: data: https://www.paypalobjects.com https://cdn.example.com"; got["img-src"] != want {
 		t.Errorf("img-src = %q, want %q", got["img-src"], want)
 	}
 	for name, value := range got {

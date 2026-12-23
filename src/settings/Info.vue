@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import { COFFEE_BUTTON_SVG, componentText, type UpdateState } from '@glimstone/core';
-import { BrandMark, InfoAboutCard, InfoComponentsCard, InfoHelpCard, InfoVersionCard } from '@glimstone/vue';
-import { computed, h, onMounted, ref, type FunctionalComponent } from 'vue';
+import { COFFEE_BUTTON_SVG, componentText, parseAmount, type CryptoCoin, type CryptoNetwork, type GiveFrequency, type UpdateState } from '@glimstone/core';
+import { BrandMark, CoffeeDialog, CryptoDonateDialog, InfoAboutCard, InfoComponentsCard, InfoHelpCard, InfoVersionCard, PaypalDialog, Selector, usePaypalButtons } from '@glimstone/vue';
+import { computed, h, nextTick, onMounted, onUnmounted, ref, watch, type FunctionalComponent } from 'vue';
+import { copyText } from '@/lib/clipboard';
 import { releaseState } from '@/lib/release';
 import { glyph } from '@/src/glyphs';
-import GiveWindow from '@/src/gs-gaps/GiveWindow.vue';
 import { kitComponents, kitRows, loadKitComponents } from '@/src/settings/components';
+import { COFFEE_WIDGET, coins, PAYPAL, PAYPAL_AMOUNTS } from '@/src/settings/donate';
 import ReleaseNotesWindow from '@/src/settings/ReleaseNotesWindow.vue';
 import { language, t } from '@/src/i18n';
 import { toast } from '@/src/toast';
-import { windowWords } from '@/src/ui';
 import { version } from '@/package.json';
 
 const REPO = 'https://github.com/junkerderprovinz/castleparcel';
@@ -41,13 +41,50 @@ const whatsNew = () => {
 const svgMark = (svg: string): FunctionalComponent => () => h(BrandMark, { svg });
 const coffeeArt = svgMark(COFFEE_BUTTON_SVG);
 
-type Route = 'coffee' | 'paypal' | 'crypto';
-const giving = ref<Route | null>(null);
-const ROUTES: Record<Route, { title: string; appeal: string; text: string; url: string; glyph: string }> = {
-  coffee: { title: 'info.coffeeButton', appeal: 'info.appeal', text: 'info.coffeeText', url: 'https://buymeacoffee.com/junkerderprovinz', glyph: 'IconCoffee' },
-  paypal: { title: 'info.paypal', appeal: 'info.appeal', text: 'info.paypalText', url: 'https://www.paypal.com/donate/?hosted_button_id=76FVV52TKXTUS', glyph: 'IconPayPal' },
-  crypto: { title: 'info.crypto', appeal: 'info.appealCrypto', text: 'info.cryptoText', url: 'https://junkerderprovinz.github.io/junkerderprovinz/', glyph: 'IconBitcoin' },
-};
+// A giving window is mounted only while it is open, so nothing from a payment service loads before somebody asks.
+type Giving = 'coffee' | 'paypal' | 'crypto';
+const giving = ref<Giving | null>(null);
+const dialog = ref<{ card: HTMLDivElement | null } | null>(null);
+const close = () => { giving.value = null; };
+const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') close(); };
+watch(giving, async (now) => {
+  document.removeEventListener('keydown', onKey);
+  if (!now) return;
+  document.addEventListener('keydown', onKey);
+  await nextTick();
+  dialog.value?.card?.focus();
+});
+onUnmounted(() => document.removeEventListener('keydown', onKey));
+
+const frequency = ref<GiveFrequency>('once');
+const preset = ref<string | null>('25');
+const typed = ref('');
+const typedValid = computed(() => parseAmount(typed.value) !== null);
+const status = ref<'idle' | 'done' | 'failed'>('idle');
+watch(typed, () => { if (typedValid.value) preset.value = null; });
+function pickPreset(amount: string) {
+  preset.value = amount;
+  typed.value = '';
+}
+const buttonsRef = usePaypalButtons(() => ({
+  config: PAYPAL,
+  frequency: frequency.value,
+  amount: typedValid.value ? parseAmount(typed.value) : preset.value,
+  description: 'CastleParcel',
+  onDone: () => { status.value = 'done'; },
+  onError: () => { status.value = 'failed'; },
+}));
+
+const offered = computed(() => coins());
+const coin = ref<CryptoCoin>(offered.value[0]!);
+const network = ref<CryptoNetwork>(coin.value.networks[0]!);
+function pick(next: CryptoCoin, on: CryptoNetwork) {
+  coin.value = next;
+  network.value = on;
+}
+async function copyAddress(on: CryptoNetwork) {
+  toast(t(await copyText(on.address) ? 'common.copied' : 'common.copyFailed'));
+}
 
 function bugReport() {
   const report = JSON.stringify({ app: 'CastleParcel', version, userAgent: navigator.userAgent, secureContext: isSecureContext }, null, 2);
@@ -67,5 +104,24 @@ function bugReport() {
     :on-coffee="() => (giving = 'coffee')" :on-paypal="() => (giving = 'paypal')" :on-crypto="() => (giving = 'crypto')"
     :text="{ title: t('info.about'), body: t('info.body'), coffee: t('info.coffee'), coffeeButton: t('info.coffeeButton'), paypalButton: t('info.paypal'), cryptoButton: t('info.crypto') }" />
   <ReleaseNotesWindow v-if="notes" :version="notes" :repo="REPO" @close="notes = null" />
-  <GiveWindow v-if="giving" :title="t(ROUTES[giving].title)" :appeal="t(ROUTES[giving].appeal)" :text="t(ROUTES[giving].text)" :go="t('info.open')" :url="ROUTES[giving].url" :glyph-key="ROUTES[giving].glyph" :words="windowWords()" @close="giving = null" />
+  <Teleport v-if="giving" to="body">
+    <CoffeeDialog v-if="giving === 'coffee'" ref="dialog" :widget-url="COFFEE_WIDGET"
+      :text="{ title: 'Buy Me a Coffee', appeal: t('info.appeal'), intro: t('info.coffeeIntro'), closeLabel: t('common.close') }" @close="close" />
+    <PaypalDialog v-else-if="giving === 'paypal'" ref="dialog" v-model:frequency="frequency" v-model:typed="typed"
+      :text="{
+        title: 'PayPal', appeal: t('info.appeal'), intro: t('info.paypalIntro'), frequencyLabel: t('info.often'),
+        frequencies: { once: t('info.once'), month: t('info.monthly'), year: t('info.yearly') },
+        amountLabel: t('info.amount'), otherAmount: t('info.otherAmount'), loading: t('info.paypalLoading'),
+        thanks: t('info.paypalThanks'), failed: t('info.paypalFailed'), closeLabel: t('common.close'),
+      }"
+      :amounts="PAYPAL_AMOUNTS" currency-symbol="€" :preset="preset" :typed-valid="typedValid" :buttons-ref="buttonsRef" :status="status"
+      @update:preset="pickPreset" @close="close">
+      <template #selector="{ labelledBy, options, value, onChange }">
+        <Selector :aria-labelledby="labelledBy" :model-value="value" :items="options.map((o) => ({ id: o.value, label: o.label }))" activation="manual" inline button-height @update:model-value="onChange" />
+      </template>
+    </PaypalDialog>
+    <CryptoDonateDialog v-else-if="giving === 'crypto'" ref="dialog" :coins="offered" :coin="coin" :network="network"
+      :text="{ title: t('info.cryptoTitle'), appeal: t('info.appealCrypto'), intro: t('info.cryptoIntro'), networks: t('info.networks'), copyLabel: t('info.copyAddress'), closeLabel: t('common.close') }"
+      @pick="pick" @copy="(_, on) => copyAddress(on)" @close="close" />
+  </Teleport>
 </template>
