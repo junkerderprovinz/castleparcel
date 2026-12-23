@@ -26,7 +26,7 @@ env:
 
 jobs:
   glimstone:
-    uses: junkerderprovinz/junkerderprovinz/.github/workflows/glimstone-current.yml@0914273a43ac37d663d71be4605570114809b7cf # main
+    uses: junkerderprovinz/junkerderprovinz/.github/workflows/glimstone-current.yml@b86707a607b97cf0583448be69e1f51ebe7ac472 # main
 
   release:
     needs: glimstone
