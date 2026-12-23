@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.9] - 2026-12-23
+
+### Changed
+
+- **A new About card.** It tells who forges CastleParcel, and the windows for a coffee, PayPal and crypto open with a fresh appeal. The crypto window asks for a currency instead of a coin.
+- **Fresh building blocks.** CastleParcel moves to GlimStone 5.3.5 and ParleyPort 1.6.2.
+
+### Fixed
+
+- **Long downloads in Firefox no longer stop after 30 seconds.** Firefox stops a service worker 30 seconds after its last event, even while it streams a file, so big end-to-end downloads broke off halfway. The page now sends the worker a short message every 10 seconds until the download finishes or is cancelled. Thanks to [@u4006](https://github.com/u4006) for the precise report in [#253](https://github.com/junkerderprovinz/castleparcel/issues/253).
+
 ## [2.2.8] - 2026-12-14
 
 ### Changed
