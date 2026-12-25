@@ -4,11 +4,14 @@
 import { componentText } from '@glimstone/core';
 import { notifyCardText } from '@glimstone/core/notifyCardTexts';
 import { SettingsNav } from '@glimstone/vue';
-import { computed, onBeforeUnmount, onMounted, ref, type Component } from 'vue';
+import { computed, onBeforeUnmount, ref, watch, type Component } from 'vue';
+import { config } from '@/src/config';
 import { glyph } from '@/src/glyphs';
 import { language, t } from '@/src/i18n';
 import { prefs } from '@/src/prefs';
 import { go, route } from '@/src/router';
+import SignInPage from '@/src/signin/SignInPage.vue';
+import { settingsLocked } from '@/src/signin/state';
 import Apps from './Apps.vue';
 import Fortress from './Fortress.vue';
 import General from './General.vue';
@@ -34,10 +37,13 @@ const TURNS = 576;
 const root = ref<{ $el: HTMLElement } | null>(null);
 const narrow = ref(false);
 let watcher: ResizeObserver | undefined;
-onMounted(() => {
+// A stranger's sign-in stands where the navigation goes, so it is measured once it shows.
+watch(root, (nav) => {
+  watcher?.disconnect();
+  if (!nav) return;
   watcher = new ResizeObserver(([entry]) => { narrow.value = (entry?.contentRect.width ?? TURNS) < TURNS; });
-  if (root.value) watcher.observe(root.value.$el);
-});
+  watcher.observe(nav.$el);
+}, { flush: 'post' });
 onBeforeUnmount(() => watcher?.disconnect());
 
 const asked = computed(() => route.parts[1]);
@@ -55,7 +61,8 @@ const text = computed(() => componentText(language()).settingsNav);
 
 <template>
   <div class="cp-settings">
-    <SettingsNav ref="root" :groups="groups" :model-value="page" :label="t('settings.title')" back-href="/settings"
+    <SignInPage v-if="settingsLocked(config.publicUploads)" />
+    <SettingsNav v-else ref="root" :groups="groups" :model-value="page" :label="t('settings.title')" back-href="/settings"
       :order="prefs.settingsOrder" :text="text" @update:model-value="(id) => go(id ? '/settings/' + id : '/settings')"
       @reorder="(order) => (prefs.settingsOrder = order)">
       <div class="cp-settings-body">

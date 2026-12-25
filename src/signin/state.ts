@@ -8,3 +8,7 @@ export const account = reactive({ known: false, open: true, signedIn: false, pas
  * when one is set, and once the owner has a password, cannot send without one unless the owner lets everyone send. */
 export const uploadsClosed = (uploadProtected: boolean, token: string, publicUploads = false) =>
   !account.signedIn && (account.open ? uploadProtected && !token : !(publicUploads || (uploadProtected && token)));
+
+/** Whether Settings stays shut for this visitor: a stranger the owner lets send changes nothing here and only sees
+ * the way to sign in. */
+export const settingsLocked = (publicUploads: boolean) => publicUploads && !account.open && !account.signedIn;
