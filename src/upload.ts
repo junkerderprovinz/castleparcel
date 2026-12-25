@@ -52,6 +52,9 @@ export interface Sent {
 export const gate = reactive({ token: storedUploadToken(), error: "" });
 
 export const uploadLocked = () => uploadsClosed(config.uploadProtected, gate.token, config.publicUploads);
+/** File requests stay the owner's while everyone may send, since a request link lets others keep uploading in the
+ * owner's name. */
+export const requestLocked = () => uploadsClosed(config.uploadProtected, gate.token);
 
 export function unlockUploads(token: string) {
   gate.token = token;

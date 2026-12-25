@@ -12,7 +12,7 @@ import { go } from '@/src/router';
 import Gate from '@/src/screens/Gate.vue';
 import { toast } from '@/src/toast';
 import { copyWords } from '@/src/ui';
-import { explainUpload, expiryChoices, gate, refusal, startExpiry, uploadLocked } from '@/src/upload';
+import { explainUpload, expiryChoices, gate, refusal, requestLocked, startExpiry } from '@/src/upload';
 
 const MB = 1000 * 1000;
 
@@ -54,7 +54,7 @@ const openCollect = () => go(new URL(links.value!.collectUrl).pathname + new URL
 </script>
 
 <template>
-  <Gate v-if="uploadLocked()" />
+  <Gate v-if="requestLocked()" />
   <section v-else class="cp-column">
     <Card :title="t('request.title')" :hint="t('request.intro')">
       <UnavailableNotice :title="t('request.warning')" />

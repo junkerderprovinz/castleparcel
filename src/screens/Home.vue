@@ -23,7 +23,7 @@ import Request from '@/src/screens/Request.vue';
 import Uploading from '@/src/screens/Uploading.vue';
 import { toast } from '@/src/toast';
 import { contentTime } from '@/src/ui';
-import { discardPending, openOptions, pending, resetSend, send, total } from '@/src/upload';
+import { discardPending, openOptions, pending, requestLocked, resetSend, send, total } from '@/src/upload';
 
 const props = defineProps<{ panel: Panel }>();
 
@@ -114,7 +114,7 @@ watch(() => props.panel, (panel) => {
       <div class="cp-start">
         <Button size="key" tone="accent" :label="t('home.choose')" label-key="IconUpload" data-cp="choose" @click="choose" />
         <Button size="key" tone="accent" :label="t('home.note')" label-key="IconPencil" href="/note" data-cp="to-note" @click="follow($event, '/note')" />
-        <Button size="key" tone="accent" :label="t('home.request')" label-key="IconDownload" href="/request" data-cp="to-request" @click="follow($event, '/request')" />
+        <Button v-if="!requestLocked()" size="key" tone="accent" :label="t('home.request')" label-key="IconDownload" href="/request" data-cp="to-request" @click="follow($event, '/request')" />
       </div>
       <p class="cp-trust"><G n="IconShieldOn" />{{ t('home.trust') }}</p>
     </template>
