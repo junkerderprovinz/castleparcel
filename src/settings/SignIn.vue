@@ -54,3 +54,7 @@ const guarded = computed(() => account.open && config.uploadProtected && !gate.t
     </template>
   </div>
 </template>
+
+<style scoped>
+.cp-signin-tab { display: flex; flex-direction: column; gap: var(--space-12); }
+</style>
