@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Seiten von {app} öffnen"
+  },
+  "public": {
+    "title": "Hochladen für alle",
+    "switch": "Jeder darf hochladen",
+    "switchHint": "Wer die Adresse kennt, kann Dateien schicken und den Link teilen, ohne Konto und ohne Upload-Passwort. Die Einstellungen änderst nur du.",
+    "needsPassword": "Setz zuerst oben ein Passwort. Bis dahin ist jeder Admin, der CastleParcel erreicht.",
+    "maxFileSize": "Größte Datei",
+    "maxFileSizeHint": "Gilt für Dateien von anderen. Deine eigenen haben keine Grenze.",
+    "maxExpiry": "Längste Ablaufzeit",
+    "maxExpiryHint": "Dateien von anderen werden spätestens danach gelöscht.",
+    "perDay": "Je Adresse und Tag",
+    "perDayHint": "So viel darf eine Adresse in 24 Stunden schicken.",
+    "gb": "{n} GB",
+    "noLimit": "Keine Grenze",
+    "failed": "Das hat nicht geklappt. Bitte versuch es noch einmal."
   }
 }

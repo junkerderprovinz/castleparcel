@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Atvērt {app} lapas"
+  },
+  "public": {
+    "title": "Augšupielādes no ikviena",
+    "switch": "Augšupielādēt drīkst ikviens",
+    "switchHint": "Ikviens, kas zina adresi, var sūtīt failus un kopīgot saiti bez konta un bez augšupielādes paroles. Iestatījumus vari mainīt tikai tu.",
+    "needsPassword": "Vispirms augstāk iestati paroli. Līdz tam ikviens, kas sasniedz CastleParcel, ir administrators.",
+    "maxFileSize": "Lielākais fails",
+    "maxFileSizeHint": "Attiecas uz citu failiem. Taviem failiem ierobežojuma nav.",
+    "maxExpiry": "Ilgākais derīgums",
+    "maxExpiryHint": "Citu faili tiek dzēsti ne vēlāk kā pēc šī laika.",
+    "perDay": "Uz IP adresi dienā",
+    "perDayHint": "Cik daudz viena adrese drīkst nosūtīt 24 stundu laikā.",
+    "gb": "{n} GB",
+    "noLimit": "Bez ierobežojuma",
+    "failed": "Neizdevās saglabāt. Mēģini vēlreiz."
   }
 }

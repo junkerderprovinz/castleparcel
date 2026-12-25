@@ -5,7 +5,7 @@
 import * as tus from "tus-js-client";
 import { reactive } from "vue";
 import { isStrippableType, stripFileMetadata } from "@/lib/exif";
-import { allowedExpiryOptions, clampExpiry } from "@/lib/expiry";
+import { allowedExpiryOptions, clampExpiry, tighterCap } from "@/lib/expiry";
 import { loadPrefs, savePrefs } from "@/lib/prefs";
 import { storedUploadToken, tusUpload } from "@/lib/e2e/tus-upload";
 import { resumeUpload, uploadEncrypted, type UploadDeps } from "@/lib/e2e/upload-flow";
@@ -51,7 +51,7 @@ export interface Sent {
 
 export const gate = reactive({ token: storedUploadToken(), error: "" });
 
-export const uploadLocked = () => uploadsClosed(config.uploadProtected, gate.token);
+export const uploadLocked = () => uploadsClosed(config.uploadProtected, gate.token, config.publicUploads);
 
 export function unlockUploads(token: string) {
   gate.token = token;
@@ -98,20 +98,23 @@ export const send = reactive({
 export const total = (items: { size: number }[]) => items.reduce((sum, x) => sum + x.size, 0);
 export const sizes = () => send.items.map((x) => ({ name: x.file.name, size: x.file.size }));
 export const hasJpeg = () => send.items.some((x) => isStrippableType(x.file.type));
-export const expiryChoices = () => allowedExpiryOptions(config.maxExpiry).map((o) => o.value);
+/** The longest expiry this visitor may pick: the server's cap, and for a stranger the owner's cap for strangers too. */
+const expiryCap = () =>
+  !account.signedIn && config.strangerLimits ? tighterCap(config.maxExpiry, config.strangerLimits.maxExpiry) : config.maxExpiry;
+export const expiryChoices = () => allowedExpiryOptions(expiryCap()).map((o) => o.value);
 export const passwordMissing = (locked: boolean, password: string) => locked && password === "";
 export const passwordShort = (locked: boolean, password: string) => locked && password !== "" && isPasswordShort(password);
 export const maxDownloads = (limit: Limit, count: number) =>
   limit === "none" ? null : limit === "once" ? 1 : Math.max(1, Math.floor(count || 1));
 
 /** What a new share starts with: the visitor's default, else the server's, within its cap. */
-export const startExpiry = () => clampExpiry(prefs.defaultExpiry || config.defaultExpiry || "7d", config.maxExpiry);
+export const startExpiry = () => clampExpiry(prefs.defaultExpiry || config.defaultExpiry || "7d", expiryCap());
 
 function startOptions() {
   const last = prefs.remember ? loadPrefs() : null;
   const limit = last?.maxDownloads ?? null;
   Object.assign(send, {
-    expiry: last?.expiry ? clampExpiry(last.expiry, config.maxExpiry) : startExpiry(),
+    expiry: last?.expiry ? clampExpiry(last.expiry, expiryCap()) : startExpiry(),
     limit: limit === null ? "none" : limit === 1 ? "once" : "count",
     count: limit !== null && limit > 1 ? limit : 3,
     strip: last?.stripMetadata ?? prefs.stripMetadata,

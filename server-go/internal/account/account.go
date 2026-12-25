@@ -95,17 +95,24 @@ func ended(db *sql.DB, onReset func()) func(context.Context, string, signin.Endi
 }
 
 // Uploads guards the routes that start an upload. The signed-in owner passes
-// and needs no upload password. Once the owner has a password, a stranger
-// uploads only with UPLOAD_PASSWORD, and without one not at all. While
-// CastleParcel is open, everything stays as it was without a sign-in. An
-// upload for a file request carries its link as the proof, which the tus gate
-// checks.
-func Uploads(auth *signin.Auth, cfg config.Config) func(http.Handler) http.Handler {
+// and needs no upload password, and so does a stranger, within the owner's
+// limits, while public, unless nil, is on. Otherwise, once the owner has a
+// password, a stranger uploads only with UPLOAD_PASSWORD, and without one not
+// at all. While CastleParcel is open, everything stays as it was without a
+// sign-in. An upload for a file request carries its link as the proof, which
+// the tus gate checks.
+func Uploads(auth *signin.Auth, cfg config.Config, public *Public) func(http.Handler) http.Handler {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 			if v, ok := signin.From(r.Context()); ok && owner(v) {
 				next.ServeHTTP(w, upload.Admit(r))
 				return
+			}
+			if public != nil {
+				if limits := public.Stranger(); limits != nil {
+					next.ServeHTTP(w, upload.AdmitStranger(r, *limits))
+					return
+				}
 			}
 			if auth.Anyone() || cfg.UploadProtected || r.Method == http.MethodOptions || r.Header.Get(upload.RequestHeader) != "" {
 				next.ServeHTTP(w, r)

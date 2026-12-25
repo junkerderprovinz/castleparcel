@@ -15,6 +15,7 @@ import { account } from '@/src/signin/state';
 import { tileText } from '@/src/signin/words';
 import { toast } from '@/src/toast';
 import { gate } from '@/src/upload';
+import PublicUploads from './PublicUploads.vue';
 
 const CARDS: SignInTileCard[] = ['password', 'askPassword', 'twoFactor', 'passkeys', 'sessions', 'tokens', 'services'];
 const KEYS = {
@@ -36,18 +37,20 @@ const guarded = computed(() => account.open && config.uploadProtected && !gate.t
   <div class="cp-signin-tab">
     <SignInPage v-if="!account.open && !account.signedIn" />
     <Gate v-else-if="guarded" />
-    <SignInTile
-      v-else
-      :api="signIn"
-      :text="text"
-      :lang="locale()"
-      :providers="IDENTITY_PROVIDERS"
-      :cards="CARDS"
-      :scopes="['read', 'all']"
-      :notify="toast"
-      :arrived="arrived"
-      :time="time"
-      :label-keys="KEYS"
-    />
+    <template v-else>
+      <SignInTile
+        :api="signIn"
+        :text="text"
+        :lang="locale()"
+        :providers="IDENTITY_PROVIDERS"
+        :cards="CARDS"
+        :scopes="['read', 'all']"
+        :notify="toast"
+        :arrived="arrived"
+        :time="time"
+        :label-keys="KEYS"
+      />
+      <PublicUploads />
+    </template>
   </div>
 </template>

@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Åbn siderne i {app}"
+  },
+  "public": {
+    "title": "Upload fra alle",
+    "switch": "Alle må uploade",
+    "switchHint": "Alle, der kender adressen, kan sende filer og dele linket uden en konto eller upload-adgangskoden. Kun du kan ændre indstillingerne.",
+    "needsPassword": "Sæt først en adgangskode ovenfor. Indtil da er alle, der når CastleParcel, administrator.",
+    "maxFileSize": "Største fil",
+    "maxFileSizeHint": "Gælder filer fra andre. Dine egne har ingen grænse.",
+    "maxExpiry": "Længste udløbstid",
+    "maxExpiryHint": "Filer fra andre slettes senest efter denne tid.",
+    "perDay": "Pr. IP-adresse og dag",
+    "perDayHint": "Hvor meget én adresse må sende inden for 24 timer.",
+    "gb": "{n} GB",
+    "noLimit": "Ingen grænse",
+    "failed": "Det blev ikke gemt. Prøv igen."
   }
 }

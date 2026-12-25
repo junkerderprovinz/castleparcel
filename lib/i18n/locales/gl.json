@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Abrir as páxinas de {app}"
+  },
+  "public": {
+    "title": "Subidas de calquera",
+    "switch": "Calquera pode subir ficheiros",
+    "switchHint": "Quen coñeza o enderezo pode enviar ficheiros e compartir a ligazón, sen conta nin contrasinal de subida. Só ti podes cambiar os axustes.",
+    "needsPassword": "Pon primeiro un contrasinal arriba. Ata entón, calquera que chegue a CastleParcel é administrador.",
+    "maxFileSize": "Ficheiro máis grande",
+    "maxFileSizeHint": "Aplícase aos ficheiros doutras persoas. Os teus non teñen límite.",
+    "maxExpiry": "Caducidade máxima",
+    "maxExpiryHint": "Os ficheiros doutras persoas bórranse, como moi tarde, pasado este tempo.",
+    "perDay": "Por enderezo IP e día",
+    "perDayHint": "Canto pode enviar un enderezo en 24 horas.",
+    "gb": "{n} GB",
+    "noLimit": "Sen límite",
+    "failed": "Non se gardou. Téntao de novo."
   }
 }

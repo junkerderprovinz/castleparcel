@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Ava rakenduse {app} lehed"
+  },
+  "public": {
+    "title": "Üleslaadimine kõigile",
+    "switch": "Igaüks võib üles laadida",
+    "switchHint": "Igaüks, kes aadressi teab, saab faile saata ja linki jagada, ilma kontota ja ilma üleslaadimise paroolita. Seadeid saad muuta ainult sina.",
+    "needsPassword": "Määra kõigepealt ülal parool. Seni on igaüks, kes CastleParcelini jõuab, administraator.",
+    "maxFileSize": "Suurim fail",
+    "maxFileSizeHint": "Kehtib teiste failidele. Sinu failidel piirangut pole.",
+    "maxExpiry": "Pikim kehtivus",
+    "maxExpiryHint": "Teiste failid kustutatakse hiljemalt selle aja järel.",
+    "perDay": "IP-aadressi ja päeva kohta",
+    "perDayHint": "Kui palju üks aadress tohib 24 tunni jooksul saata.",
+    "gb": "{n} GB",
+    "noLimit": "Piiranguta",
+    "failed": "Salvestamine ei õnnestunud. Proovi uuesti."
   }
 }

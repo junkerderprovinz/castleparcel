@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Apri le pagine di {app}"
+  },
+  "public": {
+    "title": "Caricamenti da chiunque",
+    "switch": "Chiunque può caricare",
+    "switchHint": "Chi conosce l'indirizzo può inviare file e condividere il link, senza account e senza la password di caricamento. Solo tu puoi cambiare le impostazioni.",
+    "needsPassword": "Imposta prima una password qui sopra. Fino ad allora chiunque raggiunga CastleParcel è amministratore.",
+    "maxFileSize": "File più grande",
+    "maxFileSizeHint": "Vale per i file degli altri. I tuoi non hanno limiti.",
+    "maxExpiry": "Scadenza più lunga",
+    "maxExpiryHint": "I file degli altri vengono eliminati al più tardi dopo questo tempo.",
+    "perDay": "Per indirizzo IP e giorno",
+    "perDayHint": "Quanto può inviare un indirizzo in 24 ore.",
+    "gb": "{n} GB",
+    "noLimit": "Nessun limite",
+    "failed": "Il salvataggio non è riuscito. Riprova."
   }
 }

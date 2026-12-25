@@ -709,5 +709,20 @@
   },
   "fortress": {
     "uiOpen": "Mở các trang của {app}"
+  },
+  "public": {
+    "title": "Tải lên từ mọi người",
+    "switch": "Ai cũng có thể tải lên",
+    "switchHint": "Ai biết địa chỉ đều có thể gửi tệp và chia sẻ liên kết mà không cần tài khoản hay mật khẩu tải lên. Chỉ bạn mới đổi được cài đặt.",
+    "needsPassword": "Hãy đặt mật khẩu ở trên trước. Cho đến lúc đó, bất kỳ ai truy cập được CastleParcel đều là quản trị viên.",
+    "maxFileSize": "Tệp lớn nhất",
+    "maxFileSizeHint": "Áp dụng cho tệp của người khác. Tệp của bạn không giới hạn.",
+    "maxExpiry": "Thời hạn dài nhất",
+    "maxExpiryHint": "Tệp của người khác sẽ bị xóa muộn nhất sau khoảng thời gian này.",
+    "perDay": "Mỗi địa chỉ IP mỗi ngày",
+    "perDayHint": "Lượng một địa chỉ được gửi trong 24 giờ.",
+    "gb": "{n} GB",
+    "noLimit": "Không giới hạn",
+    "failed": "Chưa lưu được. Bạn thử lại nhé."
   }
 }

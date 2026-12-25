@@ -52,7 +52,7 @@ func open(t *testing.T, cfg config.Config) *signin.Auth {
 func app(auth *signin.Auth, cfg config.Config) http.Handler {
 	mux := http.NewServeMux()
 	mux.Handle(signin.APIPrefix, Contract(auth, cfg, auth.Handler()))
-	mux.Handle("/upload", Uploads(auth, cfg)(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	mux.Handle("/upload", Uploads(auth, cfg, nil)(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if upload.Allowed(r, cfg) {
 			w.WriteHeader(http.StatusNoContent)
 			return

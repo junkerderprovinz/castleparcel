@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { allowedExpiryOptions, clampExpiry, EXPIRY_OPTIONS } from "../lib/expiry";
+import { allowedExpiryOptions, clampExpiry, EXPIRY_OPTIONS, tighterCap } from "../lib/expiry";
 
 const values = (max: string) => allowedExpiryOptions(max).map((o) => o.value);
 
@@ -23,4 +23,12 @@ test("clampExpiry keeps allowed values and clamps the rest to the cap", () => {
   assert.equal(clampExpiry("never", ""), "never");
   assert.equal(clampExpiry("bogus", "1d"), "1d");
   assert.equal(clampExpiry("bogus", ""), "30d"); // the longest finite option
+});
+
+test("the tighter of two caps wins, and an empty one sets none", () => {
+  assert.equal(tighterCap("30d", "7d"), "7d");
+  assert.equal(tighterCap("1d", "7d"), "1d");
+  assert.equal(tighterCap("", "7d"), "7d");
+  assert.equal(tighterCap("never", "1h"), "1h");
+  assert.equal(tighterCap("1d", ""), "1d");
 });

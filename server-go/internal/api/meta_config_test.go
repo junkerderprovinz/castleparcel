@@ -11,6 +11,7 @@ import (
 	"github.com/go-chi/chi/v5"
 
 	"github.com/junkerderprovinz/castleparcel/server-go/internal/store"
+	"github.com/junkerderprovinz/castleparcel/server-go/internal/upload"
 )
 
 // metaRouter mounts the meta route on chi as main.go does, so {slug} resolves.
@@ -169,7 +170,7 @@ func TestConfig_DefaultsShape(t *testing.T) {
 	e := newTestEnv(t)
 	req := httptest.NewRequest(http.MethodGet, "/api/config", nil)
 	rec := httptest.NewRecorder()
-	ConfigHandler(e.cfg).ServeHTTP(rec, req)
+	ConfigHandler(e.cfg, nil).ServeHTTP(rec, req)
 	if rec.Code != http.StatusOK {
 		t.Fatalf("status = %d, want 200 (body %s)", rec.Code, rec.Body.String())
 	}
@@ -208,7 +209,7 @@ func TestConfig_CustomBrandingAndBaseURL(t *testing.T) {
 
 	req := httptest.NewRequest(http.MethodGet, "/api/config", nil)
 	rec := httptest.NewRecorder()
-	ConfigHandler(e.cfg).ServeHTTP(rec, req)
+	ConfigHandler(e.cfg, nil).ServeHTTP(rec, req)
 	if rec.Code != http.StatusOK {
 		t.Fatalf("status = %d, want 200", rec.Code)
 	}
@@ -234,7 +235,7 @@ func TestConfig_MaxExpiryExposed(t *testing.T) {
 
 	req := httptest.NewRequest(http.MethodGet, "/api/config", nil)
 	rec := httptest.NewRecorder()
-	ConfigHandler(e.cfg).ServeHTTP(rec, req)
+	ConfigHandler(e.cfg, nil).ServeHTTP(rec, req)
 
 	var resp configResponse
 	decodeJSON(t, rec, &resp)
@@ -255,7 +256,7 @@ func TestConfig_UploadProtectedReflectsPassword(t *testing.T) {
 
 	req := httptest.NewRequest(http.MethodGet, "/api/config", nil)
 	rec := httptest.NewRecorder()
-	ConfigHandler(e.cfg).ServeHTTP(rec, req)
+	ConfigHandler(e.cfg, nil).ServeHTTP(rec, req)
 
 	var resp configResponse
 	decodeJSON(t, rec, &resp)
@@ -271,7 +272,7 @@ func TestConfig_NoSecretsLeak(t *testing.T) {
 
 	req := httptest.NewRequest(http.MethodGet, "/api/config", nil)
 	rec := httptest.NewRecorder()
-	ConfigHandler(e.cfg).ServeHTTP(rec, req)
+	ConfigHandler(e.cfg, nil).ServeHTTP(rec, req)
 
 	bodyStr := rec.Body.String()
 	if bytes.Contains(rec.Body.Bytes(), []byte("TOP-SECRET-PASSWORD")) {
@@ -280,7 +281,7 @@ func TestConfig_NoSecretsLeak(t *testing.T) {
 
 	var m map[string]any
 	decodeJSON(t, rec, &m)
-	allowed := map[string]bool{"baseUrl": true, "uploadProtected": true, "maxExpiry": true, "defaultExpiry": true, "branding": true}
+	allowed := map[string]bool{"baseUrl": true, "uploadProtected": true, "maxExpiry": true, "defaultExpiry": true, "branding": true, "publicUploads": true, "strangerLimits": true}
 	for k := range m {
 		if !allowed[k] {
 			t.Fatalf("unexpected top-level config field %q (possible secret leak)", k)
@@ -319,5 +320,21 @@ func TestNotFoundHandler_JSON404(t *testing.T) {
 	r.ServeHTTP(rec, req)
 	if rec.Code != http.StatusOK {
 		t.Fatalf("registered route status = %d, want 200 (catch-all stole it)", rec.Code)
+	}
+}
+
+func TestConfigTellsStrangersTheirLimitsWhileTheyUploadFreely(t *testing.T) {
+	e := newTestEnv(t)
+	for _, limits := range []*upload.Limits{nil, {MaxFileSize: 2000, MaxExpiry: "1d"}} {
+		rec := httptest.NewRecorder()
+		ConfigHandler(e.cfg, func() *upload.Limits { return limits }).ServeHTTP(rec, httptest.NewRequest(http.MethodGet, "/api/config", nil))
+		var resp configResponse
+		decodeJSON(t, rec, &resp)
+		if resp.PublicUploads != (limits != nil) {
+			t.Errorf("publicUploads = %v with limits %v", resp.PublicUploads, limits)
+		}
+		if limits != nil && (resp.StrangerLimits == nil || *resp.StrangerLimits != *limits) {
+			t.Errorf("strangerLimits = %v, want %v", resp.StrangerLimits, *limits)
+		}
 	}
 }

@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Pagina's van {app} openen"
+  },
+  "public": {
+    "title": "Uploads van iedereen",
+    "switch": "Iedereen mag uploaden",
+    "switchHint": "Iedereen die het adres kent, kan bestanden sturen en de link delen, zonder account of uploadwachtwoord. Alleen jij kunt de instellingen wijzigen.",
+    "needsPassword": "Stel eerst hierboven een wachtwoord in. Tot die tijd is iedereen die CastleParcel bereikt beheerder.",
+    "maxFileSize": "Grootste bestand",
+    "maxFileSizeHint": "Geldt voor bestanden van anderen. Die van jou hebben geen limiet.",
+    "maxExpiry": "Langste vervaltijd",
+    "maxExpiryHint": "Bestanden van anderen worden uiterlijk hierna verwijderd.",
+    "perDay": "Per IP-adres per dag",
+    "perDayHint": "Hoeveel één adres binnen 24 uur mag sturen.",
+    "gb": "{n} GB",
+    "noLimit": "Geen limiet",
+    "failed": "Dat is niet opgeslagen. Probeer het opnieuw."
   }
 }

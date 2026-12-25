@@ -225,10 +225,13 @@ func newRouter(cfg config.Config, db *sql.DB, auth *signin.Auth, hub *notices.Hu
 		requests = shares.Middleware(cfg.TrustedProxies, requests)
 	}
 
-	uploads := account.Uploads(auth, cfg)
+	// The public switch lets strangers share, but a file request stays the
+	// owner's, since its link keeps letting others upload in the owner's name.
+	public := account.NewPublic(db, auth)
+	uploads := account.Uploads(auth, cfg, public)
 	files = uploads(files)
 	finalize = uploads(finalize).ServeHTTP
-	createRequest = uploads(createRequest).ServeHTTP
+	createRequest = account.Uploads(auth, cfg, nil)(createRequest).ServeHTTP
 
 	// chi keeps the full request path, which tusd matches against its
 	// BasePath "/files/".
@@ -250,7 +253,8 @@ func newRouter(cfg config.Config, db *sql.DB, auth *signin.Auth, hub *notices.Hu
 	settings := account.Admins(auth, cfg, hub.Handler())
 	r.Handle("/api/notify", settings)
 	r.Handle("/api/notify/test", settings)
-	r.Get("/api/config", api.ConfigHandler(cfg))
+	r.Handle("/api/uploads/public", account.Admins(auth, cfg, public.Handler()))
+	r.Get("/api/config", api.ConfigHandler(cfg, public.Stranger))
 	releases := api.NewReleases()
 	r.Get("/api/latest-release", api.LatestReleaseHandler(releases))
 	r.Get("/api/release-notes/{tag}", api.ReleaseNotesHandler(releases))

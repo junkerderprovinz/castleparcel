@@ -733,5 +733,20 @@
   },
   "fortress": {
     "uiOpen": "Atverti {app} puslapius"
+  },
+  "public": {
+    "title": "Įkėlimai iš bet ko",
+    "switch": "Įkelti gali bet kas",
+    "switchHint": "Kiekvienas, kas žino adresą, gali siųsti failus ir bendrinti nuorodą be paskyros ir be įkėlimo slaptažodžio. Nustatymus keisti gali tik tu.",
+    "needsPassword": "Pirmiausia viršuje nustatyk slaptažodį. Iki tol kiekvienas, kas pasiekia CastleParcel, yra administratorius.",
+    "maxFileSize": "Didžiausias failas",
+    "maxFileSizeHint": "Taikoma kitų failams. Tavo failams ribos nėra.",
+    "maxExpiry": "Ilgiausias galiojimas",
+    "maxExpiryHint": "Kitų failai ištrinami ne vėliau kaip po šio laiko.",
+    "perDay": "Vienam IP adresui per dieną",
+    "perDayHint": "Kiek vienas adresas gali išsiųsti per 24 valandas.",
+    "gb": "{n} GB",
+    "noLimit": "Be apribojimų",
+    "failed": "Neišsaugota. Bandyk dar kartą."
   }
 }

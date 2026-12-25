@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Otvori stranice aplikacije {app}"
+  },
+  "public": {
+    "title": "Slanje za sve",
+    "switch": "Svatko smije slati",
+    "switchHint": "Svatko tko zna adresu može slati datoteke i dijeliti poveznicu, bez računa i bez lozinke za slanje. Postavke možete mijenjati samo vi.",
+    "needsPassword": "Najprije gore postavite lozinku. Do tada je svatko tko dođe do CastleParcela administrator.",
+    "maxFileSize": "Najveća datoteka",
+    "maxFileSizeHint": "Vrijedi za datoteke drugih. Vaše nemaju ograničenje.",
+    "maxExpiry": "Najdulji rok",
+    "maxExpiryHint": "Datoteke drugih brišu se najkasnije nakon tog vremena.",
+    "perDay": "Po IP adresi i danu",
+    "perDayHint": "Koliko jedna adresa smije poslati u 24 sata.",
+    "gb": "{n} GB",
+    "noLimit": "Bez ograničenja",
+    "failed": "Nije spremljeno. Pokušajte ponovno."
   }
 }

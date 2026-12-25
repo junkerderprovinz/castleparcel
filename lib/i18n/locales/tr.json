@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "{app} sayfalarını aç"
+  },
+  "public": {
+    "title": "Herkesten yükleme",
+    "switch": "Herkes yükleyebilir",
+    "switchHint": "Adresi bilen herkes hesap ve yükleme parolası olmadan dosya gönderebilir ve bağlantıyı paylaşabilir. Ayarları yalnızca sen değiştirebilirsin.",
+    "needsPassword": "Önce yukarıda bir parola belirle. O zamana kadar CastleParcel'e ulaşan herkes yöneticidir.",
+    "maxFileSize": "En büyük dosya",
+    "maxFileSizeHint": "Başkalarının dosyaları için geçerli. Seninkilerin sınırı yok.",
+    "maxExpiry": "En uzun süre",
+    "maxExpiryHint": "Başkalarının dosyaları en geç bu süreden sonra silinir.",
+    "perDay": "IP adresi başına günlük",
+    "perDayHint": "Bir adresin 24 saat içinde ne kadar gönderebileceği.",
+    "gb": "{n} GB",
+    "noLimit": "Sınır yok",
+    "failed": "Kaydedilemedi. Lütfen tekrar dene."
   }
 }

@@ -80,6 +80,7 @@ func newHandler(cfg config.Config, db *sql.DB, logs io.Writer) (http.Handler, er
 	if cfg.UploadLimitPerIP > 0 {
 		next = limitGate(uploadcap.New(cfg.UploadLimitPerIP, nil), cfg.TrustedProxies, next)
 	}
+	next = strangerGate(uploadcap.New(0, nil), cfg.TrustedProxies, next)
 	// The auth gate goes outermost so an unauthorized request learns nothing
 	// about the quota.
 	return uploadGate(cfg, db, next), nil

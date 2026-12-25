@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "{app} oldalainak megnyitása"
+  },
+  "public": {
+    "title": "Feltöltés bárkitől",
+    "switch": "Bárki feltölthet",
+    "switchHint": "Aki ismeri a címet, fiók és feltöltési jelszó nélkül küldhet fájlokat és oszthatja meg a linket. A beállításokat csak Ön módosíthatja.",
+    "needsPassword": "Előbb állítson be fent egy jelszót. Addig mindenki rendszergazda, aki eléri a CastleParcelt.",
+    "maxFileSize": "Legnagyobb fájl",
+    "maxFileSizeHint": "Mások fájljaira vonatkozik. Az Ön fájljainak nincs korlátja.",
+    "maxExpiry": "Leghosszabb lejárat",
+    "maxExpiryHint": "Mások fájljai legkésőbb ennyi idő után törlődnek.",
+    "perDay": "IP-címenként és naponta",
+    "perDayHint": "Mennyit küldhet egy cím 24 órán belül.",
+    "gb": "{n} GB",
+    "noLimit": "Nincs korlát",
+    "failed": "A mentés nem sikerült. Próbálja újra."
   }
 }

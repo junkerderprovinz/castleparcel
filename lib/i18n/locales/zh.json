@@ -709,5 +709,20 @@
   },
   "fortress": {
     "uiOpen": "打开 {app} 的页面"
+  },
+  "public": {
+    "title": "任何人都可上传",
+    "switch": "允许任何人上传",
+    "switchHint": "知道这个地址的人，无需账户或上传密码，就能发送文件并分享链接。只有你能更改设置。",
+    "needsPassword": "请先在上方设置密码。在此之前，任何能访问 CastleParcel 的人都是管理员。",
+    "maxFileSize": "最大文件",
+    "maxFileSizeHint": "适用于他人的文件。你自己的文件不受限制。",
+    "maxExpiry": "最长有效期",
+    "maxExpiryHint": "他人的文件最迟在这段时间后删除。",
+    "perDay": "每个 IP 地址每天",
+    "perDayHint": "一个地址在 24 小时内最多可发送的量。",
+    "gb": "{n} GB",
+    "noLimit": "不限",
+    "failed": "没有保存成功。请再试一次。"
   }
 }

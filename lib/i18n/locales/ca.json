@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Obre les pàgines de {app}"
+  },
+  "public": {
+    "title": "Pujades de qualsevol persona",
+    "switch": "Qualsevol persona pot pujar fitxers",
+    "switchHint": "Qualsevol persona que conegui l'adreça pot enviar fitxers i compartir l'enllaç, sense compte ni contrasenya de pujada. Només vós podeu canviar la configuració.",
+    "needsPassword": "Primer poseu una contrasenya a dalt. Fins aleshores, qualsevol persona que arribi a CastleParcel és administradora.",
+    "maxFileSize": "Fitxer més gran",
+    "maxFileSizeHint": "S'aplica als fitxers d'altres persones. Els vostres no tenen límit.",
+    "maxExpiry": "Caducitat més llarga",
+    "maxExpiryHint": "Els fitxers d'altres persones s'esborren com a molt tard passat aquest temps.",
+    "perDay": "Per adreça IP i dia",
+    "perDayHint": "Quant pot enviar una adreça en 24 hores.",
+    "gb": "{n} GB",
+    "noLimit": "Sense límit",
+    "failed": "No s'ha desat. Torneu-ho a provar."
   }
 }

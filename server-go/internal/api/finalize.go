@@ -84,6 +84,21 @@ func FinalizeHandler(cfg config.Config, db *sql.DB, now func() time.Time) http.H
 			return
 		}
 
+		// A stranger the owner lets send keeps to the owner's longest expiry
+		// for strangers, and without a choice gets the default within it.
+		if limits, ok := upload.StrangerLimits(r); ok && limits.MaxExpiry != "" {
+			if body.Expiry == "" {
+				body.Expiry = cfg.DefaultExpiry
+				if !share.ExpiryWithinCap(body.Expiry, limits.MaxExpiry) {
+					body.Expiry = limits.MaxExpiry
+				}
+			}
+			if !share.ExpiryWithinCap(body.Expiry, limits.MaxExpiry) {
+				writeJSONError(w, http.StatusBadRequest, "expiry exceeds the server's maximum")
+				return
+			}
+		}
+
 		// Validated before any file moves, so a 400 leaves the tus upload in
 		// place for a corrected retry.
 		keyVerifier, err := resolveKeyVerifier(body.KeyVerifier)

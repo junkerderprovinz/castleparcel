@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Avaa sovelluksen {app} sivut"
+  },
+  "public": {
+    "title": "Lähetykset kaikilta",
+    "switch": "Kuka tahansa saa lähettää",
+    "switchHint": "Kuka tahansa osoitteen tietävä voi lähettää tiedostoja ja jakaa linkin ilman tiliä tai lähetyksen salasanaa. Vain sinä voit muuttaa asetuksia.",
+    "needsPassword": "Aseta ensin salasana yläpuolella. Siihen asti jokainen CastleParcelin tavoittava on ylläpitäjä.",
+    "maxFileSize": "Suurin tiedosto",
+    "maxFileSizeHint": "Koskee muiden tiedostoja. Omillasi ei ole rajaa.",
+    "maxExpiry": "Pisin vanhenemisaika",
+    "maxExpiryHint": "Muiden tiedostot poistetaan viimeistään tämän ajan jälkeen.",
+    "perDay": "IP-osoitetta kohden päivässä",
+    "perDayHint": "Kuinka paljon yksi osoite saa lähettää 24 tunnin aikana.",
+    "gb": "{n} GB",
+    "noLimit": "Ei rajaa",
+    "failed": "Tallennus ei onnistunut. Yritä uudelleen."
   }
 }

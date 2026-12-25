@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Ouvrir les pages de {app}"
+  },
+  "public": {
+    "title": "Envois de tout le monde",
+    "switch": "Tout le monde peut envoyer",
+    "switchHint": "Toute personne qui connaît l’adresse peut envoyer des fichiers et partager le lien, sans compte ni mot de passe d’envoi. Les réglages ne peuvent être modifiés que par vous.",
+    "needsPassword": "Définissez d’abord un mot de passe ci-dessus. D’ici là, toute personne qui atteint CastleParcel est administrateur.",
+    "maxFileSize": "Fichier le plus volumineux",
+    "maxFileSizeHint": "S’applique aux fichiers des autres. Les vôtres n’ont pas de limite.",
+    "maxExpiry": "Expiration la plus longue",
+    "maxExpiryHint": "Les fichiers des autres sont supprimés au plus tard après ce délai.",
+    "perDay": "Par adresse IP et par jour",
+    "perDayHint": "Ce qu’une adresse peut envoyer en 24 heures.",
+    "gb": "{n} GB",
+    "noLimit": "Sans limite",
+    "failed": "L’enregistrement n’a pas fonctionné. Veuillez réessayer."
   }
 }

@@ -52,3 +52,8 @@ export function clampExpiry(value: string, maxExpiry: string): ExpiryValue {
   const finite = allowed.filter((o) => o.value !== "never");
   return (finite[finite.length - 1] ?? allowed[allowed.length - 1]).value;
 }
+
+/** The tighter of two caps, where an empty, unknown or "never" cap sets none. */
+export function tighterCap(a: string, b: string): string {
+  return b ? clampExpiry(b, a) : a;
+}

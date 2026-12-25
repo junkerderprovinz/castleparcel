@@ -58,7 +58,13 @@ func New(limit int64, now func() time.Time) *Cap {
 // alone is over the limit. release hands the bytes back, for an upload that
 // was refused after all.
 func (c *Cap) Take(ip string, n int64) (release func(), retryAfter time.Duration, ok bool) {
-	if n > c.limit {
+	return c.TakeUpTo(ip, n, c.limit)
+}
+
+// TakeUpTo is Take with limit in place of the one New was given, for a limit
+// the owner changes while the server runs.
+func (c *Cap) TakeUpTo(ip string, n, limit int64) (release func(), retryAfter time.Duration, ok bool) {
+	if n > limit {
 		return nil, 0, false
 	}
 	key := c.clientKey(ip)
@@ -74,7 +80,7 @@ func (c *Cap) Take(ip string, n int64) (release func(), retryAfter time.Duration
 	for _, g := range grants {
 		used += g.bytes
 	}
-	if over := used + n - c.limit; over > 0 {
+	if over := used + n - limit; over > 0 {
 		var freed int64
 		for _, g := range grants {
 			freed += g.bytes

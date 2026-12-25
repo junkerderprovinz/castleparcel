@@ -709,5 +709,20 @@
   },
   "fortress": {
     "uiOpen": "Buka halaman {app}"
+  },
+  "public": {
+    "title": "Unggahan dari siapa saja",
+    "switch": "Siapa saja boleh mengunggah",
+    "switchHint": "Siapa pun yang tahu alamatnya bisa mengirim file dan membagikan tautan, tanpa akun atau kata sandi unggahan. Hanya kamu yang bisa mengubah pengaturan.",
+    "needsPassword": "Tetapkan kata sandi di atas dulu. Sampai saat itu, siapa pun yang mencapai CastleParcel adalah admin.",
+    "maxFileSize": "File terbesar",
+    "maxFileSizeHint": "Berlaku untuk file dari orang lain. File milikmu tanpa batas.",
+    "maxExpiry": "Kedaluwarsa terlama",
+    "maxExpiryHint": "File dari orang lain dihapus paling lambat setelah waktu ini.",
+    "perDay": "Per alamat IP per hari",
+    "perDayHint": "Seberapa banyak satu alamat boleh mengirim dalam 24 jam.",
+    "gb": "{n} GB",
+    "noLimit": "Tanpa batas",
+    "failed": "Tidak tersimpan. Silakan coba lagi."
   }
 }

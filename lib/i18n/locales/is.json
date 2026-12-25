@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Opna síður {app}"
+  },
+  "public": {
+    "title": "Upphleðslur frá öllum",
+    "switch": "Allir mega hlaða upp",
+    "switchHint": "Allir sem þekkja vistfangið geta sent skrár og deilt hlekknum, án aðgangs og án upphleðslulykilorðsins. Aðeins þú getur breytt stillingunum.",
+    "needsPassword": "Settu fyrst lykilorð hér fyrir ofan. Þangað til eru allir sem ná í CastleParcel stjórnendur.",
+    "maxFileSize": "Stærsta skrá",
+    "maxFileSizeHint": "Gildir um skrár frá öðrum. Þínar skrár hafa engin takmörk.",
+    "maxExpiry": "Lengsti gildistími",
+    "maxExpiryHint": "Skrám frá öðrum er eytt í síðasta lagi eftir þennan tíma.",
+    "perDay": "Á hvert IP-vistfang á dag",
+    "perDayHint": "Hversu mikið eitt vistfang má senda á 24 klukkustundum.",
+    "gb": "{n} GB",
+    "noLimit": "Engin takmörk",
+    "failed": "Það vistaðist ekki. Reyndu aftur."
   }
 }

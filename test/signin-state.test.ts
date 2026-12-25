@@ -33,3 +33,10 @@ test("the signed-in owner always sends", () => {
     assert.equal(uploadsClosed(true, ""), false);
   });
 });
+
+test("with the public switch on, strangers send without an account or the upload password", () => {
+  as(false, false, () => {
+    assert.equal(uploadsClosed(false, "", true), false);
+    assert.equal(uploadsClosed(true, "", true), false);
+  });
+});

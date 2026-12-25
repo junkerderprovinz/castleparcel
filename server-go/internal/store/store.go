@@ -33,6 +33,7 @@ var migrations = []func(*sql.DB) error{
 		return err
 	},
 	applyFortressSchema,
+	applySettingsSchema,
 }
 
 // sealedTables keep rows sealed with CastleParcel's key: the sign-in, and the

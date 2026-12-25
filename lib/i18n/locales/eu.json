@@ -717,5 +717,20 @@
   },
   "fortress": {
     "uiOpen": "Ireki {app}(r)en orriak"
+  },
+  "public": {
+    "title": "Edonoren igoerak",
+    "switch": "Edonork igo dezake",
+    "switchHint": "Helbidea dakien edonork bidal ditzake fitxategiak eta parteka dezake esteka, konturik eta igotzeko pasahitzik gabe. Ezarpenak zuk bakarrik alda ditzakezu.",
+    "needsPassword": "Ezarri lehenik pasahitz bat goian. Ordura arte, CastleParcel-era iristen den edonor administratzailea da.",
+    "maxFileSize": "Fitxategirik handiena",
+    "maxFileSizeHint": "Besteen fitxategiei aplikatzen zaie. Zureek ez dute mugarik.",
+    "maxExpiry": "Iraungitzerik luzeena",
+    "maxExpiryHint": "Besteen fitxategiak, beranduenez, denbora hori igarotakoan ezabatzen dira.",
+    "perDay": "IP helbideko eta eguneko",
+    "perDayHint": "Helbide batek 24 ordutan zenbat bidal dezakeen.",
+    "gb": "{n} GB",
+    "noLimit": "Mugarik gabe",
+    "failed": "Ez da gorde. Saiatu berriro."
   }
 }

@@ -733,5 +733,20 @@
   },
   "fortress": {
     "uiOpen": "Odpri strani aplikacije {app}"
+  },
+  "public": {
+    "title": "Nalaganje za vse",
+    "switch": "Nalaga lahko vsak",
+    "switchHint": "Vsak, ki pozna naslov, lahko pošilja datoteke in deli povezavo, brez računa in brez gesla za nalaganje. Nastavitve lahko spreminjate samo vi.",
+    "needsPassword": "Najprej zgoraj nastavite geslo. Do takrat je vsak, ki doseže CastleParcel, skrbnik.",
+    "maxFileSize": "Največja datoteka",
+    "maxFileSizeHint": "Velja za datoteke drugih. Vaše nimajo omejitve.",
+    "maxExpiry": "Najdaljši rok",
+    "maxExpiryHint": "Datoteke drugih se izbrišejo najpozneje po tem času.",
+    "perDay": "Na naslov IP in dan",
+    "perDayHint": "Koliko lahko en naslov pošlje v 24 urah.",
+    "gb": "{n} GB",
+    "noLimit": "Brez omejitve",
+    "failed": "Ni shranjeno. Poskusite znova."
   }
 }

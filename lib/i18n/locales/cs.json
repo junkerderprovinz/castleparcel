@@ -733,5 +733,20 @@
   },
   "fortress": {
     "uiOpen": "Otevřít stránky {app}"
+  },
+  "public": {
+    "title": "Nahrávání pro kohokoli",
+    "switch": "Nahrávat může kdokoli",
+    "switchHint": "Kdokoli, kdo zná adresu, může posílat soubory a sdílet odkaz, bez účtu a bez hesla pro nahrávání. Nastavení můžete měnit jen vy.",
+    "needsPassword": "Nejdřív nahoře nastavte heslo. Do té doby je každý, kdo se dostane k CastleParcel, správce.",
+    "maxFileSize": "Největší soubor",
+    "maxFileSizeHint": "Platí pro soubory od ostatních. Ty vaše nemají omezení.",
+    "maxExpiry": "Nejdelší doba platnosti",
+    "maxExpiryHint": "Soubory od ostatních se smažou nejpozději po této době.",
+    "perDay": "Na IP adresu a den",
+    "perDayHint": "Kolik smí jedna adresa poslat během 24 hodin.",
+    "gb": "{n} GB",
+    "noLimit": "Bez omezení",
+    "failed": "Neuložilo se to. Zkuste to prosím znovu."
   }
 }

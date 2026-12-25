@@ -6,6 +6,10 @@ import { reactive } from "vue";
 export interface ServerConfig {
   baseUrl: string;
   uploadProtected: boolean;
+  /** Whether the owner lets strangers send without an account or the upload password. */
+  publicUploads: boolean;
+  /** What strangers may send while publicUploads is on: bytes per file and per address a day, 0 for no limit. */
+  strangerLimits: { maxFileSize: number; maxExpiry: string; perDay: number } | null;
   /** "" for no preference or no cap. */
   defaultExpiry: string;
   maxExpiry: string;
@@ -15,6 +19,8 @@ export interface ServerConfig {
 export const config = reactive<ServerConfig>({
   baseUrl: "",
   uploadProtected: false,
+  publicUploads: false,
+  strangerLimits: null,
   defaultExpiry: "",
   maxExpiry: "",
   branding: { appName: "CastleParcel", logoUrl: null, accentColor: null },
@@ -28,6 +34,8 @@ export async function loadConfig() {
     const data = (await res.json()) as Partial<ServerConfig>;
     config.baseUrl = data.baseUrl ?? "";
     config.uploadProtected = data.uploadProtected ?? false;
+    config.publicUploads = data.publicUploads ?? false;
+    config.strangerLimits = data.strangerLimits ?? null;
     config.defaultExpiry = data.defaultExpiry ?? "";
     config.maxExpiry = data.maxExpiry ?? "";
     Object.assign(config.branding, data.branding ?? {});

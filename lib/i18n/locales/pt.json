@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Abrir as páginas de {app}"
+  },
+  "public": {
+    "title": "Envios de qualquer pessoa",
+    "switch": "Qualquer pessoa pode enviar",
+    "switchHint": "Quem souber o endereço pode enviar ficheiros e partilhar o link, sem conta nem palavra-passe de envio. As definições só podem ser alteradas por si.",
+    "needsPassword": "Defina primeiro uma palavra-passe acima. Até lá, qualquer pessoa que alcance o CastleParcel é administrador.",
+    "maxFileSize": "Maior ficheiro",
+    "maxFileSizeHint": "Aplica-se aos ficheiros de outras pessoas. Os seus não têm limite.",
+    "maxExpiry": "Validade máxima",
+    "maxExpiryHint": "Os ficheiros de outras pessoas são apagados, o mais tardar, após este tempo.",
+    "perDay": "Por endereço IP e dia",
+    "perDayHint": "Quanto um endereço pode enviar em 24 horas.",
+    "gb": "{n} GB",
+    "noLimit": "Sem limite",
+    "failed": "Não foi guardado. Tente novamente."
   }
 }

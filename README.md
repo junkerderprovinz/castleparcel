@@ -113,7 +113,7 @@ The files and links in these pictures are made up.
 - **Photos travel light.** JPEGs lose their EXIF and GPS data in the browser before encryption, unless you switch it off.
 - **Pleasant to use.** Paste a screenshot with Ctrl+V, install it as an app and share to it from Android, preview images, video, audio, text and PDF before downloading, and read it all in 42 languages.
 - **Safe to put online.** Per-IP rate limits, an optional daily upload cap per visitor, a storage quota, an expiry cap and an optional upload password. A strict Content-Security-Policy keeps foreign scripts off the page, and share pages tell search engines to stay away.
-- **Owner sign-in, if you want it.** Without a password CastleParcel stays open as before. Set one under Settings and only you send files, plus guests who know the upload password. Two-factor authentication, passkeys, API tokens and sign-in services such as Pocket ID or authentik come with it. Recipients never sign in.
+- **Owner sign-in, if you want it.** Without a password CastleParcel stays open as before. Set one under Settings and only you send files, plus guests who know the upload password, or anyone at all once you turn on uploads from anyone. Two-factor authentication, passkeys, API tokens and sign-in services such as Pocket ID or authentik come with it. Recipients never sign in.
 - **Tells you what happened.** Notifications through ntfy, Gotify, Discord, Slack, Matrix, email, Apprise or a webhook when files arrive at a file request, when the store is almost full or when the password was reset.
 - **One small container.** A static Go binary on a distroless base with a single SQLite file, for amd64 and arm64, with SBOM and provenance attestations and a CVE scan on every build.
 
@@ -183,7 +183,7 @@ proxy_send_timeout 3600s;
 proxy_request_buffering off;
 ```
 
-On an instance anyone can reach, set a password under Settings, Sign-in. From then on only you send files, and every share link still works for its recipient. To let others send too, give them the `UPLOAD_PASSWORD`. While no password is set, `UPLOAD_PASSWORD` also guards the Sign-in tab, so nobody without it can set the first one. Passkeys and sign-in services need `BASE_URL`. Forgot the password? The sign-in page takes a code from the container log.
+On an instance anyone can reach, set a password under Settings, Sign-in. From then on only you send files, and every share link still works for its recipient. To let others send too, give them the `UPLOAD_PASSWORD`. Or turn on "Anyone may upload" right under your password. Then everyone who knows the address sends files without an account or a password, within the limits you pick there for the largest file, the longest expiry and the amount per address and day. The settings stay yours. While no password is set, `UPLOAD_PASSWORD` also guards the Sign-in tab, so nobody without it can set the first one. Passkeys and sign-in services need `BASE_URL`. Forgot the password? The sign-in page takes a code from the container log.
 
 Behind a reverse proxy, set `TRUST_PROXY` to the proxy's address so the rate limits count real visitors instead of the proxy.
 

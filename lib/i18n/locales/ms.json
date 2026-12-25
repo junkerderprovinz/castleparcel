@@ -709,5 +709,20 @@
   },
   "fortress": {
     "uiOpen": "Buka halaman {app}"
+  },
+  "public": {
+    "title": "Muat naik daripada sesiapa",
+    "switch": "Sesiapa boleh muat naik",
+    "switchHint": "Sesiapa yang tahu alamatnya boleh menghantar fail dan berkongsi pautan, tanpa akaun atau kata laluan muat naik. Hanya anda boleh menukar tetapan.",
+    "needsPassword": "Tetapkan kata laluan di atas dahulu. Sehingga itu, sesiapa yang sampai ke CastleParcel ialah pentadbir.",
+    "maxFileSize": "Fail terbesar",
+    "maxFileSizeHint": "Terpakai pada fail daripada orang lain. Fail anda tiada had.",
+    "maxExpiry": "Tamat tempoh terpanjang",
+    "maxExpiryHint": "Fail daripada orang lain dipadam selewat-lewatnya selepas tempoh ini.",
+    "perDay": "Bagi setiap alamat IP sehari",
+    "perDayHint": "Berapa banyak satu alamat boleh hantar dalam 24 jam.",
+    "gb": "{n} GB",
+    "noLimit": "Tiada had",
+    "failed": "Itu tidak disimpan. Sila cuba lagi."
   }
 }

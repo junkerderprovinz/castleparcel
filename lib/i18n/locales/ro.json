@@ -725,5 +725,20 @@
   },
   "fortress": {
     "uiOpen": "Deschide paginile {app}"
+  },
+  "public": {
+    "title": "Încărcări de la oricine",
+    "switch": "Oricine poate încărca",
+    "switchHint": "Oricine știe adresa poate trimite fișiere și partaja linkul, fără cont și fără parola de încărcare. Doar tu poți schimba setările.",
+    "needsPassword": "Setează mai întâi o parolă mai sus. Până atunci, oricine ajunge la CastleParcel e administrator.",
+    "maxFileSize": "Cel mai mare fișier",
+    "maxFileSizeHint": "Se aplică fișierelor de la alții. Ale tale nu au limită.",
+    "maxExpiry": "Cea mai lungă expirare",
+    "maxExpiryHint": "Fișierele de la alții se șterg cel târziu după acest timp.",
+    "perDay": "Pe adresă IP și zi",
+    "perDayHint": "Cât poate trimite o adresă în 24 de ore.",
+    "gb": "{n} GB",
+    "noLimit": "Fără limită",
+    "failed": "Nu s-a salvat. Încearcă din nou."
   }
 }
