@@ -719,7 +719,9 @@
     "uiOpen": "{app} sayfalarını aç"
   },
   "public": {
-    "title": "Herkesten yükleme",
+    "title": "Yüklemeler",
+    "quota": "Her şey için depolama",
+    "quotaHint": "Sen dahil herkes için geçerli. Dolduğunda CastleParcel, eski dosyaların süresi dolana kadar yeni yükleme kabul etmez.",
     "switch": "Herkes yükleyebilir",
     "switchHint": "Adresi bilen herkes hesap ve yükleme parolası olmadan dosya gönderebilir ve bağlantıyı paylaşabilir. Ayarları yalnızca sen değiştirebilirsin.",
     "needsPassword": "Önce yukarıda bir parola belirle. O zamana kadar CastleParcel'e ulaşan herkes yöneticidir.",

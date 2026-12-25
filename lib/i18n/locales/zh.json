@@ -711,7 +711,9 @@
     "uiOpen": "打开 {app} 的页面"
   },
   "public": {
-    "title": "任何人都可上传",
+    "title": "上传",
+    "quota": "全部存储空间",
+    "quotaHint": "对所有人生效，包括你。存满后，CastleParcel 不再接收新的上传，直到较早的文件过期。",
     "switch": "允许任何人上传",
     "switchHint": "知道这个地址的人，无需账户或上传密码，就能发送文件并分享链接。只有你能更改设置。",
     "needsPassword": "请先在上方设置密码。在此之前，任何能访问 CastleParcel 的人都是管理员。",

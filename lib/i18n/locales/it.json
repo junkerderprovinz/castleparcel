@@ -727,7 +727,9 @@
     "uiOpen": "Apri le pagine di {app}"
   },
   "public": {
-    "title": "Caricamenti da chiunque",
+    "title": "Caricamenti",
+    "quota": "Spazio per tutto",
+    "quotaHint": "Vale per tutti, anche per te. Quando è pieno, CastleParcel non accetta nuovi caricamenti finché non scadono file più vecchi.",
     "switch": "Chiunque può caricare",
     "switchHint": "Chi conosce l'indirizzo può inviare file e condividere il link, senza account e senza la password di caricamento. Solo tu puoi cambiare le impostazioni.",
     "needsPassword": "Imposta prima una password qui sopra. Fino ad allora chiunque raggiunga CastleParcel è amministratore.",

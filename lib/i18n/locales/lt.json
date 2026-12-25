@@ -735,7 +735,9 @@
     "uiOpen": "Atverti {app} puslapius"
   },
   "public": {
-    "title": "Įkėlimai iš bet ko",
+    "title": "Įkėlimai",
+    "quota": "Vieta viskam",
+    "quotaHint": "Galioja visiems, ir tau. Kai ji užsipildo, CastleParcel nepriima naujų įkėlimų, kol nesibaigs senesnių failų galiojimas.",
     "switch": "Įkelti gali bet kas",
     "switchHint": "Kiekvienas, kas žino adresą, gali siųsti failus ir bendrinti nuorodą be paskyros ir be įkėlimo slaptažodžio. Nustatymus keisti gali tik tu.",
     "needsPassword": "Pirmiausia viršuje nustatyk slaptažodį. Iki tol kiekvienas, kas pasiekia CastleParcel, yra administratorius.",

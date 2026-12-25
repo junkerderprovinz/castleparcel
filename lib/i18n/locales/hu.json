@@ -719,7 +719,9 @@
     "uiOpen": "{app} oldalainak megnyitása"
   },
   "public": {
-    "title": "Feltöltés bárkitől",
+    "title": "Feltöltés",
+    "quota": "Tárhely mindenre",
+    "quotaHint": "Mindenkire érvényes, rád is. Ha megtelik, a CastleParcel nem fogad új feltöltést, amíg a régebbi fájlok le nem járnak.",
     "switch": "Bárki feltölthet",
     "switchHint": "Aki ismeri a címet, fiók és feltöltési jelszó nélkül küldhet fájlokat és oszthatja meg a linket. A beállításokat csak Ön módosíthatja.",
     "needsPassword": "Előbb állítson be fent egy jelszót. Addig mindenki rendszergazda, aki eléri a CastleParcelt.",

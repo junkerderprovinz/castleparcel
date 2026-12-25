@@ -735,7 +735,9 @@
     "uiOpen": "Otevřít stránky {app}"
   },
   "public": {
-    "title": "Nahrávání pro kohokoli",
+    "title": "Nahrávání",
+    "quota": "Úložiště pro všechno",
+    "quotaHint": "Platí pro všechny, i pro tebe. Když je plné, CastleParcel nepřijme žádná nová nahrání, dokud starší soubory nevyprší.",
     "switch": "Nahrávat může kdokoli",
     "switchHint": "Kdokoli, kdo zná adresu, může posílat soubory a sdílet odkaz, bez účtu a bez hesla pro nahrávání. Nastavení můžete měnit jen vy.",
     "needsPassword": "Nejdřív nahoře nastavte heslo. Do té doby je každý, kdo se dostane k CastleParcel, správce.",

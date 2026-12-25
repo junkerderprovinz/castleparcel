@@ -719,7 +719,9 @@
     "uiOpen": "Ava rakenduse {app} lehed"
   },
   "public": {
-    "title": "Üleslaadimine kõigile",
+    "title": "Üleslaadimine",
+    "quota": "Ruum kõige jaoks",
+    "quotaHint": "Kehtib kõigile, ka sulle. Kui see on täis, ei võta CastleParcel uusi üleslaadimisi vastu enne, kui vanemad failid aeguvad.",
     "switch": "Igaüks võib üles laadida",
     "switchHint": "Igaüks, kes aadressi teab, saab faile saata ja linki jagada, ilma kontota ja ilma üleslaadimise paroolita. Seadeid saad muuta ainult sina.",
     "needsPassword": "Määra kõigepealt ülal parool. Seni on igaüks, kes CastleParcelini jõuab, administraator.",

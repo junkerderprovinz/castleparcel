@@ -719,7 +719,9 @@
     "uiOpen": "Seiten von {app} öffnen"
   },
   "public": {
-    "title": "Hochladen für alle",
+    "title": "Hochladen",
+    "quota": "Speicher für alles",
+    "quotaHint": "Gilt für alle, auch für dich. Ist er voll, nimmt CastleParcel nichts mehr an, bis ältere Dateien ablaufen.",
     "switch": "Jeder darf hochladen",
     "switchHint": "Wer die Adresse kennt, kann Dateien schicken und den Link teilen, ohne Konto und ohne Upload-Passwort. Die Einstellungen änderst nur du.",
     "needsPassword": "Setz zuerst oben ein Passwort. Bis dahin ist jeder Admin, der CastleParcel erreicht.",

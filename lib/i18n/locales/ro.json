@@ -727,7 +727,9 @@
     "uiOpen": "Deschide paginile {app}"
   },
   "public": {
-    "title": "Încărcări de la oricine",
+    "title": "Încărcări",
+    "quota": "Spațiu pentru tot",
+    "quotaHint": "Se aplică tuturor, inclusiv ție. Când este plin, CastleParcel nu mai primește încărcări noi până nu expiră fișierele mai vechi.",
     "switch": "Oricine poate încărca",
     "switchHint": "Oricine știe adresa poate trimite fișiere și partaja linkul, fără cont și fără parola de încărcare. Doar tu poți schimba setările.",
     "needsPassword": "Setează mai întâi o parolă mai sus. Până atunci, oricine ajunge la CastleParcel e administrator.",

@@ -727,7 +727,9 @@
     "uiOpen": "Ouvrir les pages de {app}"
   },
   "public": {
-    "title": "Envois de tout le monde",
+    "title": "Envois",
+    "quota": "Espace pour tout",
+    "quotaHint": "S’applique à tout le monde, toi compris. Une fois plein, CastleParcel refuse les nouveaux envois jusqu’à ce que des fichiers plus anciens expirent.",
     "switch": "Tout le monde peut envoyer",
     "switchHint": "Toute personne qui connaît l’adresse peut envoyer des fichiers et partager le lien, sans compte ni mot de passe d’envoi. Les réglages ne peuvent être modifiés que par vous.",
     "needsPassword": "Définissez d’abord un mot de passe ci-dessus. D’ici là, toute personne qui atteint CastleParcel est administrateur.",

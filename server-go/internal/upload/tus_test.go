@@ -229,6 +229,18 @@ func TestTus_Quota_Unlimited_201(t *testing.T) {
 	}
 }
 
+func TestTus_Quota_TheOwnersQuotaWinsOverTheEnvironment(t *testing.T) {
+	cfg, db := quotaEnv(t, 0, 100)
+	if err := store.SaveQuota(db, 150); err != nil {
+		t.Fatal(err)
+	}
+	srv := newTestRouter(t, cfg, db)
+
+	if rec := tusCreateLen(srv, 51); rec.Code != http.StatusInsufficientStorage {
+		t.Fatalf("POST /files (over the owner's quota) = %d, want 507; body=%q", rec.Code, rec.Body.String())
+	}
+}
+
 func TestTus_LogsOnlyErrors(t *testing.T) {
 	cfg := openCfg(t)
 	var logs bytes.Buffer

@@ -719,7 +719,9 @@
     "uiOpen": "Avaa sovelluksen {app} sivut"
   },
   "public": {
-    "title": "Lähetykset kaikilta",
+    "title": "Lataukset",
+    "quota": "Tila kaikelle",
+    "quotaHint": "Koskee kaikkia, myös sinua. Kun tila on täynnä, CastleParcel ei ota vastaan uusia latauksia ennen kuin vanhemmat tiedostot vanhenevat.",
     "switch": "Kuka tahansa saa lähettää",
     "switchHint": "Kuka tahansa osoitteen tietävä voi lähettää tiedostoja ja jakaa linkin ilman tiliä tai lähetyksen salasanaa. Vain sinä voit muuttaa asetuksia.",
     "needsPassword": "Aseta ensin salasana yläpuolella. Siihen asti jokainen CastleParcelin tavoittava on ylläpitäjä.",

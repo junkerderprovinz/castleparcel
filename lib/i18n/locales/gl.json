@@ -719,7 +719,9 @@
     "uiOpen": "Abrir as páxinas de {app}"
   },
   "public": {
-    "title": "Subidas de calquera",
+    "title": "Subidas",
+    "quota": "Espazo para todo",
+    "quotaHint": "Vale para todos, tamén para ti. Cando está cheo, CastleParcel non acepta subidas novas ata que caduquen ficheiros máis antigos.",
     "switch": "Calquera pode subir ficheiros",
     "switchHint": "Quen coñeza o enderezo pode enviar ficheiros e compartir a ligazón, sen conta nin contrasinal de subida. Só ti podes cambiar os axustes.",
     "needsPassword": "Pon primeiro un contrasinal arriba. Ata entón, calquera que chegue a CastleParcel é administrador.",

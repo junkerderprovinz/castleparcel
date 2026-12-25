@@ -711,7 +711,9 @@
     "uiOpen": "Buka halaman {app}"
   },
   "public": {
-    "title": "Muat naik daripada sesiapa",
+    "title": "Muat naik",
+    "quota": "Storan untuk semua",
+    "quotaHint": "Terpakai kepada semua orang, termasuk kamu. Apabila penuh, CastleParcel tidak menerima muat naik baharu sehingga fail lama tamat tempoh.",
     "switch": "Sesiapa boleh muat naik",
     "switchHint": "Sesiapa yang tahu alamatnya boleh menghantar fail dan berkongsi pautan, tanpa akaun atau kata laluan muat naik. Hanya anda boleh menukar tetapan.",
     "needsPassword": "Tetapkan kata laluan di atas dahulu. Sehingga itu, sesiapa yang sampai ke CastleParcel ialah pentadbir.",

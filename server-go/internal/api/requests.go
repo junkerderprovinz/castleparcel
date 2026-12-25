@@ -298,13 +298,18 @@ func (h requestHandlers) send(w http.ResponseWriter, r *http.Request) {
 		writeJSONError(w, http.StatusGone, "request closed")
 		return
 	}
-	if h.cfg.StorageQuota > 0 {
+	quota, err := store.Quota(h.db, h.cfg.StorageQuota)
+	if err != nil {
+		writeJSONError(w, http.StatusInternalServerError, "could not check storage quota")
+		return
+	}
+	if quota > 0 {
 		used, err := store.QuotaUsage(h.db, body.UploadID)
 		if err != nil {
 			writeJSONError(w, http.StatusInternalServerError, "could not check storage quota")
 			return
 		}
-		if used+size > h.cfg.StorageQuota {
+		if used+size > quota {
 			writeJSONError(w, http.StatusInsufficientStorage, "storage quota exceeded")
 			return
 		}

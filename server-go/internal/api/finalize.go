@@ -151,13 +151,18 @@ func FinalizeHandler(cfg config.Config, db *sql.DB, now func() time.Time) http.H
 		// QuotaUsage leaves out this upload's own reservation, so its bytes
 		// count once. The check catches a quota lowered since the create and
 		// runs before the rename, so a 507 leaves the upload for a later retry.
-		if cfg.StorageQuota > 0 {
+		quota, err := store.Quota(db, cfg.StorageQuota)
+		if err != nil {
+			writeJSONError(w, http.StatusInternalServerError, "could not check storage quota")
+			return
+		}
+		if quota > 0 {
 			used, err := store.QuotaUsage(db, body.UploadID)
 			if err != nil {
 				writeJSONError(w, http.StatusInternalServerError, "could not check storage quota")
 				return
 			}
-			if used+size > cfg.StorageQuota {
+			if used+size > quota {
 				writeJSONError(w, http.StatusInsufficientStorage, "storage quota exceeded")
 				return
 			}

@@ -735,7 +735,9 @@
     "uiOpen": "Odpri strani aplikacije {app}"
   },
   "public": {
-    "title": "Nalaganje za vse",
+    "title": "Nalaganje",
+    "quota": "Prostor za vse",
+    "quotaHint": "Velja za vse, tudi zate. Ko se napolni, CastleParcel ne sprejema novih nalaganj, dokler starejše datoteke ne potečejo.",
     "switch": "Nalaga lahko vsak",
     "switchHint": "Vsak, ki pozna naslov, lahko pošilja datoteke in deli povezavo, brez računa in brez gesla za nalaganje. Nastavitve lahko spreminjate samo vi.",
     "needsPassword": "Najprej zgoraj nastavite geslo. Do takrat je vsak, ki doseže CastleParcel, skrbnik.",

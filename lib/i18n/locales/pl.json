@@ -735,7 +735,9 @@
     "uiOpen": "Otwórz strony {app}"
   },
   "public": {
-    "title": "Przesyłanie od każdego",
+    "title": "Przesyłanie",
+    "quota": "Miejsce na wszystko",
+    "quotaHint": "Dotyczy wszystkich, także ciebie. Gdy się zapełni, CastleParcel nie przyjmuje nowych plików, dopóki starsze nie wygasną.",
     "switch": "Każdy może przesyłać",
     "switchHint": "Każdy, kto zna adres, może wysyłać pliki i udostępniać link, bez konta i bez hasła do przesyłania. Tylko ty możesz zmieniać ustawienia.",
     "needsPassword": "Najpierw ustaw hasło powyżej. Do tego czasu każdy, kto dotrze do CastleParcel, jest administratorem.",

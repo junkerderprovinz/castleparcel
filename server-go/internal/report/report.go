@@ -39,7 +39,8 @@ type Source struct {
 	DB *sql.DB
 	// TmpDir holds the uploads in progress, whose size so far is their
 	// progress.
-	TmpDir   string
+	TmpDir string
+	// Quota is STORAGE_QUOTA, which counts while the owner has saved none.
 	Quota    int64
 	App      status.App
 	Instance func() status.Instance
@@ -70,14 +71,18 @@ func (s Source) Report(_ context.Context, lang string) (status.Report, error) {
 		}
 		r.Work = append(r.Work, t)
 	}
-	if s.Quota > 0 {
+	quota, err := store.Quota(s.DB, s.Quota)
+	if err != nil {
+		return status.Report{}, err
+	}
+	if quota > 0 {
 		used, err := store.QuotaUsage(s.DB, "")
 		if err != nil {
 			return status.Report{}, err
 		}
-		if share := float64(used) / float64(s.Quota); share > nearlyFull {
+		if share := float64(used) / float64(quota); share > nearlyFull {
 			severity := status.SeverityWarn
-			if used >= s.Quota {
+			if used >= quota {
 				severity = status.SeverityError
 			}
 			r.NeedsYou = append(r.NeedsYou, status.Need{

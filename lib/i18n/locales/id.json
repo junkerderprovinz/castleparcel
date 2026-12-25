@@ -711,7 +711,9 @@
     "uiOpen": "Buka halaman {app}"
   },
   "public": {
-    "title": "Unggahan dari siapa saja",
+    "title": "Unggahan",
+    "quota": "Penyimpanan untuk semuanya",
+    "quotaHint": "Berlaku untuk semua orang, termasuk kamu. Saat penuh, CastleParcel tidak menerima unggahan baru sampai file yang lebih lama kedaluwarsa.",
     "switch": "Siapa saja boleh mengunggah",
     "switchHint": "Siapa pun yang tahu alamatnya bisa mengirim file dan membagikan tautan, tanpa akun atau kata sandi unggahan. Hanya kamu yang bisa mengubah pengaturan.",
     "needsPassword": "Tetapkan kata sandi di atas dulu. Sampai saat itu, siapa pun yang mencapai CastleParcel adalah admin.",

@@ -200,7 +200,7 @@ Everything is set through environment variables. A value the server cannot read 
 | `MAX_FILE_SIZE` | `0` | Largest upload in bytes. `0` means no limit. |
 | `DEFAULT_EXPIRY` | `7d` | Expiry picked for a new share: `1h`, `6h`, `1d`, `7d`, `30d` or `never`. |
 | `MAX_EXPIRY` | none | Longest expiry an uploader can choose, from the same values. |
-| `STORAGE_QUOTA` | `0` | Bytes all shares together may use, uploads in progress included. `0` means no limit. |
+| `STORAGE_QUOTA` | `0` | Bytes all shares together may use, uploads in progress included. `0` means no limit. A limit the owner picks under Settings › Sign-in replaces it. |
 | `UPLOAD_PASSWORD` | none | Password guests need to upload. Until you set an owner password, everyone needs it. The signed-in owner never does, and downloads never ask for it. |
 | `CASTLEPARCEL_APP_KEY` | none | Key the sign-in is sealed with, 64 hexadecimal characters as `openssl rand -hex 32` prints them. Without it CastleParcel keeps one in `app.key` in `CONFIG_DIR`. |
 | `UPLOAD_LIMIT_PER_IP` | `0` | Bytes one visitor may upload in 24 hours. `0` means no limit. IPv6 visitors count per /64. The count stays in memory under a hash that changes with every restart, so the server never keeps an address. |

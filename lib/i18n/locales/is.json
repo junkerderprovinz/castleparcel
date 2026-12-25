@@ -719,7 +719,9 @@
     "uiOpen": "Opna síður {app}"
   },
   "public": {
-    "title": "Upphleðslur frá öllum",
+    "title": "Upphleðslur",
+    "quota": "Geymslurými fyrir allt",
+    "quotaHint": "Gildir fyrir alla, líka þig. Þegar það fyllist tekur CastleParcel ekki við nýjum upphleðslum fyrr en eldri skrár renna út.",
     "switch": "Allir mega hlaða upp",
     "switchHint": "Allir sem þekkja vistfangið geta sent skrár og deilt hlekknum, án aðgangs og án upphleðslulykilorðsins. Aðeins þú getur breytt stillingunum.",
     "needsPassword": "Settu fyrst lykilorð hér fyrir ofan. Þangað til eru allir sem ná í CastleParcel stjórnendur.",

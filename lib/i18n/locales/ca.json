@@ -727,7 +727,9 @@
     "uiOpen": "Obre les pàgines de {app}"
   },
   "public": {
-    "title": "Pujades de qualsevol persona",
+    "title": "Pujades",
+    "quota": "Espai per a tot",
+    "quotaHint": "S’aplica a tothom, també a tu. Quan és ple, CastleParcel no accepta pujades noves fins que caduquin fitxers més antics.",
     "switch": "Qualsevol persona pot pujar fitxers",
     "switchHint": "Qualsevol persona que conegui l'adreça pot enviar fitxers i compartir l'enllaç, sense compte ni contrasenya de pujada. Només vós podeu canviar la configuració.",
     "needsPassword": "Primer poseu una contrasenya a dalt. Fins aleshores, qualsevol persona que arribi a CastleParcel és administradora.",

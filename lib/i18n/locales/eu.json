@@ -719,7 +719,9 @@
     "uiOpen": "Ireki {app}(r)en orriak"
   },
   "public": {
-    "title": "Edonoren igoerak",
+    "title": "Igoerak",
+    "quota": "Guztirako biltegia",
+    "quotaHint": "Denei aplikatzen zaie, zuri ere bai. Beteta dagoenean, CastleParcelek ez du igoera berririk onartzen fitxategi zaharragoak iraungi arte.",
     "switch": "Edonork igo dezake",
     "switchHint": "Helbidea dakien edonork bidal ditzake fitxategiak eta parteka dezake esteka, konturik eta igotzeko pasahitzik gabe. Ezarpenak zuk bakarrik alda ditzakezu.",
     "needsPassword": "Ezarri lehenik pasahitz bat goian. Ordura arte, CastleParcel-era iristen den edonor administratzailea da.",

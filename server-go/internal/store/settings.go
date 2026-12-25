@@ -4,7 +4,10 @@ import (
 	"database/sql"
 	"errors"
 	"fmt"
+	"strconv"
 )
+
+const quotaSetting = "storage.quota"
 
 // The settings the owner changes in the app, as opposed to the environment
 // the container starts with.
@@ -36,4 +39,24 @@ func SaveSetting(db *sql.DB, name, value string) error {
 		return fmt.Errorf("save setting %s: %w", name, err)
 	}
 	return nil
+}
+
+// Quota returns the bytes all shares together may use, as the owner saved it,
+// or fallback from the environment while nothing is saved. 0 means no limit.
+func Quota(db *sql.DB, fallback int64) (int64, error) {
+	v, err := Setting(db, quotaSetting)
+	if err != nil || v == "" {
+		return fallback, err
+	}
+	n, err := strconv.ParseInt(v, 10, 64)
+	if err != nil {
+		return fallback, fmt.Errorf("read setting %s: %w", quotaSetting, err)
+	}
+	return n, nil
+}
+
+// SaveQuota keeps the owner's storage quota, which then wins over the
+// environment's.
+func SaveQuota(db *sql.DB, n int64) error {
+	return SaveSetting(db, quotaSetting, strconv.FormatInt(n, 10))
 }

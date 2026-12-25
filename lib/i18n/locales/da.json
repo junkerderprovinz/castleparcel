@@ -719,7 +719,9 @@
     "uiOpen": "Åbn siderne i {app}"
   },
   "public": {
-    "title": "Upload fra alle",
+    "title": "Upload",
+    "quota": "Lagerplads til alt",
+    "quotaHint": "Gælder for alle, også dig. Når den er fuld, tager CastleParcel ikke imod nye uploads, før ældre filer udløber.",
     "switch": "Alle må uploade",
     "switchHint": "Alle, der kender adressen, kan sende filer og dele linket uden en konto eller upload-adgangskoden. Kun du kan ændre indstillingerne.",
     "needsPassword": "Sæt først en adgangskode ovenfor. Indtil da er alle, der når CastleParcel, administrator.",

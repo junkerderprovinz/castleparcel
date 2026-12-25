@@ -719,7 +719,9 @@
     "uiOpen": "Open the pages of {app}"
   },
   "public": {
-    "title": "Uploads from anyone",
+    "title": "Uploads",
+    "quota": "Storage for everything",
+    "quotaHint": "Applies to everyone, you included. When it is full, CastleParcel takes no new uploads until older files expire.",
     "switch": "Anyone may upload",
     "switchHint": "Everyone who knows the address can send files and share the link, without an account or the upload password. Only you can change the settings.",
     "needsPassword": "Set a password above first. Until then everyone who reaches CastleParcel is an admin.",

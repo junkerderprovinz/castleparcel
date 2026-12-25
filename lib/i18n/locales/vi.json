@@ -711,7 +711,9 @@
     "uiOpen": "Mở các trang của {app}"
   },
   "public": {
-    "title": "Tải lên từ mọi người",
+    "title": "Tải lên",
+    "quota": "Dung lượng cho tất cả",
+    "quotaHint": "Áp dụng cho mọi người, kể cả bạn. Khi đầy, CastleParcel không nhận lượt tải lên mới cho đến khi tệp cũ hết hạn.",
     "switch": "Ai cũng có thể tải lên",
     "switchHint": "Ai biết địa chỉ đều có thể gửi tệp và chia sẻ liên kết mà không cần tài khoản hay mật khẩu tải lên. Chỉ bạn mới đổi được cài đặt.",
     "needsPassword": "Hãy đặt mật khẩu ở trên trước. Cho đến lúc đó, bất kỳ ai truy cập được CastleParcel đều là quản trị viên.",

@@ -719,7 +719,9 @@
     "uiOpen": "Pagina's van {app} openen"
   },
   "public": {
-    "title": "Uploads van iedereen",
+    "title": "Uploads",
+    "quota": "Opslag voor alles",
+    "quotaHint": "Geldt voor iedereen, ook voor jou. Is het vol, dan neemt CastleParcel geen nieuwe uploads aan tot oudere bestanden verlopen.",
     "switch": "Iedereen mag uploaden",
     "switchHint": "Iedereen die het adres kent, kan bestanden sturen en de link delen, zonder account of uploadwachtwoord. Alleen jij kunt de instellingen wijzigen.",
     "needsPassword": "Stel eerst hierboven een wachtwoord in. Tot die tijd is iedereen die CastleParcel bereikt beheerder.",

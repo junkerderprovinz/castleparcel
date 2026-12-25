@@ -727,7 +727,9 @@
     "uiOpen": "Otvori stranice aplikacije {app}"
   },
   "public": {
-    "title": "Slanje za sve",
+    "title": "Prijenosi",
+    "quota": "Prostor za sve",
+    "quotaHint": "Vrijedi za sve, i za tebe. Kad se napuni, CastleParcel ne prima nove prijenose dok starije datoteke ne isteknu.",
     "switch": "Svatko smije slati",
     "switchHint": "Svatko tko zna adresu može slati datoteke i dijeliti poveznicu, bez računa i bez lozinke za slanje. Postavke možete mijenjati samo vi.",
     "needsPassword": "Najprije gore postavite lozinku. Do tada je svatko tko dođe do CastleParcela administrator.",

@@ -727,7 +727,9 @@
     "uiOpen": "Atvērt {app} lapas"
   },
   "public": {
-    "title": "Augšupielādes no ikviena",
+    "title": "Augšupielādes",
+    "quota": "Krātuve visam",
+    "quotaHint": "Attiecas uz visiem, arī uz tevi. Kad tā ir pilna, CastleParcel nepieņem jaunas augšupielādes, līdz vecāku failu termiņš beidzas.",
     "switch": "Augšupielādēt drīkst ikviens",
     "switchHint": "Ikviens, kas zina adresi, var sūtīt failus un kopīgot saiti bez konta un bez augšupielādes paroles. Iestatījumus vari mainīt tikai tu.",
     "needsPassword": "Vispirms augstāk iestati paroli. Līdz tam ikviens, kas sasniedz CastleParcel, ir administrators.",

@@ -254,6 +254,7 @@ func newRouter(cfg config.Config, db *sql.DB, auth *signin.Auth, hub *notices.Hu
 	r.Handle("/api/notify", settings)
 	r.Handle("/api/notify/test", settings)
 	r.Handle("/api/uploads/public", account.Admins(auth, cfg, public.Handler()))
+	r.Handle("/api/storage", account.Admins(auth, cfg, api.StorageHandler(cfg, db)))
 	r.Get("/api/config", api.ConfigHandler(cfg, public.Stranger))
 	releases := api.NewReleases()
 	r.Get("/api/latest-release", api.LatestReleaseHandler(releases))
@@ -276,14 +277,13 @@ func newRouter(cfg config.Config, db *sql.DB, auth *signin.Auth, hub *notices.Hu
 // watchStorage tells the notification channels when the store is almost
 // full, looking every few minutes.
 func watchStorage(ctx context.Context, cfg config.Config, db *sql.DB, hub *notices.Hub) {
-	if cfg.StorageQuota <= 0 {
-		return
-	}
 	tick := time.NewTicker(5 * time.Minute)
 	defer tick.Stop()
 	for {
-		if used, err := store.QuotaUsage(db, ""); err == nil {
-			hub.Storage(used, cfg.StorageQuota)
+		if quota, err := store.Quota(db, cfg.StorageQuota); err == nil && quota > 0 {
+			if used, err := store.QuotaUsage(db, ""); err == nil {
+				hub.Storage(used, quota)
+			}
 		}
 		select {
 		case <-ctx.Done():

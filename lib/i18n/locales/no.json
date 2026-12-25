@@ -719,7 +719,9 @@
     "uiOpen": "Åpne sidene til {app}"
   },
   "public": {
-    "title": "Opplasting fra alle",
+    "title": "Opplasting",
+    "quota": "Lagring for alt",
+    "quotaHint": "Gjelder alle, også deg. Når den er full, tar CastleParcel ikke imot nye opplastinger før eldre filer utløper.",
     "switch": "Alle kan laste opp",
     "switchHint": "Alle som kjenner adressen, kan sende filer og dele lenken, uten konto eller opplastingspassord. Bare du kan endre innstillingene.",
     "needsPassword": "Sett først et passord ovenfor. Inntil da er alle som når CastleParcel, administrator.",

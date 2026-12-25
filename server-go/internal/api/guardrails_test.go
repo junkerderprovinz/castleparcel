@@ -209,3 +209,18 @@ func TestFinalize_RefusesAnOversizedBody(t *testing.T) {
 		t.Fatalf("finalize with a 1 MiB body = %d, want 400", rec.Code)
 	}
 }
+
+func TestFinalize_TheOwnersQuotaWinsOverTheEnvironment(t *testing.T) {
+	e := newTestEnv(t)
+	e.cfg.StorageQuota = 0
+	if err := store.SaveQuota(e.db, 150); err != nil {
+		t.Fatal(err)
+	}
+	e.seedV2(t, make([]byte, 100), nil)
+	id := e.makeTusUpload(t, make([]byte, 60))
+
+	rec := e.finalize(t, nil, map[string]any{"uploadId": id, "format": 2}, nil)
+	if rec.Code != http.StatusInsufficientStorage {
+		t.Fatalf("status = %d, want 507 (body %s)", rec.Code, rec.Body.String())
+	}
+}

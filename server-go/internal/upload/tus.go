@@ -188,13 +188,19 @@ func reserveGate(cfg config.Config, db *sql.DB, next http.Handler) http.Handler 
 				writeJSONError(w, http.StatusBadRequest, "upload length required")
 				return
 			}
+			quota, err := store.Quota(db, cfg.StorageQuota)
+			if err != nil {
+				log.Printf("upload: quota: %v", err)
+				writeJSONError(w, http.StatusInternalServerError, "could not start upload")
+				return
+			}
 			id := rand.Text()
 			res, err := store.ReservePendingUpload(db, store.PendingUpload{
 				ID:          id,
 				Size:        length,
 				RequestSlug: r.Header.Get(RequestHeader),
 				CreatedAt:   time.Now().UnixMilli(),
-			}, cfg.StorageQuota)
+			}, quota)
 			switch {
 			case err != nil:
 				log.Printf("upload: reserve: %v", err)
