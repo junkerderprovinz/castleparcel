@@ -99,11 +99,11 @@ onMounted(() => {
       <FieldRow :label="t('public.maxFileSize')" :hint="t('public.maxFileSizeHint')">
         <Slider v-model="maxFileSize" :min="FILE.min" :max="FILE.max" :step="FILE.step" :format="words(FILE)" data-cp="public-size" />
       </FieldRow>
-      <FieldRow :label="t('public.maxExpiry')" :hint="t('public.maxExpiryHint')">
-        <Select v-model="maxExpiry" :options="expiries" list-id="cp-public-expiry" />
-      </FieldRow>
       <FieldRow :label="t('public.perDay')" :hint="t('public.perDayHint')">
         <Slider v-model="dayAmount" :min="DAY.min" :max="DAY.max" :step="DAY.step" :format="words(DAY)" data-cp="public-day" />
+      </FieldRow>
+      <FieldRow :label="t('public.maxExpiry')" :hint="t('public.maxExpiryHint')">
+        <Select v-model="maxExpiry" :options="expiries" list-id="cp-public-expiry" />
       </FieldRow>
     </template>
   </Card>
