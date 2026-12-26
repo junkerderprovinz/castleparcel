@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-CastleParcel is a self-hosted drop zone for your files, with <b>castle walls</b> around it. Think of the
-site everyone uses to send big files, only on your own server, with no size paywall, and sealed so tight
-that not even that server can look inside. Drop your
-files (one or a whole batch), set how long they live (plus an optional password or download
-limit), and share a short link or QR code. Zero-knowledge end-to-end encryption, resumable
-uploads, inline previews, one tiny container. No accounts, no clouds, no tracking, no nonsense.
+<b>Send big files from your own server, encrypted before they leave your browser.</b> CastleParcel works
+like the transfer sites everyone knows, only free and without ads: drop one file or a whole batch, pick how
+long the link lives, and share it as a short link or QR code. It runs on your server with no size paywall,
+and every file is encrypted in the browser, so not even that server can read what you send. Uploads pick up
+where they left off after a broken connection, recipients preview images, video, PDFs and text before they
+download, and nobody needs an account to receive. One small container, no cloud, no tracking.
 </p>
 
 <br>
