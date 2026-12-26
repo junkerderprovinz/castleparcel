@@ -108,12 +108,3 @@ onMounted(() => {
     </template>
   </Card>
 </template>
-
-<style scoped>
-/* The track keeps its length while the value beside it grows from 1 GB to 2000 GB. */
-:deep(.glim-slider-value) {
-  min-width: 5.5rem;
-  white-space: nowrap;
-  text-align: end;
-}
-</style>
