@@ -7,117 +7,53 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.2.9] - 2026-12-23
+## [2.3.0] - 2026-12-26
 
 ### Added
 
+- **Uploads from anyone.** Once you have a password, turn on "Anyone may upload" under Settings › Sign-in. Everyone who knows the address can then send files and share the link, without an account or the upload password. The settings and file requests stay yours.
+- **Limits for uploads from others.** Sliders on the same card set the largest file, the longest expiry and how much one address may send in a day. Your own uploads have no limit.
+- **Storage quota in the app.** Pick how much all shares together may use right in the settings. It replaces `STORAGE_QUOTA`.
 - **Give without leaving CastleParcel.** Buy Me a Coffee opens its own widget in a window. PayPal lets you pick how often and how much, then pays by account or by card. The crypto window shows a QR code and the address for each currency and network.
-
-### Changed
-
-- **A new About card.** It tells who forges CastleParcel.
-- **Fresh building blocks.** CastleParcel moves to GlimStone 5.3.5 and ParleyPort 1.6.2.
-
-### Fixed
-
-- **Long downloads in Firefox no longer stop after 30 seconds.** Firefox stops a service worker 30 seconds after its last event, even while it streams a file, so big end-to-end downloads broke off halfway. The page now sends the worker a short message every 10 seconds until the download finishes or is cancelled. Thanks to [@u4006](https://github.com/u4006) for the precise report in [#253](https://github.com/junkerderprovinz/castleparcel/issues/253).
-
-## [2.2.8] - 2026-12-14
-
-### Changed
-
-- **Every empty state has its own picture.** A link that leads nowhere shows a broken chain, expired files an hourglass, used-up downloads an open empty parcel, and a link without its key a padlock beside the key's shadow. A deleted share or a closed request shows a bin. A request shows a letterbox that stays shut while it waits and spills envelopes once it is full. The pictures build up in layers and then move gently, and they stay still when your system asks for less motion.
-- **End pages show only their picture and title.** The line of explanation under an expired, used-up, missing or deleted link and under a closed or full request is gone, and so are the "nothing here yet" hints.
-- **Fresh building blocks.** CastleParcel moves to GlimStone 5.1.2, ParleyPort 1.5.2, Go 1.27.5 and Node.js 24.24.0. With ParleyPort 1.5 the apps in your fortress punch through NAT to reach each other directly wherever the routers allow it, so fewer calls go through the relay.
-- **Dependency updates reach the latest image between releases.** When everything merged since the last release is a dependency update, the image tagged latest is rebuilt with it, without waiting for a new version.
-
-### Fixed
-
-- **The weekly rebuild no longer moves latest back.** It rebuilt the newest published release, so while a new release was still a draft, latest and the major and minor tags fell back to the version before. It now rebuilds the newest version tag.
-
-## [2.2.7] - 2026-12-06
-
-### Changed
-
-- **Fresh building blocks.** CastleParcel moves to GlimStone 5.0.5 and golang.org/x/crypto 0.60.0, and its Yggdrasil node takes the MTU and shutdown fixes in the form upstream merged them.
-
-### Fixed
-
-- **A newcomer no longer waits when a member leaves mid-question.** If a member left the fortress, or turned this CastleParcel away, while it was being asked about a newcomer, the join hung until the 15 second timeout, and every newcomer behind it waited too. With ParleyPort 1.4.9 the join goes through straight away.
-
-## [2.2.6] - 2026-12-05
-
-### Changed
-
-- **Apps on the project relay reach each other directly over Yggdrasil.** With ParleyPort 1.4.7, groups on the shared project relay link up over Yggdrasil the same way groups on a relay of your own already do. Wherever the routers let them, two apps talk to each other directly and their calls no longer pass through the relay.
-
-### Fixed
-
-- **An app that keeps calling a peer that just went offline stays connected.** The relay could drop it once the refusals piled up. It slows that app down instead.
-- **After a restart, an app rejoins the Yggdrasil network sooner.** Its node asks the others for fresh signatures right away instead of waiting for them.
-
-## [2.2.5] - 2026-12-04
-
-### Added
-
+- **Lighting, icons and layout under Settings, Appearance.** Lighting gives cards and buttons a light top edge or a soft glow, Icons draws every symbol filled or as lines, and Layout shows your settings with cards or without them.
+- **Settings tiles stay where you put them.** Drag a tile in the settings column, or press Alt and an arrow key on it. Reset tile order on the Appearance page puts them back.
 - **The Components card lists Yggdrasil and age.** Under Settings, Info, each shows the version CastleParcel carries with a link to its project, and the (i) beside it says what it is for.
 
 ### Changed
 
-- **Calls to the other apps in your fortress travel sealed with age.** With ParleyPort 1.4.1, every call is sealed to the one app it is for, with post-quantum hybrid keys (ML-KEM-768 with X25519). Each app works out its key from the one it already has, so nobody has to pair again, and apps that have not updated yet keep answering as before.
-- **Apps on your own relay reach each other directly over Yggdrasil.** Each app runs a small Yggdrasil node inside itself, with no extra service and no admin rights, and links up through your relay. Wherever the routers let them, two apps then talk to each other directly and their calls no longer pass through the relay.
-- **GlimStone 5.0.4.** A disabled button stays grey under the pointer and in a Windows contrast theme, and a busy button shows its ring in a contrast theme too.
-- **New words in all 42 languages** for the Yggdrasil and age lines behind the (i).
-
-## [2.2.4] - 2026-12-01
-
-### Added
-
-- **Lighting, icons and layout under Settings, Appearance.** Lighting gives cards and buttons a light top edge or a soft glow, Icons draws every symbol filled or as lines, and Layout shows your settings with cards or without them.
-- **Settings tiles stay where you put them.** Drag a tile in the settings column, or press Alt and an arrow key on it. Reset tile order on the Appearance page puts them back.
-
-### Changed
-
-- **GlimStone 5.0.3.** The page, the cards and the text are stone, with a faint touch of your accent colour, and no card or field has a frame any more. IBM Plex Sans is the new font, and Noto steps in for the scripts Plex does not cover.
+- **The stone look of GlimStone 5.** The page, the cards and the text are stone, with a faint touch of your accent colour, and no card or field has a frame any more. IBM Plex Sans is the new font, and Noto steps in for the scripts Plex does not cover.
+- **No settings button for visitors.** While uploads from anyone are on, visitors see no way into the settings. You sign in at `/settings`.
+- **Sign-in rows look like connections elsewhere.** Tokens, passkeys, sessions and sign-in services show the service's logo or the kind's glyph on a tile, the name over a quiet line, and the buttons at the end. A long name wraps instead of being cut off, and passkeys have their own icon.
+- **The password question sits in the password card,** as a switch under the password, and a sign-in service's switch sits at the end of its name's line with no On badge repeating it.
+- **Empty cards on the Sign-in tab are quiet:** just a symbol and a short title, such as "No sign-in service yet".
 - **Without cards, the settings pages stand in a light list** under small group titles. On a phone, Settings opens on that list, and every page has a link back to it.
 - **File sizes line up** in a column of their own in every file list.
-- **Empty cards on the Sign-in tab are quiet:** just a symbol and a short title, such as "No sign-in service yet".
-- **New words in all 42 languages** for lighting, icons, the settings groups, the tile order and an empty list of sign-in services.
-
-## [2.2.3] - 2026-11-29
-
-### Changed
-
-- **ParleyPort 1.3.9.** A notice with several lines reaches Unraid's notifications in full instead of stopping after its first line.
-- **tusd 2.10.4.** The upload library behind CastleParcel brings its security fix for upload ids that would point outside the upload folder.
+- **Every empty state has its own picture.** A link that leads nowhere shows a broken chain, expired files an hourglass, used-up downloads an open empty parcel, and a link without its key a padlock beside the key's shadow. A deleted share or a closed request shows a bin. A request shows a letterbox that stays shut while it waits and spills envelopes once it is full. The pictures build up in layers and then move gently, and they stay still when your system asks for less motion.
+- **End pages show only their picture and title.** The line of explanation under an expired, used-up, missing or deleted link and under a closed or full request is gone, and so are the "nothing here yet" hints.
+- **A new About card.** It tells who forges CastleParcel.
+- **Buttons read well in a contrast theme.** A disabled button stays grey under the pointer and in a Windows contrast theme, and a busy button shows its ring there too.
+- **Calls to the other apps in your fortress travel sealed with age.** Every call is sealed to the one app it is for, with post-quantum hybrid keys (ML-KEM-768 with X25519). Each app works out its key from the one it already has, so nobody has to pair again.
+- **Apps in your fortress reach each other directly.** Each app runs a small Yggdrasil node inside itself, with no extra service and no admin rights, and links up through the relay, your own or the project relay. The apps also punch through NAT. Wherever the routers let them, two apps talk to each other directly and their calls no longer pass through the relay.
+- **A notice with several lines reaches Unraid's notifications in full** instead of stopping after its first line.
+- **The password prompt asks for a short wait after too many tries.**
+- **Dependency updates reach the latest image between releases.** When everything merged since the last release is a dependency update, the image tagged latest is rebuilt with it, without waiting for a new version.
+- **Fresh building blocks.** CastleParcel moves to GlimStone 5.4.0, ParleyPort 1.6.2, Go 1.27, Node.js 24.24.0 and golang.org/x/crypto 0.62.0, and its Yggdrasil node takes the MTU and shutdown fixes in the form upstream merged them. tusd 2.10.4 brings its security fix for upload ids that would point outside the upload folder.
+- **New words in all 42 languages** for uploads from anyone, lighting, icons, the settings groups, the tile order, the empty sign-in cards and the Yggdrasil and age lines.
 
 ### Fixed
 
+- **Long downloads in Firefox no longer stop after 30 seconds.** Firefox stops a service worker 30 seconds after its last event, even while it streams a file, so big end-to-end downloads broke off halfway. The page now sends the worker a short message every 10 seconds until the download finishes or is cancelled. Thanks to [@u4006](https://github.com/u4006) for the precise report in [#253](https://github.com/junkerderprovinz/castleparcel/issues/253).
 - **CastleParcel starts again after a first start died while writing its app key.** That left `app.key` empty, and every start after it failed. CastleParcel now writes a fresh key into it as long as nothing in the database or in the notification channels was sealed with the lost one. Otherwise it says which part needs the old key and asks you to put it back or set `CASTLEPARCEL_APP_KEY`.
 - **Two starts at once end up with the same key.** One of them could read the key file before the other had finished writing it. The key now lands in one step, so a power cut cannot leave half of it behind either.
-
-## [2.2.2] - 2026-11-26
-
-### Changed
-
-- **ParleyPort 1.3.8.** Your fortress membership, sign-in and settings carry over as they are.
-
-### Fixed
-
 - **Opening another app in your fortress works while it reconnects.** An app drops off the relay for a moment when it joins again or gets a new name or address. Opening it, its status or an action in that moment ended in an error, also when its address turned the connection away.
 - **An action runs once.** When its answer got lost on the way, the call could go out a second time over the relay and run the action twice.
 - **A renamed app is back in the fortress list at once,** and an app that reconnects no longer shows as away.
 - **Leaving the fortress is no longer taken for a removal,** and the other apps drop CastleParcel right away.
+- **A newcomer no longer waits when a member leaves mid-question.** If a member left the fortress, or turned this CastleParcel away, while it was being asked about a newcomer, the join hung until the 15 second timeout, and every newcomer behind it waited too.
+- **An app that keeps calling a peer that just went offline stays connected.** The relay could drop it once the refusals piled up. It slows that app down instead.
+- **After a restart, an app rejoins the Yggdrasil network sooner.** Its node asks the others for fresh signatures right away instead of waiting for them.
 - **A sign-in service brings you back to CastleParcel below a path.** Behind a proxy that takes the path off before CastleParcel sees the request, the service sent the browser to the wrong place after signing in.
-
-## [2.2.1] - 2026-11-25
-
-### Changed
-
-- **The Sign-in tab takes GlimStone 4.9.2.** Tokens, passkeys, sessions and sign-in services stand in the same rows as connections elsewhere: the service's logo or the kind's glyph on a tile, the name over a quiet line, and the buttons at the end. A long name wraps instead of being cut off.
-- **The password question sits in the password card,** as a switch under the password, and a sign-in service's switch sits at the end of its name's line with no On badge repeating it.
-- **Empty cards look like an empty list.** Without a password, the password card says "No password yet" over Set a password, and two-factor that is off says "Not set up yet" over Set up, the way the passkeys card does without a passkey.
-- **The empty password and two-factor cards in every language CastleParcel speaks.**
+- **The weekly rebuild no longer moves latest back.** It rebuilt the newest published release, so while a new release was still a draft, latest and the major and minor tags fell back to the version before. It now rebuilds the newest version tag.
 
 ## [2.2.0] - 2026-11-24
 
