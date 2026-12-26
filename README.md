@@ -87,20 +87,27 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The files and links in these pictures are made up.
 
-<p align="center">
-  <img src=".github/assets/screenshots/castleparcel-1.png" alt="CastleParcel in a browser window: a photo is selected and the options for expiry, download limit, password and photo metadata are shown" width="100%">
-  <br><em>Pick the files, then decide how long they live and how often they can be downloaded</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-1-light.png" alt="CastleParcel uploading four files at 38 percent: the photo is done, a video is on its way and two files are waiting" width="100%"></picture></p>
 
-<p align="center">
-  <img src=".github/assets/screenshots/castleparcel-2.png" alt="CastleParcel showing the finished share link with a QR code and the management link" width="100%">
-  <br><em>The link is ready: copy it or save the QR code</em>
-</p>
+### Watch it go up
 
-<p align="center">
-  <img src=".github/assets/screenshots/castleparcel-3.png" alt="The share page a recipient opens, with the files, their sizes, the expiry and a download button" width="100%">
-  <br><em>What the recipient sees, decrypted in their browser</em>
-</p>
+Every file is encrypted in your browser before it leaves. If the connection drops, the upload carries on where it stopped.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-2-light.png" alt="The finished share in CastleParcel with its link, a QR code, a summary of what was sent and the management link" width="100%"></picture></p>
+
+### One link, one QR code
+
+Send the link or let your friend scan the code. The key sits in the link, so your server never sees the files.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-3.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/castleparcel/main/.github/assets/screenshots/castleparcel-3-light.png" alt="The download page of a share with eight files, most with a preview and all with a download button, and Download all at the top" width="100%"></picture></p>
+
+### What your friend gets
+
+They need no account and no app. When the time is up, the files are gone.
 
 <br>
 
