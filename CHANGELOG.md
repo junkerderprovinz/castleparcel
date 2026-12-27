@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-27
+
+### Added
+
+- **Region.** Under Settings › Appearance, Region sets how dates, times and numbers are written. Automatic follows your browser.
+- **Ground tone.** Every surface takes a touch of colour, from your accent or from a colour of its own. Strength sets how much of it shows: Neutral, Soft or Strong.
+- **Your own rainbow.** With Rainbow mode on, Palette shows its eight colours, and each one opens a colour picker. Reset the palette brings the usual colours back. Colour rotation starts the rainbow on a different colour each time it comes on.
+
+### Design
+
+- **Language and accent pickers as in the other apps.** The language list shows a flag beside each name, and the accent row dims while the rainbow is on.
+- **One tile per passkey.** The Sign-in tab shows each passkey once, with no extra row above it.
+- **The giving windows lead with their logo.** Buy Me a Coffee and PayPal stand on a band in their own colour at the top of the window, and the crypto window shows the picked coin there.
+
+### Improved
+
+- **GlimStone 5.4.2.**
+
+### Translations
+
+- **The new Appearance rows in all 42 languages.**
+
 ## [2.3.0] - 2026-12-26
 
 ### Added
