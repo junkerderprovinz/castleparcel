@@ -336,7 +336,12 @@
     "rainbow": "Regnbue",
     "rainbowHint": "Hvert kort og hver kontroll får sin egen farge.",
     "reactiveMode": "Bare under pekeren",
-    "reactiveHint": "Fargene hviler i grått og lyser opp under pekeren."
+    "reactiveHint": "Fargene hviler i grått og lyser opp under pekeren.",
+    "rotate": "Fargerotasjon",
+    "rotateHint": "Flytter hvilken farge i paletten som regnes som posisjon 0, så den samme listen ikke begynner med nøyaktig samme farge hver gang regnbuemodus slås på eller siden lastes inn på nytt.",
+    "palette": "Fargepalett",
+    "paletteN": "Palettfarge {n}",
+    "paletteReset": "Tilbakestill fargepaletten"
   },
   "oled": {
     "refusal": "OLED gjør bare {dark} mørkere, eller {system} mens enheten er mørk. Med {light} valgt har det ingenting å gjøre."

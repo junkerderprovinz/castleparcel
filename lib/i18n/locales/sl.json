@@ -344,7 +344,12 @@
     "rainbow": "Mavrica",
     "rainbowHint": "Vsaka kartica in kontrolnik dobi svojo barvo.",
     "reactiveMode": "Samo ob prehodu",
-    "reactiveHint": "Barve počivajo v sivi in zasvetijo pod kazalcem."
+    "reactiveHint": "Barve počivajo v sivi in zasvetijo pod kazalcem.",
+    "rotate": "Vrtenje barv",
+    "rotateHint": "Premakne, katera barva palete šteje kot položaj 0, da isti seznam ne začne vsakič s povsem isto barvo, ko vklopite mavrični način ali znova naložite stran.",
+    "palette": "Barvna paleta",
+    "paletteN": "Barva palete {n}",
+    "paletteReset": "Ponastavi barvno paleto"
   },
   "oled": {
     "refusal": "OLED zatemni samo temo {dark} ali {system}, ko je naprava v temnem načinu. Pri temi {light} nima kaj početi."

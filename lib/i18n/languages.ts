@@ -3,7 +3,7 @@
 export interface LanguageInfo {
   code: string;
   name: string;
-  /** The flag-icons country code shown beside the name. */
+  /** The country code of the flag shown beside the name. */
   flag: string;
   /** Where the bare code would pick another country's way of writing dates and numbers. */
   locale?: string;

@@ -332,7 +332,12 @@
     "rainbow": "Pelangi",
     "rainbowHint": "Setiap kartu dan kontrol punya warnanya sendiri.",
     "reactiveMode": "Hanya saat kursor di atas",
-    "reactiveHint": "Warna tetap abu-abu dan menyala saat kursor lewat."
+    "reactiveHint": "Warna tetap abu-abu dan menyala saat kursor lewat.",
+    "rotate": "Rotasi warna",
+    "rotateHint": "Menggeser warna palet mana yang dianggap posisi 0, agar daftar yang sama tidak selalu diawali warna yang persis sama setiap kali mode pelangi dinyalakan atau halaman dimuat ulang.",
+    "palette": "Palet warna",
+    "paletteN": "Warna palet {n}",
+    "paletteReset": "Atur ulang palet warna"
   },
   "oled": {
     "refusal": "OLED hanya menggelapkan {dark}, atau {system} saat perangkat sedang gelap. Kalau {light} dipilih, OLED tidak berpengaruh apa-apa."

@@ -340,7 +340,12 @@
     "rainbow": "Duga",
     "rainbowHint": "Svaka kartica i kontrola dobiva svoju boju.",
     "reactiveMode": "Samo pri prelasku",
-    "reactiveHint": "Boje miruju u sivoj i zasvijetle pod pokazivačem."
+    "reactiveHint": "Boje miruju u sivoj i zasvijetle pod pokazivačem.",
+    "rotate": "Rotacija boja",
+    "rotateHint": "Pomiče koja boja palete vrijedi kao položaj 0, da isti popis ne bi počinjao točno istom bojom pri svakom uključivanju načina duge ili ponovnom učitavanju stranice.",
+    "palette": "Paleta",
+    "paletteN": "Boja palete {n}",
+    "paletteReset": "Vrati paletu na zadano"
   },
   "oled": {
     "refusal": "OLED zatamnjuje samo temu {dark}, ili {system} dok je uređaj u tamnom načinu. Uz temu {light} nema što raditi."

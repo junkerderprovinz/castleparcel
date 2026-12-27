@@ -336,7 +336,12 @@
     "rainbow": "Ostadarra",
     "rainbowHint": "Txartel eta kontrol bakoitzak bere kolorea du.",
     "reactiveMode": "Sagua gainean bakarrik",
-    "reactiveHint": "Koloreak grisean daude eta erakuslearen azpian pizten dira."
+    "reactiveHint": "Koloreak grisean daude eta erakuslearen azpian pizten dira.",
+    "rotate": "Koloreen errotazioa",
+    "rotateHint": "Paletako zein kolore den 0 posizioa aldatzen du, zerrenda bera ez dadin beti kolore berarekin hasi ortzadar modua aktibatzen den edo orria berriro kargatzen den bakoitzean.",
+    "palette": "Kolore-paleta",
+    "paletteN": "Paletako {n}. kolorea",
+    "paletteReset": "Berrezarri kolore-paleta"
   },
   "oled": {
     "refusal": "OLED aukerak {dark} gaian bakarrik du eragina, edo {system} gaian gailua ilun dagoenean. {light} aukeratuta, ez du ezer egiteko."

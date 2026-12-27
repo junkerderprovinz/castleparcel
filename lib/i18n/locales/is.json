@@ -336,7 +336,12 @@
     "rainbow": "Regnbogi",
     "rainbowHint": "Hvert spjald og hver stýring fær sinn eigin lit.",
     "reactiveMode": "Aðeins undir bendli",
-    "reactiveHint": "Litirnir hvíla í gráu og lýsast upp undir bendlinum."
+    "reactiveHint": "Litirnir hvíla í gráu og lýsast upp undir bendlinum.",
+    "rotate": "Litasnúningur",
+    "rotateHint": "Færir til hvaða litur litaspjaldsins telst staða 0, svo sami listi byrji ekki á nákvæmlega sama lit í hvert sinn sem kveikt er á regnbogaham eða síðan er endurhlaðin.",
+    "palette": "Litaspjald",
+    "paletteN": "Litur {n} í litaspjaldi",
+    "paletteReset": "Endurstilla litaspjaldið"
   },
   "oled": {
     "refusal": "OLED virkar aðeins með {dark}, eða {system} á meðan tækið er dökkt. Með {light} hefur það ekkert að gera."

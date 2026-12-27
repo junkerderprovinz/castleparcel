@@ -344,7 +344,12 @@
     "rainbow": "Vaivorykštė",
     "rainbowHint": "Kiekviena kortelė ir valdiklis gauna savo spalvą.",
     "reactiveMode": "Tik užvedus pelę",
-    "reactiveHint": "Spalvos ilsisi pilkai ir užsidega po žymekliu."
+    "reactiveHint": "Spalvos ilsisi pilkai ir užsidega po žymekliu.",
+    "rotate": "Spalvų sukimas",
+    "rotateHint": "Paslenka, kuri paletės spalva laikoma 0 pozicija, kad tas pats sąrašas nepradėtų lygiai ta pačia spalva kaskart įjungus vaivorykštės režimą ar perkrovus puslapį.",
+    "palette": "Spalvų paletė",
+    "paletteN": "Paletės spalva {n}",
+    "paletteReset": "Atkurti spalvų paletę"
   },
   "oled": {
     "refusal": "OLED patamsina tik „{dark}“ temą arba „{system}“, kai įrenginys veikia tamsiuoju režimu. Kai pasirinkta „{light}“, jam nėra ką veikti."

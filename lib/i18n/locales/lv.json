@@ -340,7 +340,12 @@
     "rainbow": "Varavīksne",
     "rainbowHint": "Katra kartīte un vadīkla saņem savu krāsu.",
     "reactiveMode": "Tikai uzbraucot ar peli",
-    "reactiveHint": "Krāsas atpūšas pelēkā un iedegas zem kursora."
+    "reactiveHint": "Krāsas atpūšas pelēkā un iedegas zem kursora.",
+    "rotate": "Krāsu pagriešana",
+    "rotateHint": "Nobīda, kura paletes krāsa skaitās pozīcija 0, lai tas pats saraksts nesāktos ar tieši to pašu krāsu katru reizi, kad ieslēdz varavīksnes režīmu vai pārlādē lapu.",
+    "palette": "Krāsu palete",
+    "paletteN": "Paletes krāsa {n}",
+    "paletteReset": "Atiestatīt krāsu paleti"
   },
   "oled": {
     "refusal": "OLED aptumšo tikai tēmu „{dark}“ vai „{system}“, kad ierīce ir tumšajā režīmā. Ja izvēlēta „{light}“, tam nav ko darīt."

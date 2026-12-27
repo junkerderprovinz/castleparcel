@@ -340,7 +340,12 @@
     "rainbow": "Arcoíris",
     "rainbowHint": "Cada tarjeta y cada control tiene su propio color.",
     "reactiveMode": "Solo al pasar el ratón",
-    "reactiveHint": "Los colores reposan en gris y se encienden bajo el puntero."
+    "reactiveHint": "Los colores reposan en gris y se encienden bajo el puntero.",
+    "rotate": "Rotación de colores",
+    "rotateHint": "Desplaza qué color de la paleta cuenta como posición 0, para que la misma lista no empiece siempre con el mismo color cada vez que se activa el modo arcoíris o se recarga la página.",
+    "palette": "Paleta",
+    "paletteN": "Color de paleta {n}",
+    "paletteReset": "Restablecer la paleta"
   },
   "oled": {
     "refusal": "OLED solo oscurece {dark}, o {system} mientras el dispositivo está en oscuro. Con {light} no tiene nada que hacer."

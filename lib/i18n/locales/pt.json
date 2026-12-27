@@ -340,7 +340,12 @@
     "rainbow": "Arco-íris",
     "rainbowHint": "Cada cartão e cada controlo ganha a sua própria cor.",
     "reactiveMode": "Só ao passar o rato",
-    "reactiveHint": "As cores repousam em cinzento e acendem-se debaixo do ponteiro."
+    "reactiveHint": "As cores repousam em cinzento e acendem-se debaixo do ponteiro.",
+    "rotate": "Rotação de cores",
+    "rotateHint": "Desloca a cor da paleta que conta como posição 0, para que a mesma lista não comece sempre com a mesma cor sempre que o modo arco-íris é ligado ou a página é recarregada.",
+    "palette": "Paleta",
+    "paletteN": "Cor da paleta {n}",
+    "paletteReset": "Repor a paleta"
   },
   "oled": {
     "refusal": "OLED só escurece {dark}, ou {system} enquanto o dispositivo estiver escuro. Com {light} escolhido, não tem nada para fazer."

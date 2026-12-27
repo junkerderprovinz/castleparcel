@@ -340,7 +340,12 @@
     "rainbow": "Arc-en-ciel",
     "rainbowHint": "Chaque carte et chaque contrôle prend sa propre couleur.",
     "reactiveMode": "Seulement au survol",
-    "reactiveHint": "Les couleurs restent grises et s’allument sous le pointeur."
+    "reactiveHint": "Les couleurs restent grises et s’allument sous le pointeur.",
+    "rotate": "Rotation des couleurs",
+    "rotateHint": "Décale la couleur de la palette qui compte comme position 0, pour qu'une même liste ne commence pas toujours par la même couleur à chaque activation du mode arc-en-ciel ou à chaque rechargement de la page.",
+    "palette": "Palette",
+    "paletteN": "Couleur de palette {n}",
+    "paletteReset": "Réinitialiser la palette"
   },
   "oled": {
     "refusal": "OLED n’assombrit que {dark}, ou {system} quand l’appareil est en mode sombre. Avec {light}, il n’a rien à faire."

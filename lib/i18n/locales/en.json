@@ -336,7 +336,12 @@
     "rainbow": "Rainbow",
     "rainbowHint": "Every card and control takes its own colour.",
     "reactiveMode": "Only on hover",
-    "reactiveHint": "Colours rest in grey and light up under the pointer."
+    "reactiveHint": "Colours rest in grey and light up under the pointer.",
+    "rotate": "Colour rotation",
+    "rotateHint": "Shifts which palette colour counts as position 0, so the same list does not start with exactly the same colour every time rainbow mode comes on or the page reloads.",
+    "palette": "Palette",
+    "paletteN": "Palette colour {n}",
+    "paletteReset": "Reset the palette"
   },
   "oled": {
     "refusal": "OLED only darkens {dark}, or {system} while the device is dark. With {light} chosen it has nothing to do."

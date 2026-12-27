@@ -344,7 +344,12 @@
     "rainbow": "Duha",
     "rainbowHint": "Každá karta a ovládací prvek dostane vlastní barvu.",
     "reactiveMode": "Jen po najetí",
-    "reactiveHint": "Barvy odpočívají v šedé a rozsvítí se pod ukazatelem."
+    "reactiveHint": "Barvy odpočívají v šedé a rozsvítí se pod ukazatelem.",
+    "rotate": "Rotace barev",
+    "rotateHint": "Posouvá, která barva palety platí jako pozice 0, aby stejný seznam nezačínal pokaždé přesně stejnou barvou při zapnutí režimu duhy nebo novém načtení stránky.",
+    "palette": "Paleta barev",
+    "paletteN": "Barva palety {n}",
+    "paletteReset": "Obnovit paletu barev"
   },
   "oled": {
     "refusal": "OLED ztmavuje jen motiv {dark}, nebo {system}, když je zařízení v tmavém režimu. S motivem {light} nemá co dělat."

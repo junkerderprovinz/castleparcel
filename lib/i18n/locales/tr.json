@@ -336,7 +336,12 @@
     "rainbow": "Gökkuşağı",
     "rainbowHint": "Her kart ve kontrol kendi rengini alır.",
     "reactiveMode": "Yalnızca üzerine gelince",
-    "reactiveHint": "Renkler griyle dinlenir, imlecin altında parlar."
+    "reactiveHint": "Renkler griyle dinlenir, imlecin altında parlar.",
+    "rotate": "Renk kaydırma",
+    "rotateHint": "Paletin hangi renginin 0 konumu sayılacağını kaydırır, böylece aynı liste gökkuşağı modu her açıldığında ya da sayfa her yenilendiğinde tam olarak aynı renkle başlamaz.",
+    "palette": "Renk paleti",
+    "paletteN": "Palet rengi {n}",
+    "paletteReset": "Renk paletini sıfırla"
   },
   "oled": {
     "refusal": "OLED yalnızca {dark} seçeneğini ya da cihaz koyu moddayken {system} seçeneğini karartır. {light} seçiliyken yapacak bir şeyi yok."

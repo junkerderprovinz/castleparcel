@@ -336,7 +336,12 @@
     "rainbow": "Arco da vella",
     "rainbowHint": "Cada tarxeta e cada control ten a súa propia cor.",
     "reactiveMode": "Só ao pasar o rato",
-    "reactiveHint": "As cores repousan en gris e acéndense baixo o punteiro."
+    "reactiveHint": "As cores repousan en gris e acéndense baixo o punteiro.",
+    "rotate": "Rotación de cores",
+    "rotateHint": "Despraza que cor da paleta conta como posición 0, para que a mesma lista non comece sempre exactamente coa mesma cor cada vez que se activa o modo arco da vella ou se recarga a páxina.",
+    "palette": "Paleta de cores",
+    "paletteN": "Cor da paleta {n}",
+    "paletteReset": "Restablecer a paleta"
   },
   "oled": {
     "refusal": "OLED só actúa con {dark}, ou con {system} mentres o dispositivo estea en escuro. Con {light} escollido non ten nada que facer."

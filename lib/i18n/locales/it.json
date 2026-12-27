@@ -340,7 +340,12 @@
     "rainbow": "Arcobaleno",
     "rainbowHint": "Ogni scheda e ogni controllo ha il suo colore.",
     "reactiveMode": "Solo al passaggio",
-    "reactiveHint": "I colori restano grigi e si accendono sotto il puntatore."
+    "reactiveHint": "I colori restano grigi e si accendono sotto il puntatore.",
+    "rotate": "Rotazione dei colori",
+    "rotateHint": "Sposta quale colore della tavolozza vale come posizione 0, così lo stesso elenco non inizia sempre con lo stesso colore ogni volta che si attiva la modalità arcobaleno o si ricarica la pagina.",
+    "palette": "Tavolozza",
+    "paletteN": "Colore della tavolozza {n}",
+    "paletteReset": "Ripristina la tavolozza"
   },
   "oled": {
     "refusal": "OLED scurisce solo {dark}, oppure {system} quando il dispositivo è scuro. Con {light} non ha nulla da fare."

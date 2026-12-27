@@ -332,7 +332,12 @@
     "rainbow": "彩虹",
     "rainbowHint": "每张卡片和每个控件都有自己的颜色。",
     "reactiveMode": "仅悬停时",
-    "reactiveHint": "颜色平时是灰色，指针移上去才亮起来。"
+    "reactiveHint": "颜色平时是灰色，指针移上去才亮起来。",
+    "rotate": "颜色轮换",
+    "rotateHint": "调整调色板中哪种颜色作为第 0 位，这样同一个列表不会在每次开启彩虹模式或刷新页面时都从完全相同的颜色开始。",
+    "palette": "调色板",
+    "paletteN": "调色板颜色 {n}",
+    "paletteReset": "重置调色板"
   },
   "oled": {
     "refusal": "OLED 只对 {dark} 起作用，或在设备为深色时对 {system} 起作用。选了 {light} 时它就无事可做。"

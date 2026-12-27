@@ -344,7 +344,12 @@
     "rainbow": "Dúha",
     "rainbowHint": "Každá karta a ovládací prvok dostane vlastnú farbu.",
     "reactiveMode": "Iba po prejdení",
-    "reactiveHint": "Farby odpočívajú v sivej a rozsvietia sa pod kurzorom."
+    "reactiveHint": "Farby odpočívajú v sivej a rozsvietia sa pod kurzorom.",
+    "rotate": "Rotácia farieb",
+    "rotateHint": "Posúva, ktorá farba palety platí ako pozícia 0, aby rovnaký zoznam nezačínal zakaždým presne rovnakou farbou pri zapnutí režimu dúhy alebo novom načítaní stránky.",
+    "palette": "Paleta farieb",
+    "paletteN": "Farba palety {n}",
+    "paletteReset": "Obnoviť paletu farieb"
   },
   "oled": {
     "refusal": "OLED stmavuje iba motív {dark}, alebo {system}, keď je zariadenie v tmavom režime. S motívom {light} nemá čo robiť."

@@ -332,7 +332,12 @@
     "rainbow": "Pelangi",
     "rainbowHint": "Setiap kad dan kawalan mendapat warnanya sendiri.",
     "reactiveMode": "Hanya semasa dituding",
-    "reactiveHint": "Warna kekal kelabu dan menyala di bawah penuding."
+    "reactiveHint": "Warna kekal kelabu dan menyala di bawah penuding.",
+    "rotate": "Putaran warna",
+    "rotateHint": "Mengalihkan warna palet mana yang dikira sebagai kedudukan 0, supaya senarai yang sama tidak bermula dengan warna yang betul-betul sama setiap kali mod pelangi dihidupkan atau halaman dimuat semula.",
+    "palette": "Palet warna",
+    "paletteN": "Warna palet {n}",
+    "paletteReset": "Tetapkan semula palet warna"
   },
   "oled": {
     "refusal": "OLED hanya menggelapkan {dark}, atau {system} semasa peranti dalam mod gelap. Jika {light} dipilih, ia tiada apa-apa untuk dilakukan."

@@ -340,7 +340,12 @@
     "rainbow": "Arc de Sant Martí",
     "rainbowHint": "Cada targeta i cada control té el seu propi color.",
     "reactiveMode": "Només en passar-hi el ratolí",
-    "reactiveHint": "Els colors reposen en gris i s'encenen sota el punter."
+    "reactiveHint": "Els colors reposen en gris i s'encenen sota el punter.",
+    "rotate": "Rotació de colors",
+    "rotateHint": "Desplaça quin color de la paleta compta com a posició 0, perquè la mateixa llista no comenci sempre amb el mateix color cada vegada que s'activa el mode arc de Sant Martí o es recarrega la pàgina.",
+    "palette": "Paleta",
+    "paletteN": "Color de la paleta {n}",
+    "paletteReset": "Restableix la paleta"
   },
   "oled": {
     "refusal": "L'OLED només actua amb {dark}, o amb {system} mentre el dispositiu és fosc. Amb {light} triat no té res a fer."

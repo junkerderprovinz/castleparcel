@@ -332,7 +332,12 @@
     "rainbow": "Cầu vồng",
     "rainbowHint": "Mỗi thẻ và nút điều khiển có màu riêng.",
     "reactiveMode": "Chỉ khi rê chuột",
-    "reactiveHint": "Màu sắc nằm yên trong sắc xám và sáng lên dưới con trỏ."
+    "reactiveHint": "Màu sắc nằm yên trong sắc xám và sáng lên dưới con trỏ.",
+    "rotate": "Xoay màu",
+    "rotateHint": "Dịch màu nào trong bảng màu được tính là vị trí 0, để cùng một danh sách không phải lần nào bật chế độ cầu vồng hay tải lại trang cũng bắt đầu bằng đúng một màu.",
+    "palette": "Bảng màu",
+    "paletteN": "Màu {n} trong bảng",
+    "paletteReset": "Đặt lại bảng màu"
   },
   "oled": {
     "refusal": "OLED chỉ làm tối {dark}, hoặc {system} khi thiết bị đang ở chế độ tối. Khi chọn {light}, nó không có gì để làm."

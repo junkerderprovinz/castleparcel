@@ -336,7 +336,12 @@
     "rainbow": "Vikerkaar",
     "rainbowHint": "Iga kaart ja juhtelement saab oma värvi.",
     "reactiveMode": "Ainult üle liikudes",
-    "reactiveHint": "Värvid puhkavad hallis ja süttivad kursori all."
+    "reactiveHint": "Värvid puhkavad hallis ja süttivad kursori all.",
+    "rotate": "Värvide nihe",
+    "rotateHint": "Nihutab, milline paleti värv loetakse positsiooniks 0, et sama loend ei algaks iga kord täpselt sama värviga, kui vikerkaarerežiim sisse lülitatakse või leht uuesti laaditakse.",
+    "palette": "Värvipalett",
+    "paletteN": "Paleti värv {n}",
+    "paletteReset": "Lähtesta värvipalett"
   },
   "oled": {
     "refusal": "OLED tumendab ainult teemat „{dark}“ või „{system}“, kui seade on tumedas režiimis. Kui valitud on „{light}“, pole tal midagi teha."

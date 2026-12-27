@@ -336,7 +336,12 @@
     "rainbow": "Szivárvány",
     "rainbowHint": "Minden kártya és vezérlő saját színt kap.",
     "reactiveMode": "Csak rámutatáskor",
-    "reactiveHint": "A színek szürkén pihennek, és a mutató alatt felragyognak."
+    "reactiveHint": "A színek szürkén pihennek, és a mutató alatt felragyognak.",
+    "rotate": "Színforgatás",
+    "rotateHint": "Eltolja, hogy a paletta melyik színe számít 0. pozíciónak, hogy ugyanaz a lista ne kezdődjön mindig pontosan ugyanazzal a színnel, valahányszor bekapcsolja a szivárvány módot vagy újratölti az oldalt.",
+    "palette": "Színpaletta",
+    "paletteN": "{n}. palettaszín",
+    "paletteReset": "Színpaletta visszaállítása"
   },
   "oled": {
     "refusal": "Az OLED csak a {dark} témát sötétíti, vagy a {system} témát, amíg az eszköz sötét. Ha a {light} van kiválasztva, nincs mit tennie."

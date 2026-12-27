@@ -336,7 +336,12 @@
     "rainbow": "Regenbogen-Modus",
     "rainbowHint": "Jede Karte und jedes Bedienelement bekommt eine eigene Farbe.",
     "reactiveMode": "Reaktiver Modus",
-    "reactiveHint": "Farben ruhen in Grau und leuchten unter dem Mauszeiger auf."
+    "reactiveHint": "Farben ruhen in Grau und leuchten unter dem Mauszeiger auf.",
+    "rotate": "Farbenrotation",
+    "rotateHint": "Verschiebt, welche Farbe der Palette als Position 0 gilt, damit dieselbe Liste nicht bei jedem Aktivieren des Regenbogen-Modus oder jedem Neuladen der Seite mit genau derselben Farbe beginnt.",
+    "palette": "Farbpalette",
+    "paletteN": "Palettenfarbe {n}",
+    "paletteReset": "Farbpalette zurücksetzen"
   },
   "oled": {
     "refusal": "OLED dunkelt nur {dark} ab, oder {system}, solange das Gerät dunkel ist. Mit {light} hat es nichts zu tun."

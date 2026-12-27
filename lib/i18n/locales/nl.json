@@ -336,7 +336,12 @@
     "rainbow": "Regenboog",
     "rainbowHint": "Elke kaart en elk element krijgt een eigen kleur.",
     "reactiveMode": "Alleen bij aanwijzen",
-    "reactiveHint": "Kleuren rusten in grijs en lichten op onder de aanwijzer."
+    "reactiveHint": "Kleuren rusten in grijs en lichten op onder de aanwijzer.",
+    "rotate": "Kleurrotatie",
+    "rotateHint": "Verschuift welke kleur van het palet als positie 0 telt, zodat dezelfde lijst niet elke keer met precies dezelfde kleur begint als de regenboogmodus aangaat of de pagina opnieuw laadt.",
+    "palette": "Kleurenpalet",
+    "paletteN": "Paletkleur {n}",
+    "paletteReset": "Kleurenpalet herstellen"
   },
   "oled": {
     "refusal": "OLED maakt alleen {dark} donkerder, of {system} als het apparaat donker staat. Met {light} gekozen heeft het niets te doen."

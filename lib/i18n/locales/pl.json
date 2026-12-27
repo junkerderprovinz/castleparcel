@@ -344,7 +344,12 @@
     "rainbow": "Tęcza",
     "rainbowHint": "Każda karta i kontrolka dostaje własny kolor.",
     "reactiveMode": "Tylko po najechaniu",
-    "reactiveHint": "Kolory czekają w szarości i rozbłyskują pod kursorem."
+    "reactiveHint": "Kolory czekają w szarości i rozbłyskują pod kursorem.",
+    "rotate": "Obrót kolorów",
+    "rotateHint": "Przesuwa, który kolor palety liczy się jako pozycja 0, żeby ta sama lista nie zaczynała się dokładnie tym samym kolorem przy każdym włączeniu trybu tęczy czy odświeżeniu strony.",
+    "palette": "Paleta kolorów",
+    "paletteN": "Kolor palety {n}",
+    "paletteReset": "Resetuj paletę kolorów"
   },
   "oled": {
     "refusal": "OLED przyciemnia tylko motyw {dark} albo {system}, gdy urządzenie jest w trybie ciemnym. Przy motywie {light} nie ma nic do roboty."

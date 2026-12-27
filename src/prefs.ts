@@ -10,11 +10,15 @@ import {
   applyOled,
   applyRainbow,
   applyShape,
+  applyTone,
+  applyToneStrength,
   DEFAULT_ACCENT,
   DEFAULT_GLYPHS,
   DEFAULT_LAYOUT,
   DEFAULT_LIGHT,
+  DEFAULT_TONE_STRENGTH,
   labelModeChanged,
+  RAINBOW,
   setLabelMode,
   storedOled,
   type GlyphStyle,
@@ -34,6 +38,11 @@ const DEFAULTS = {
   theme: "system" as Theme,
   oled: storedOled(),
   accent: DEFAULT_ACCENT,
+  /** "" lets the tone follow the accent. */
+  tone: "",
+  toneStrength: DEFAULT_TONE_STRENGTH as string,
+  /** "" takes the region from the browser. */
+  region: "",
   shape: "round",
   motion: "subtle",
   light: DEFAULT_LIGHT as Light,
@@ -44,6 +53,9 @@ const DEFAULTS = {
   labelsButtons: "textGlyph" as LabelMode,
   rainbow: false,
   reactive: false,
+  rotate: false,
+  rotateSeed: 0,
+  palette: [...RAINBOW],
   remember: true,
   /** "" leaves the default to the server. */
   defaultExpiry: "",
@@ -78,6 +90,8 @@ export function applyPrefs(serverAccent: string | null) {
   else root.dataset.theme = prefs.theme;
   applyOled(prefs.oled);
   applyAccent(accentOf(serverAccent));
+  applyTone(prefs.tone || undefined);
+  applyToneStrength(prefs.toneStrength);
   applyShape(prefs.shape);
   applyMotion(prefs.motion);
   applyLight(prefs.light);
@@ -86,7 +100,7 @@ export function applyPrefs(serverAccent: string | null) {
   setLabelMode("buttons", prefs.labelsButtons);
   setLabelMode("tabs", prefs.labelsButtons);
   labelModeChanged();
-  applyRainbow({ on: prefs.rainbow, reactive: prefs.reactive });
+  applyRainbow({ on: prefs.rainbow, reactive: prefs.reactive, rotate: prefs.rotate, seed: prefs.rotateSeed, palette: prefs.palette });
   root.toggleAttribute("data-reactive", prefs.rainbow && prefs.reactive);
 }
 

@@ -336,7 +336,12 @@
     "rainbow": "Sateenkaari",
     "rainbowHint": "Jokainen kortti ja säädin saa oman värinsä.",
     "reactiveMode": "Vain osoittimen alla",
-    "reactiveHint": "Värit lepäävät harmaina ja syttyvät osoittimen alla."
+    "reactiveHint": "Värit lepäävät harmaina ja syttyvät osoittimen alla.",
+    "rotate": "Värien kierto",
+    "rotateHint": "Siirtää, mikä paletin väri lasketaan kohdaksi 0, jotta sama lista ei ala täsmälleen samalla värillä aina, kun sateenkaaritila otetaan käyttöön tai sivu ladataan uudelleen.",
+    "palette": "Väripaletti",
+    "paletteN": "Paletin väri {n}",
+    "paletteReset": "Palauta väripaletti"
   },
   "oled": {
     "refusal": "OLED tummentaa vain valinnan {dark}, tai valinnan {system}, kun laite on tummassa tilassa. Valinnalla {light} sillä ei ole mitään tehtävää."

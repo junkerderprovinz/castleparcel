@@ -336,7 +336,12 @@
     "rainbow": "Regnbåge",
     "rainbowHint": "Varje kort och kontroll får sin egen färg.",
     "reactiveMode": "Bara under pekaren",
-    "reactiveHint": "Färgerna vilar i grått och tänds under pekaren."
+    "reactiveHint": "Färgerna vilar i grått och tänds under pekaren.",
+    "rotate": "Färgrotation",
+    "rotateHint": "Flyttar vilken färg i paletten som räknas som position 0, så att samma lista inte börjar med exakt samma färg varje gång regnbågsläget slås på eller sidan laddas om.",
+    "palette": "Färgpalett",
+    "paletteN": "Palettfärg {n}",
+    "paletteReset": "Återställ färgpaletten"
   },
   "oled": {
     "refusal": "OLED gör bara {dark} mörkare, eller {system} när enheten är mörk. Med {light} valt har det inget att göra."

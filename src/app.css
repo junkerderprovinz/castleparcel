@@ -76,7 +76,14 @@ svg { display: block; }
 
 .cp-settings { width: min(64rem, 100%); }
 .cp-settings-body { display: flex; flex-direction: column; gap: var(--space-12); padding-top: .9rem; }
-.cp-flag { width: 1.25rem; height: .94rem; border-radius: 2px; object-fit: cover; display: block; }
+.cp-swatches { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+.cp-swatch { width: 2rem; height: 2rem; border-radius: var(--radius-pill); flex: none; background: var(--c); border: 2px solid var(--stone-border, color-mix(in srgb, var(--stone-text) 16%, transparent)); background-clip: padding-box; transition: transform var(--motion-shape-dur) var(--motion-spring); }
+.cp-swatch:hover { transform: scale(1.1); }
+.cp-swatch:focus-visible, .cp-swatch-reset:focus-visible { outline: var(--focus-ring-width) solid var(--focus-ring); outline-offset: 2px; }
+.cp-swatch-reset { width: 2rem; height: 2rem; border-radius: var(--radius-control); display: grid; place-items: center; flex: none; background: var(--stone-surface2); border: 2px solid var(--stone-border, color-mix(in srgb, var(--stone-text) 16%, transparent)); color: var(--stone-text); }
+.cp-swatch-reset svg { width: 1rem; height: 1rem; }
+.cp-swatch-reset:disabled { color: color-mix(in oklab, var(--stone-text) 38%, transparent); cursor: default; }
+.cp-accent.dim .cp-dimmable { opacity: .45; }
 
 
 .cp-confetti { position: fixed; inset: 0; z-index: 60; pointer-events: none; }

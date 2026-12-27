@@ -1,11 +1,13 @@
 // The page's language: a choice stored in the fd_lang cookie wins, then the
 // browser's languages, then English. Every text reads the language through
 // this module, so a switch redraws the page.
+import { regionLocale } from "@glimstone/core";
 import { reactive } from "vue";
 import { COOKIE, resolveLanguage, writeLanguageCookie } from "@/lib/i18n/detect";
 import { DEFAULT_LANGUAGE, isRtl, LANGUAGES, localeOf, SUPPORTED } from "@/lib/i18n/languages";
 import { tables, type Table } from "@/lib/i18n/locales/index";
 import { plural as pluralIn, translate, type Params } from "@/lib/i18n/translate";
+import { prefs } from "@/src/prefs";
 
 function storedLanguage(): string | null {
   const match = document.cookie
@@ -15,9 +17,10 @@ function storedLanguage(): string | null {
   return match ? decodeURIComponent(match.slice(COOKIE.length + 1)) : null;
 }
 
+const browserTags = (): string[] => (navigator.languages?.length ? [...navigator.languages] : [navigator.language]);
+
 export function browserLanguage(): string {
-  const wanted = navigator.languages?.length ? [...navigator.languages] : [navigator.language];
-  return resolveLanguage(wanted, SUPPORTED, DEFAULT_LANGUAGE);
+  return resolveLanguage(browserTags(), SUPPORTED, DEFAULT_LANGUAGE);
 }
 
 const state = reactive({ lang: resolveLanguage([storedLanguage() ?? "", browserLanguage()], SUPPORTED, DEFAULT_LANGUAGE) });
@@ -35,7 +38,10 @@ export function setLanguage(code: string) {
 }
 
 export const language = () => state.lang;
-export const locale = () => localeOf(state.lang);
+/** The locale a language writes in before a region moves it, such as en-GB for English. */
+export const ownLocale = () => localeOf(state.lang);
+// Dates and numbers follow a picked region, else the first browser tag in the page's language that names one.
+export const locale = () => regionLocale(ownLocale(), prefs.region, browserTags());
 export const languages = () => LANGUAGES;
 
 export const t = (key: string, params?: Params) => translate(state.lang, key, params);

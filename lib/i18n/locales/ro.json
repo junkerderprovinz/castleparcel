@@ -340,7 +340,12 @@
     "rainbow": "Curcubeu",
     "rainbowHint": "Fiecare card și control primește culoarea lui.",
     "reactiveMode": "Doar sub cursor",
-    "reactiveHint": "Culorile stau în gri și se aprind sub cursor."
+    "reactiveHint": "Culorile stau în gri și se aprind sub cursor.",
+    "rotate": "Rotirea culorilor",
+    "rotateHint": "Schimbă culoarea din paletă care contează ca poziția 0, ca aceeași listă să nu înceapă exact cu aceeași culoare de fiecare dată când pornește modul curcubeu sau se reîncarcă pagina.",
+    "palette": "Paletă de culori",
+    "paletteN": "Culoarea {n} din paletă",
+    "paletteReset": "Resetează paleta"
   },
   "oled": {
     "refusal": "OLED întunecă doar {dark}, sau {system} cât timp dispozitivul e întunecat. Când e aleasă {light}, nu are ce face."
