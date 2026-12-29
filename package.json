@@ -18,9 +18,9 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource-variable/ibm-plex-sans": "^5.3.0",
-    "@fontsource-variable/noto-sans": "^5.3.0",
-    "@fontsource-variable/noto-sans-arabic": "^5.3.0",
+    "@fontsource-variable/ibm-plex-sans": "^6.0.0",
+    "@fontsource-variable/noto-sans": "^6.0.0",
+    "@fontsource-variable/noto-sans-arabic": "^6.0.0",
     "@glimstone/core": "^5.4.2",
     "@glimstone/vue": "^5.4.2",
     "@rive-app/canvas-lite": "2.61.0",
