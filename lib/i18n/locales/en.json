@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Crypto",
     "appeal": "Toss a coin to your knight. It really helps and keeps the fire in the forge burning. Everything I build costs nothing and shows no ads.",
-    "appealCrypto": "Toss a currency to your knight. It really helps and keeps the fire in the forge burning. Everything I build costs nothing and shows no ads.",
     "coffeeIntro": "The payment runs through Buy Me a Coffee. You do not need an account.",
     "paypalIntro": "The payment runs through PayPal, with your PayPal account or by card without one.",
     "often": "How often",
@@ -380,7 +379,6 @@
     "paypalThanks": "Thank you, your donation went through.",
     "paypalFailed": "PayPal cannot be reached right now. Try again later or pick another way to give.",
     "cryptoTitle": "Donate with crypto",
-    "cryptoIntro": "Pick a currency and a network, then scan the code or copy the address.",
     "networks": "Networks",
     "copyAddress": "Copy address",
     "xrpNote": "No destination tag and no memo needed.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "The current password isn't right",
         "remove": "Remove password",
         "removeTitle": "Remove the password?",
-        "removeText": "Without a password CastleParcel opens for anyone who reaches its address. These go with it:",
+        "removeText": "Without a password CastleParcel opens for anyone who reaches its address.",
+        "removeGoes": "These go with it:",
         "goes": {
           "twoFactor": "Two-factor authentication",
           "passkeys": {

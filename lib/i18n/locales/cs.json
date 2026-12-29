@@ -375,7 +375,6 @@
     "paypal": "PayPal",
     "crypto": "Krypto",
     "appeal": "Hoď svému rytíři minci. Opravdu to pomáhá a udržuje oheň ve výhni. Všechno, co dělám, je zdarma a bez reklam.",
-    "appealCrypto": "Hoď svému rytíři měnu. Opravdu to pomáhá a udržuje oheň ve výhni. Všechno, co dělám, je zdarma a bez reklam.",
     "coffeeIntro": "Platba probíhá přes Buy Me a Coffee. Účet nepotřebuješ.",
     "paypalIntro": "Platba probíhá přes PayPal, s tvým účtem PayPal nebo kartou bez účtu.",
     "often": "Jak často",
@@ -388,7 +387,6 @@
     "paypalThanks": "Díky, tvůj dar dorazil.",
     "paypalFailed": "PayPal teď není dostupný. Zkus to později nebo zvol jiný způsob, jak přispět.",
     "cryptoTitle": "Přispět kryptem",
-    "cryptoIntro": "Vyber měnu a síť, pak naskenuj kód nebo zkopíruj adresu.",
     "networks": "Sítě",
     "copyAddress": "Kopírovat adresu",
     "xrpNote": "Destination Tag ani memo nejsou potřeba.",
@@ -448,7 +446,8 @@
         "wrongCurrent": "Současné heslo nesouhlasí",
         "remove": "Odebrat heslo",
         "removeTitle": "Odstranit heslo?",
-        "removeText": "Bez hesla se CastleParcel otevře každému, kdo se dostane na jeho adresu. Spolu s ním zmizí:",
+        "removeText": "Bez hesla se CastleParcel otevře každému, kdo se dostane na jeho adresu.",
+        "removeGoes": "Spolu s ním zmizí:",
         "goes": {
           "twoFactor": "Dvoufázové ověření",
           "passkeys": {

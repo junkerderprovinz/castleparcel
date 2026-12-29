@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Dobj egy érmét a lovagodnak. Tényleg sokat segít, és ég tőle a tűz a kohóban. Minden, amit készítek, ingyenes és reklámmentes.",
-    "appealCrypto": "Dobj egy kriptovalutát a lovagodnak. Tényleg sokat segít, és ég tőle a tűz a kohóban. Minden, amit készítek, ingyenes és reklámmentes.",
     "coffeeIntro": "A fizetés a Buy Me a Coffee-n keresztül történik. Nem kell hozzá fiók.",
     "paypalIntro": "A fizetés a PayPalon keresztül történik, a PayPal-fiókoddal vagy fiók nélkül, kártyával.",
     "often": "Milyen gyakran",
@@ -380,7 +379,6 @@
     "paypalThanks": "Köszönöm, az adományod megérkezett.",
     "paypalFailed": "A PayPal most nem érhető el. Próbáld újra később, vagy válassz más módot a támogatásra.",
     "cryptoTitle": "Támogatás kriptóval",
-    "cryptoIntro": "Válassz pénznemet és hálózatot, majd olvasd be a kódot vagy másold ki a címet.",
     "networks": "Hálózatok",
     "copyAddress": "Cím másolása",
     "xrpNote": "Nem kell Destination Tag és memo.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "A jelenlegi jelszó nem stimmel",
         "remove": "Jelszó eltávolítása",
         "removeTitle": "Eltávolítja a jelszót?",
-        "removeText": "Jelszó nélkül a CastleParcel mindenkinek megnyílik, aki eléri a címét. Vele együtt ez is megszűnik:",
+        "removeText": "Jelszó nélkül a CastleParcel mindenkinek megnyílik, aki eléri a címét.",
+        "removeGoes": "Vele együtt ez is megszűnik:",
         "goes": {
           "twoFactor": "Kéttényezős hitelesítés",
           "passkeys": {

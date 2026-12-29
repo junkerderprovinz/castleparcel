@@ -371,7 +371,6 @@
     "paypal": "PayPal",
     "crypto": "Crypto",
     "appeal": "Lancez une pièce à votre chevalier. Ça aide vraiment et ça garde le feu de la forge allumé. Tout ce que je crée est gratuit et sans publicité.",
-    "appealCrypto": "Lancez une monnaie à votre chevalier. Ça aide vraiment et ça garde le feu de la forge allumé. Tout ce que je crée est gratuit et sans publicité.",
     "coffeeIntro": "Le paiement passe par Buy Me a Coffee. Aucun compte n'est nécessaire.",
     "paypalIntro": "Le paiement passe par PayPal, avec votre compte PayPal ou par carte sans compte.",
     "often": "Fréquence",
@@ -384,7 +383,6 @@
     "paypalThanks": "Merci, votre don est bien arrivé.",
     "paypalFailed": "PayPal est injoignable pour le moment. Réessayez plus tard ou choisissez un autre moyen de donner.",
     "cryptoTitle": "Faire un don en crypto",
-    "cryptoIntro": "Choisissez une monnaie et un réseau, puis scannez le code ou copiez l'adresse.",
     "networks": "Réseaux",
     "copyAddress": "Copier l'adresse",
     "xrpNote": "Pas besoin de Destination Tag ni de mémo.",
@@ -444,7 +442,8 @@
         "wrongCurrent": "Le mot de passe actuel n'est pas le bon",
         "remove": "Retirer le mot de passe",
         "removeTitle": "Supprimer le mot de passe ?",
-        "removeText": "Sans mot de passe, CastleParcel s'ouvre à toute personne qui atteint son adresse. Ceci disparaît aussi :",
+        "removeText": "Sans mot de passe, CastleParcel s'ouvre à toute personne qui atteint son adresse.",
+        "removeGoes": "Ceci disparaît aussi :",
         "goes": {
           "twoFactor": "Authentification à deux facteurs",
           "passkeys": {

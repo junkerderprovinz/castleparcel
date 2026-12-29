@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Crypto",
     "appeal": "Gooi een munt naar je ridder. Het helpt echt en houdt het vuur in de smidse brandend. Alles wat ik maak, is gratis en zonder advertenties.",
-    "appealCrypto": "Gooi een valuta naar je ridder. Het helpt echt en houdt het vuur in de smidse brandend. Alles wat ik maak, is gratis en zonder advertenties.",
     "coffeeIntro": "De betaling loopt via Buy Me a Coffee. Je hebt geen account nodig.",
     "paypalIntro": "De betaling loopt via PayPal, met je PayPal-account of met een kaart zonder account.",
     "often": "Hoe vaak",
@@ -380,7 +379,6 @@
     "paypalThanks": "Bedankt, je donatie is aangekomen.",
     "paypalFailed": "PayPal is nu niet bereikbaar. Probeer het later opnieuw of kies een andere manier om te geven.",
     "cryptoTitle": "Doneren met crypto",
-    "cryptoIntro": "Kies een valuta en een netwerk en scan dan de code of kopieer het adres.",
     "networks": "Netwerken",
     "copyAddress": "Adres kopiëren",
     "xrpNote": "Geen destination tag en geen memo nodig.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "Het huidige wachtwoord klopt niet",
         "remove": "Wachtwoord verwijderen",
         "removeTitle": "Wachtwoord verwijderen?",
-        "removeText": "Zonder wachtwoord opent CastleParcel voor iedereen die het adres bereikt. Dit verdwijnt ook:",
+        "removeText": "Zonder wachtwoord opent CastleParcel voor iedereen die het adres bereikt.",
+        "removeGoes": "Dit verdwijnt ook:",
         "goes": {
           "twoFactor": "Tweestapsverificatie",
           "passkeys": {

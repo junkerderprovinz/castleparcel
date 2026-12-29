@@ -55,18 +55,18 @@ const pickerText = computed(() => words.value.colorPicker);
   <Card :title="t('look.display')">
     <FieldRow :label="t('look.language')"><LanguagePicker v-model="lang" :languages="spoken" width="hug" list-id="cp-languages" /></FieldRow>
     <FieldRow :label="words.region.label" :hint="words.region.hint"><RegionPicker v-model="prefs.region" :lang="ownLocale()" :text="words.region" width="hug" list-id="cp-regions" /></FieldRow>
-    <FieldRow :label="t('look.theme')" :hint="t('look.themeHint')"><Selector v-model="prefs.theme" :items="themes" size="sm" activation="manual" inline button-height /></FieldRow>
+    <FieldRow :label="t('look.theme')" :hint="t('look.themeHint')"><Selector v-model="prefs.theme" :items="themes" size="sm" activation="manual" button-height /></FieldRow>
     <FieldRow :label="t('look.oled')" :hint="t('look.oledHint')"><Toggle v-model="prefs.oled" :refused="refused" /></FieldRow>
-    <FieldRow :label="words.tone.label" :hint="words.tone.hint"><Selector v-model="prefs.toneStrength" :label="words.tone.strength" :items="strengths" size="sm" activation="manual" inline button-height /></FieldRow>
-    <FieldRow :label="t('look.corners')" :hint="t('look.cornersHint')"><Selector v-model="prefs.shape" :items="shapes" size="sm" activation="manual" inline button-height /></FieldRow>
-    <FieldRow :label="t('look.motion')" :hint="t('look.motionHint')"><Selector v-model="prefs.motion" :items="motions" size="sm" activation="manual" inline button-height /></FieldRow>
-    <FieldRow :label="t('look.lighting')" :hint="t('look.lightingHint')"><Selector v-model="prefs.light" :items="lights" size="sm" activation="manual" inline button-height /></FieldRow>
-    <FieldRow :label="t('look.glyphStyle')" :hint="t('look.glyphStyleHint')"><Selector v-model="prefs.glyphs" :items="glyphStyles" size="sm" activation="manual" inline button-height /></FieldRow>
-    <FieldRow :label="words.layout.label" :hint="words.layout.hint"><Selector v-model="prefs.layout" :items="layouts" size="sm" activation="manual" inline button-height /></FieldRow>
+    <FieldRow :label="words.tone.label" :hint="words.tone.hint"><Selector v-model="prefs.toneStrength" :label="words.tone.strength" :items="strengths" size="sm" activation="manual" button-height /></FieldRow>
+    <FieldRow :label="t('look.corners')" :hint="t('look.cornersHint')"><Selector v-model="prefs.shape" :items="shapes" size="sm" activation="manual" button-height /></FieldRow>
+    <FieldRow :label="t('look.motion')" :hint="t('look.motionHint')"><Selector v-model="prefs.motion" :items="motions" size="sm" activation="manual" button-height /></FieldRow>
+    <FieldRow :label="t('look.lighting')" :hint="t('look.lightingHint')"><Selector v-model="prefs.light" :items="lights" size="sm" activation="manual" button-height /></FieldRow>
+    <FieldRow :label="t('look.glyphStyle')" :hint="t('look.glyphStyleHint')"><Selector v-model="prefs.glyphs" :items="glyphStyles" size="sm" activation="manual" button-height /></FieldRow>
+    <FieldRow :label="words.layout.label" :hint="words.layout.hint"><Selector v-model="prefs.layout" :items="layouts" size="sm" activation="manual" button-height /></FieldRow>
     <FieldRow :label="t('settings.tileOrder')" :hint="t('settings.tileOrderHint')">
       <Button :label="words.settingsNav.resetOrder" label-key="IconUndo" :disabled="!reordered" @click="prefs.settingsOrder = []" />
     </FieldRow>
-    <FieldRow :label="t('look.buttons')" :hint="t('look.buttonsHint')"><Selector v-model="prefs.labelsButtons" :items="labelModes" size="sm" activation="manual" inline button-height /></FieldRow>
+    <FieldRow :label="t('look.buttons')" :hint="t('look.buttonsHint')"><Selector v-model="prefs.labelsButtons" :items="labelModes" size="sm" activation="manual" button-height /></FieldRow>
   </Card>
   <Card :title="t('look.colours')">
     <!-- While the rainbow owns the colours the accent row stays visible but dimmed, since its value still colours what takes no hue. -->

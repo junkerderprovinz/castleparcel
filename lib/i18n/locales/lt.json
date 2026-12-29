@@ -375,7 +375,6 @@
     "paypal": "PayPal",
     "crypto": "Kriptovaliuta",
     "appeal": "Mesk monetą savo riteriui. Tai tikrai padeda ir palaiko ugnį kalvėje. Viskas, ką kuriu, yra nemokama ir be reklamų.",
-    "appealCrypto": "Mesk valiutą savo riteriui. Tai tikrai padeda ir palaiko ugnį kalvėje. Viskas, ką kuriu, yra nemokama ir be reklamų.",
     "coffeeIntro": "Mokėjimas vyksta per Buy Me a Coffee. Paskyros nereikia.",
     "paypalIntro": "Mokėjimas vyksta per PayPal: su tavo PayPal paskyra arba kortele be paskyros.",
     "often": "Kaip dažnai",
@@ -388,7 +387,6 @@
     "paypalThanks": "Ačiū, tavo parama gauta.",
     "paypalFailed": "PayPal šiuo metu nepasiekiamas. Bandyk vėliau arba pasirink kitą būdą paremti.",
     "cryptoTitle": "Paremti kriptovaliuta",
-    "cryptoIntro": "Pasirink valiutą ir tinklą, tada nuskaityk kodą arba nukopijuok adresą.",
     "networks": "Tinklai",
     "copyAddress": "Kopijuoti adresą",
     "xrpNote": "Destination tag ir memo nereikia.",
@@ -448,7 +446,8 @@
         "wrongCurrent": "Dabartinis slaptažodis neteisingas",
         "remove": "Pašalinti slaptažodį",
         "removeTitle": "Pašalinti slaptažodį?",
-        "removeText": "Be slaptažodžio CastleParcel atsidaro kiekvienam, kas pasiekia jo adresą. Kartu dingsta:",
+        "removeText": "Be slaptažodžio CastleParcel atsidaro kiekvienam, kas pasiekia jo adresą.",
+        "removeGoes": "Kartu dingsta:",
         "goes": {
           "twoFactor": "Dviejų veiksnių autentifikavimas",
           "passkeys": {

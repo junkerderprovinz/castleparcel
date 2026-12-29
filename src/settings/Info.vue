@@ -117,11 +117,11 @@ function bugReport() {
       :amounts="PAYPAL_AMOUNTS" currency-symbol="€" :preset="preset" :typed-valid="typedValid" :buttons-ref="buttonsRef" :status="status"
       @update:preset="pickPreset" @close="close">
       <template #selector="{ labelledBy, options, value, onChange }">
-        <Selector :aria-labelledby="labelledBy" :model-value="value" :items="options.map((o) => ({ id: o.value, label: o.label }))" activation="manual" inline button-height @update:model-value="onChange" />
+        <Selector :aria-labelledby="labelledBy" :model-value="value" :items="options.map((o) => ({ id: o.value, label: o.label }))" activation="manual" button-height @update:model-value="onChange" />
       </template>
     </PaypalDialog>
     <CryptoDonateDialog v-else-if="giving === 'crypto'" ref="dialog" :coins="offered" :coin="coin" :network="network"
-      :text="{ title: t('info.cryptoTitle'), appeal: t('info.appealCrypto'), intro: t('info.cryptoIntro'), networks: t('info.networks'), copyLabel: t('info.copyAddress'), closeLabel: t('common.close') }"
+      :text="{ title: t('info.cryptoTitle'), networks: t('info.networks'), copyLabel: t('info.copyAddress'), closeLabel: t('common.close') }"
       @pick="pick" @copy="(_, on) => copyAddress(on)" @close="close" />
   </Teleport>
 </template>

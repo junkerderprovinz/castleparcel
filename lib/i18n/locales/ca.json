@@ -371,7 +371,6 @@
     "paypal": "PayPal",
     "crypto": "Cripto",
     "appeal": "Llança una moneda al teu cavaller. Ajuda de debò i manté encès el foc de la farga. Tot el que faig és gratuït i sense anuncis.",
-    "appealCrypto": "Llança una criptomoneda al teu cavaller. Ajuda de debò i manté encès el foc de la farga. Tot el que faig és gratuït i sense anuncis.",
     "coffeeIntro": "El pagament es fa a través de Buy Me a Coffee. No et cal cap compte.",
     "paypalIntro": "El pagament es fa a través de PayPal, amb el teu compte de PayPal o amb targeta sense compte.",
     "often": "Freqüència",
@@ -384,7 +383,6 @@
     "paypalThanks": "Gràcies, el teu donatiu ha arribat.",
     "paypalFailed": "Ara mateix no es pot accedir a PayPal. Torna-ho a provar més tard o tria una altra manera de fer un donatiu.",
     "cryptoTitle": "Donar amb cripto",
-    "cryptoIntro": "Tria una criptomoneda i una xarxa, després escaneja el codi o copia l'adreça.",
     "networks": "Xarxes",
     "copyAddress": "Copia l'adreça",
     "xrpNote": "No cal Destination Tag ni memo.",
@@ -444,7 +442,8 @@
         "wrongCurrent": "La contrasenya actual no és correcta",
         "remove": "Elimina la contrasenya",
         "removeTitle": "Voleu treure la contrasenya?",
-        "removeText": "Sense contrasenya, CastleParcel s'obre a qualsevol persona que arribi a la seva adreça. Amb ella també se'n va:",
+        "removeText": "Sense contrasenya, CastleParcel s'obre a qualsevol persona que arribi a la seva adreça.",
+        "removeGoes": "Amb ella també se'n va:",
         "goes": {
           "twoFactor": "Autenticació de dos factors",
           "passkeys": {

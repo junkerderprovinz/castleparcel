@@ -91,6 +91,8 @@ export function fortressPermissions(
     to: [p.to],
     on: p.on,
     title: p.action === "ui.open" ? t("fortress.uiOpen", { app: name(p.to) }) : p.action,
+    // An import replaces what the receiver holds, so only the receiver can switch it on.
+    onlyAtReceiver: p.action === "backup.import",
   }));
 }
 
