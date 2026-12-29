@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Bota txanpon bat zure zaldunari. Benetan laguntzen du eta errementaritzako sua piztuta mantentzen du. Egiten dudan guztia doakoa da eta ez du iragarkirik.",
-    "appealCrypto": "Bota kriptomoneta bat zure zaldunari. Benetan laguntzen du eta errementaritzako sua piztuta mantentzen du. Egiten dudan guztia doakoa da eta ez du iragarkirik.",
     "coffeeIntro": "Ordainketa Buy Me a Coffee bidez egiten da. Ez duzu konturik behar.",
     "paypalIntro": "Ordainketa PayPal bidez egiten da, zure PayPal kontuarekin edo txartelarekin konturik gabe.",
     "often": "Zenbatero",
@@ -380,7 +379,6 @@
     "paypalThanks": "Eskerrik asko, zure dohaintza iritsi da.",
     "paypalFailed": "Une honetan ezin da PayPal-era iritsi. Saiatu berriro geroago edo aukeratu emateko beste modu bat.",
     "cryptoTitle": "Eman kriptoarekin",
-    "cryptoIntro": "Aukeratu kriptomoneta bat eta sare bat, gero eskaneatu kodea edo kopiatu helbidea.",
     "networks": "Sareak",
     "copyAddress": "Kopiatu helbidea",
     "xrpNote": "Ez da destination tag-ik ez memorik behar.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "Uneko pasahitza ez da zuzena",
         "remove": "Kendu pasahitza",
         "removeTitle": "Pasahitza kendu nahi duzu?",
-        "removeText": "Pasahitzik gabe, CastleParcel bere helbidera iristen den edonorentzat irekitzen da. Harekin batera hau ere badoa:",
+        "removeText": "Pasahitzik gabe, CastleParcel bere helbidera iristen den edonorentzat irekitzen da.",
+        "removeGoes": "Harekin batera hau ere badoa:",
         "goes": {
           "twoFactor": "Bi faktoreko autentifikazioa",
           "passkeys": {

@@ -371,7 +371,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Baci novčić svom vitezu. Stvarno pomaže i održava vatru u kovačnici. Sve što radim besplatno je i bez reklama.",
-    "appealCrypto": "Baci valutu svom vitezu. Stvarno pomaže i održava vatru u kovačnici. Sve što radim besplatno je i bez reklama.",
     "coffeeIntro": "Plaćanje ide preko Buy Me a Coffee. Račun vam ne treba.",
     "paypalIntro": "Plaćanje ide preko PayPala, vašim PayPal računom ili karticom bez računa.",
     "often": "Koliko često",
@@ -384,7 +383,6 @@
     "paypalThanks": "Hvala, vaša donacija je stigla.",
     "paypalFailed": "PayPal trenutačno nije dostupan. Pokušajte kasnije ili odaberite drugi način doniranja.",
     "cryptoTitle": "Doniraj kriptom",
-    "cryptoIntro": "Odaberite valutu i mrežu, zatim skenirajte kod ili kopirajte adresu.",
     "networks": "Mreže",
     "copyAddress": "Kopiraj adresu",
     "xrpNote": "Destination Tag i Memo nisu potrebni.",
@@ -444,7 +442,8 @@
         "wrongCurrent": "Trenutačna lozinka nije točna",
         "remove": "Ukloni lozinku",
         "removeTitle": "Ukloniti lozinku?",
-        "removeText": "Bez lozinke CastleParcel se otvara svakome tko dođe do njegove adrese. S njom nestaje i:",
+        "removeText": "Bez lozinke CastleParcel se otvara svakome tko dođe do njegove adrese.",
+        "removeGoes": "S njom nestaje i:",
         "goes": {
           "twoFactor": "Dvofaktorska autentifikacija",
           "passkeys": {

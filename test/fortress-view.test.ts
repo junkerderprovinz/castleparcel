@@ -58,6 +58,19 @@ test("a permission names the app it opens, and its id leads back to it", () => {
   assert.deepEqual(permissionOf(p!.id, true), { from: "castleparcel", to: "bravo", action: "ui.open", on: true });
 });
 
+test("only the receiver of an import can switch it on", () => {
+  const [imp, open] = fortressPermissions(
+    [
+      { from: "bravo", to: "charlie", action: "backup.import", on: false },
+      { from: "castleparcel", to: "bravo", action: "ui.open", on: false },
+    ],
+    [member({})],
+    (key) => key,
+  );
+  assert.equal(imp!.onlyAtReceiver, true);
+  assert.equal(open!.onlyAtReceiver, false);
+});
+
 test("a member's report and log are put in the reader's times", () => {
   const got = statusLines(
     {

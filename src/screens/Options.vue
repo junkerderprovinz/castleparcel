@@ -44,7 +44,7 @@ const count = computed({ get: () => send.count, set: (v: number | null) => { sen
         <Select v-model="send.expiry" :options="expiries" list-id="cp-expiry" data-cp="expiry" />
       </FieldRow>
       <FieldRow :label="t('options.downloads')" :hint="t('options.downloadsHint')">
-        <Selector v-model="send.limit" :items="limits" size="sm" activation="manual" inline button-height data-cp="limit" />
+        <Selector v-model="send.limit" :items="limits" size="sm" activation="manual" button-height data-cp="limit" />
       </FieldRow>
       <FieldRow v-if="send.limit === 'count'" :label="t('options.maxDownloads')">
         <NumberField v-model="count" data-cp="max-downloads" />

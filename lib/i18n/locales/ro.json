@@ -371,7 +371,6 @@
     "paypal": "PayPal",
     "crypto": "Cripto",
     "appeal": "Aruncă o monedă cavalerului tău. Ajută cu adevărat și ține focul aprins în fierărie. Tot ce fac este gratuit și fără reclame.",
-    "appealCrypto": "Aruncă o criptomonedă cavalerului tău. Ajută cu adevărat și ține focul aprins în fierărie. Tot ce fac este gratuit și fără reclame.",
     "coffeeIntro": "Plata se face prin Buy Me a Coffee. Nu ai nevoie de cont.",
     "paypalIntro": "Plata se face prin PayPal, cu contul tău PayPal sau cu cardul, fără cont.",
     "often": "Cât de des",
@@ -384,7 +383,6 @@
     "paypalThanks": "Mulțumesc, donația ta a ajuns.",
     "paypalFailed": "PayPal nu poate fi accesat acum. Încearcă mai târziu sau alege alt mod de a dona.",
     "cryptoTitle": "Donează în cripto",
-    "cryptoIntro": "Alege o criptomonedă și o rețea, apoi scanează codul sau copiază adresa.",
     "networks": "Rețele",
     "copyAddress": "Copiază adresa",
     "xrpNote": "Nu e nevoie de destination tag sau memo.",
@@ -444,7 +442,8 @@
         "wrongCurrent": "Parola actuală nu este corectă",
         "remove": "Elimină parola",
         "removeTitle": "Elimini parola?",
-        "removeText": "Fără parolă, CastleParcel se deschide pentru oricine ajunge la adresa lui. Odată cu ea dispare și:",
+        "removeText": "Fără parolă, CastleParcel se deschide pentru oricine ajunge la adresa lui.",
+        "removeGoes": "Odată cu ea dispare și:",
         "goes": {
           "twoFactor": "Autentificare cu doi factori",
           "passkeys": {

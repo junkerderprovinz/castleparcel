@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Krypto",
     "appeal": "Wirf deinem Ritter eine Münze zu. Das hilft mir wirklich und hält das Feuer in der Schmiede am Brennen. Alles, was ich baue, kostet nichts und zeigt keine Werbung.",
-    "appealCrypto": "Wirf deinem Ritter eine Währung zu. Das hilft mir wirklich und hält das Feuer in der Schmiede am Brennen. Alles, was ich baue, kostet nichts und zeigt keine Werbung.",
     "coffeeIntro": "Die Zahlung läuft direkt bei Buy Me a Coffee. Ein Konto brauchst du nicht.",
     "paypalIntro": "Die Zahlung läuft direkt bei PayPal, mit deinem PayPal-Konto oder mit Karte ohne Konto.",
     "often": "Wie oft",
@@ -380,7 +379,6 @@
     "paypalThanks": "Danke, deine Spende ist angekommen.",
     "paypalFailed": "PayPal ist gerade nicht erreichbar. Versuch es später noch einmal oder nimm einen anderen Weg.",
     "cryptoTitle": "Mit Krypto spenden",
-    "cryptoIntro": "Wähle eine Währung und ein Netzwerk, dann scanne den Code oder kopiere die Adresse.",
     "networks": "Netzwerke",
     "copyAddress": "Adresse kopieren",
     "xrpNote": "Kein Destination Tag und kein Memo nötig.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "Das aktuelle Passwort stimmt nicht",
         "remove": "Passwort entfernen",
         "removeTitle": "Passwort entfernen?",
-        "removeText": "Ohne Passwort öffnet CastleParcel für alle, die seine Adresse erreichen. Damit fällt auch weg:",
+        "removeText": "Ohne Passwort öffnet CastleParcel für alle, die seine Adresse erreichen.",
+        "removeGoes": "Damit fällt auch weg:",
         "goes": {
           "twoFactor": "Zwei-Faktor-Authentifizierung",
           "passkeys": {

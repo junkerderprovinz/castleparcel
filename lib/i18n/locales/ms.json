@@ -363,7 +363,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Lemparkan syiling kepada kesateria Anda. Ia sungguh membantu dan memastikan api di tempat tempaan terus menyala. Semua yang saya bina percuma dan tanpa iklan.",
-    "appealCrypto": "Lemparkan mata wang kripto kepada kesateria Anda. Ia sungguh membantu dan memastikan api di tempat tempaan terus menyala. Semua yang saya bina percuma dan tanpa iklan.",
     "coffeeIntro": "Pembayaran dibuat melalui Buy Me a Coffee. Anda tidak memerlukan akaun.",
     "paypalIntro": "Pembayaran dibuat melalui PayPal, dengan akaun PayPal anda atau dengan kad tanpa akaun.",
     "often": "Berapa kerap",
@@ -376,7 +375,6 @@
     "paypalThanks": "Terima kasih, derma anda telah diterima.",
     "paypalFailed": "PayPal tidak dapat dicapai sekarang. Cuba lagi nanti atau pilih cara lain untuk menderma.",
     "cryptoTitle": "Derma dengan kripto",
-    "cryptoIntro": "Pilih mata wang dan rangkaian, kemudian imbas kod atau salin alamat.",
     "networks": "Rangkaian",
     "copyAddress": "Salin alamat",
     "xrpNote": "Tidak perlu destination tag atau memo.",
@@ -436,7 +434,8 @@
         "wrongCurrent": "Kata laluan semasa tidak betul",
         "remove": "Buang kata laluan",
         "removeTitle": "Buang kata laluan?",
-        "removeText": "Tanpa kata laluan, CastleParcel terbuka kepada sesiapa yang sampai ke alamatnya. Yang turut hilang:",
+        "removeText": "Tanpa kata laluan, CastleParcel terbuka kepada sesiapa yang sampai ke alamatnya.",
+        "removeGoes": "Yang turut hilang:",
         "goes": {
           "twoFactor": "Pengesahan dua faktor",
           "passkeys": {

@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Cripto",
     "appeal": "Bótalle unha moeda ao teu cabaleiro. Axuda de verdade e mantén aceso o lume da forxa. Todo o que fago é gratuíto e sen anuncios.",
-    "appealCrypto": "Bótalle unha criptomoeda ao teu cabaleiro. Axuda de verdade e mantén aceso o lume da forxa. Todo o que fago é gratuíto e sen anuncios.",
     "coffeeIntro": "O pagamento faise a través de Buy Me a Coffee. Non precisas ningunha conta.",
     "paypalIntro": "O pagamento faise a través de PayPal, coa túa conta de PayPal ou con tarxeta sen conta.",
     "often": "Cada canto",
@@ -380,7 +379,6 @@
     "paypalThanks": "Grazas, a túa doazón chegou.",
     "paypalFailed": "Agora mesmo non se pode acceder a PayPal. Téntao máis tarde ou escolle outra forma de doar.",
     "cryptoTitle": "Doar con cripto",
-    "cryptoIntro": "Escolle unha criptomoeda e unha rede, despois escanea o código ou copia o enderezo.",
     "networks": "Redes",
     "copyAddress": "Copiar o enderezo",
     "xrpNote": "Non fai falta destination tag nin memo.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "O contrasinal actual non é correcto",
         "remove": "Quitar o contrasinal",
         "removeTitle": "Queres quitar o contrasinal?",
-        "removeText": "Sen contrasinal, CastleParcel ábrese para calquera que chegue ao seu enderezo. Con el vai tamén:",
+        "removeText": "Sen contrasinal, CastleParcel ábrese para calquera que chegue ao seu enderezo.",
+        "removeGoes": "Con el vai tamén:",
         "goes": {
           "twoFactor": "Autenticación de dous factores",
           "passkeys": {

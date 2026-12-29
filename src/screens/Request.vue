@@ -73,13 +73,13 @@ const openCollect = () => go(new URL(links.value!.collectUrl).pathname + new URL
           <Select v-model="form.expiry" :options="expiries" list-id="cp-request-expiry" />
         </FieldRow>
         <FieldRow :label="t('request.maxUploads')" :hint="t('request.maxUploadsHint')">
-          <Selector v-model="form.uploads" :items="choices" size="sm" activation="manual" inline button-height />
+          <Selector v-model="form.uploads" :items="choices" size="sm" activation="manual" button-height />
         </FieldRow>
         <FieldRow v-if="form.uploads === 'count'" :label="t('request.maxUploads')">
           <NumberField v-model="maxUploads" />
         </FieldRow>
         <FieldRow :label="t('request.maxSize')" :hint="t('request.maxSizeHint')">
-          <Selector v-model="form.size" :items="choices" size="sm" activation="manual" inline button-height />
+          <Selector v-model="form.size" :items="choices" size="sm" activation="manual" button-height />
         </FieldRow>
         <FieldRow v-if="form.size === 'count'" :label="t('request.maxSize')">
           <NumberField v-model="maxMb" />

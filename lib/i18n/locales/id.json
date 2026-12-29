@@ -363,7 +363,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Lemparkan koin untuk ksatria Anda. Itu sungguh membantu dan menjaga api di tempat tempa tetap menyala. Semua yang saya buat gratis dan tanpa iklan.",
-    "appealCrypto": "Lemparkan mata uang kripto untuk ksatria Anda. Itu sungguh membantu dan menjaga api di tempat tempa tetap menyala. Semua yang saya buat gratis dan tanpa iklan.",
     "coffeeIntro": "Pembayaran dilakukan melalui Buy Me a Coffee. Anda tidak memerlukan akun.",
     "paypalIntro": "Pembayaran dilakukan melalui PayPal, dengan akun PayPal Anda atau dengan kartu tanpa akun.",
     "often": "Seberapa sering",
@@ -376,7 +375,6 @@
     "paypalThanks": "Terima kasih, donasi Anda sudah diterima.",
     "paypalFailed": "PayPal tidak dapat dijangkau saat ini. Coba lagi nanti atau pilih cara lain untuk berdonasi.",
     "cryptoTitle": "Donasi dengan kripto",
-    "cryptoIntro": "Pilih mata uang kripto dan jaringan, lalu pindai kode atau salin alamatnya.",
     "networks": "Jaringan",
     "copyAddress": "Salin alamat",
     "xrpNote": "Tidak perlu destination tag maupun memo.",
@@ -436,7 +434,8 @@
         "wrongCurrent": "Kata sandi saat ini salah",
         "remove": "Hapus kata sandi",
         "removeTitle": "Hapus kata sandi?",
-        "removeText": "Tanpa kata sandi, CastleParcel terbuka bagi siapa pun yang mencapai alamatnya. Yang ikut hilang:",
+        "removeText": "Tanpa kata sandi, CastleParcel terbuka bagi siapa pun yang mencapai alamatnya.",
+        "removeGoes": "Yang ikut hilang:",
         "goes": {
           "twoFactor": "Autentikasi dua faktor",
           "passkeys": {

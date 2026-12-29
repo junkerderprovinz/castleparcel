@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Kripto",
     "appeal": "Şövalyene bir sikke at. Gerçekten işe yarıyor ve demirhanedeki ateşi yanık tutuyor. Yaptığım her şey ücretsiz ve reklamsız.",
-    "appealCrypto": "Şövalyene biraz kripto para at. Gerçekten işe yarıyor ve demirhanedeki ateşi yanık tutuyor. Yaptığım her şey ücretsiz ve reklamsız.",
     "coffeeIntro": "Ödeme Buy Me a Coffee üzerinden yapılır. Hesaba ihtiyacın yok.",
     "paypalIntro": "Ödeme PayPal üzerinden yapılır: PayPal hesabınla ya da hesap olmadan kartla.",
     "often": "Ne sıklıkla",
@@ -380,7 +379,6 @@
     "paypalThanks": "Teşekkürler, bağışın ulaştı.",
     "paypalFailed": "PayPal'a şu anda ulaşılamıyor. Daha sonra tekrar dene ya da başka bir bağış yolu seç.",
     "cryptoTitle": "Kripto ile bağış",
-    "cryptoIntro": "Bir kripto para ve ağ seç, sonra kodu tara veya adresi kopyala.",
     "networks": "Ağlar",
     "copyAddress": "Adresi kopyala",
     "xrpNote": "Destination tag ya da memo gerekmez.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "Mevcut parola doğru değil",
         "remove": "Parolayı kaldır",
         "removeTitle": "Parola kaldırılsın mı?",
-        "removeText": "Parola olmadan CastleParcel adresine ulaşan herkese açılır. Onunla birlikte bunlar da gider:",
+        "removeText": "Parola olmadan CastleParcel adresine ulaşan herkese açılır.",
+        "removeGoes": "Onunla birlikte bunlar da gider:",
         "goes": {
           "twoFactor": "İki faktörlü kimlik doğrulama",
           "passkeys": {

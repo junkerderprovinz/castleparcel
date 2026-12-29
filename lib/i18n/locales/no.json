@@ -367,7 +367,6 @@
     "paypal": "PayPal",
     "crypto": "Krypto",
     "appeal": "Kast en mynt til ridderen din. Det hjelper virkelig og holder ilden i smia brennende. Alt jeg lager, er gratis og uten reklame.",
-    "appealCrypto": "Kast en valuta til ridderen din. Det hjelper virkelig og holder ilden i smia brennende. Alt jeg lager, er gratis og uten reklame.",
     "coffeeIntro": "Betalingen går gjennom Buy Me a Coffee. Du trenger ingen konto.",
     "paypalIntro": "Betalingen går gjennom PayPal, med PayPal-kontoen din eller med kort uten konto.",
     "often": "Hvor ofte",
@@ -380,7 +379,6 @@
     "paypalThanks": "Takk, donasjonen din har kommet fram.",
     "paypalFailed": "PayPal kan ikke nås akkurat nå. Prøv igjen senere, eller velg en annen måte å gi på.",
     "cryptoTitle": "Doner med krypto",
-    "cryptoIntro": "Velg en valuta og et nettverk, og skann så koden eller kopier adressen.",
     "networks": "Nettverk",
     "copyAddress": "Kopier adresse",
     "xrpNote": "Ingen destination tag og ingen memo trengs.",
@@ -440,7 +438,8 @@
         "wrongCurrent": "Det nåværende passordet stemmer ikke",
         "remove": "Fjern passordet",
         "removeTitle": "Fjerne passordet?",
-        "removeText": "Uten passord åpner CastleParcel for alle som når adressen. Dette forsvinner også:",
+        "removeText": "Uten passord åpner CastleParcel for alle som når adressen.",
+        "removeGoes": "Dette forsvinner også:",
         "goes": {
           "twoFactor": "Tofaktorautentisering",
           "passkeys": {
